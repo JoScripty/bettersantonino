@@ -30,7 +30,7 @@ For a civil wedding, schedule the date at the Mayor's Office after you get your 
 
 ## Contact
 
-- **Office of the Mayor**, Municipal Hall, Poblacion, Santo Niño, Cagayan
+- **Office of the Mayor**, Sto. Niño Municipal Hall, Municipal Road, Santo Niño, Cagayan
 - **Municipal hotline:** (+63) 917-562-7773
 - **E-mail:** lgustonino1@gmail.com
 - **Office hours:** Monday to Friday, 8:00 AM – 5:00 PM

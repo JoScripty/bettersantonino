@@ -39,4 +39,4 @@ Farmers and fisherfolk can also join free farmers' classes from the Municipal Ag
 - **PESO:** Nelia B. Dannug, Public Employment Service Officer · [PESO on Facebook](https://www.facebook.com/profile.php?id=61558469562946)
 - **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
 
-Office heads and Facebook pages are from the Municipality of Santo Niño website.
+Source: [Available Trainings](https://santonino.gov.ph/?page_id=1256), [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

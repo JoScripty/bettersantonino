@@ -37,7 +37,7 @@ The MAO's livestock team gives free vaccination, deworming, castration, and trea
 
 ## Disease reporting
 
-Report sudden deaths of pigs or poultry to the MAO right away to help stop the spread of African Swine Fever and bird flu.
+Report sudden deaths of pigs or poultry to the MAO right away. The municipality has posted [What is ASF?](https://santonino.gov.ph/?p=6258), an explainer on African Swine Fever.
 
 ## Where to get help
 

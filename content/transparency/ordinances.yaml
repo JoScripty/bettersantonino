@@ -136,10 +136,10 @@ measures:
   - number: 'Executive Order No. 2023-01-05'
     type: 'Executive Order'
     title: 'Organizing the Pre-Marriage Orientation and Counseling (PMOC) Team'
-    # TODO: the signed copy leaves the day blank ("this ___ day of January
-    # 2023"). Its number falls between EO 2023-01-03 (4 Jan) and EO 2023-01-06
-    # (9 Jan), so 9 Jan is a placeholder. Confirm with the Office of the Mayor.
-    date: '2023-01-09'
+    # The signed copy leaves the day blank ("this ___ day of January 2023"),
+    # so only the month is shown. TODO: confirm the day with the Office of the
+    # Mayor.
+    date: '2023-01'
     status: 'Issued'
     file: 'https://santonino.gov.ph/wp-content/uploads/2024/01/EO-2023-01-05.pdf'
   - number: 'Executive Order No. 2023-01-03'

@@ -98,7 +98,17 @@ export const formatPeso = (amount: number) =>
     maximumFractionDigits: 0,
   }).format(amount);
 
+/** "2023-01-04" → "Jan 4, 2023"; a month-only "2023-01" → "Jan 2023". */
 export const formatDate = (iso: string) => {
+  if (/^\d{4}-\d{2}$/.test(iso)) {
+    const month = new Date(`${iso}-01T00:00:00`);
+    return Number.isNaN(month.getTime())
+      ? iso
+      : new Intl.DateTimeFormat('en-PH', {
+          year: 'numeric',
+          month: 'short',
+        }).format(month);
+  }
   const date = new Date(`${iso}T00:00:00`);
   return Number.isNaN(date.getTime())
     ? iso

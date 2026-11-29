@@ -35,4 +35,4 @@ Households in the Poblacion and other served areas can apply for a connection to
 - **Water System Management (Poblacion):** 0905-816-5208
 - **Facebook:** [Santo Niño Water System](https://www.facebook.com/profile.php?id=100080947840395)
 
-The hotline and Facebook page are from the Municipality of Santo Niño website.
+Source: [Hotlines](https://santonino.gov.ph/?page_id=553), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

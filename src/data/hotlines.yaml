@@ -2,7 +2,9 @@
 # Local numbers, Facebook pages, and e-mail addresses come from the Hotlines
 # and Contact Us pages of santonino.gov.ph (gathered 2026-11-29; see
 # docs/official-site/government/hotlines.md and contact-us.md).
-# Numbers marked national work nationwide.
+# Numbers marked national work nationwide. National numbers were checked
+# 2026-11-30: 911 (Emergency 911), 143 (redcross.org.ph), 8888 (Office of
+# the President), 1-6565 and 0908-881-6565 (Contact Center ng Bayan, csc.gov.ph).
 #
 # Fields: name, description, numbers (list), facebook (URL), email,
 #         icon (Lucide icon name), emergency (true = red emergency styling)
@@ -43,7 +45,7 @@ groups:
         icon: 'HeartPulse'
         emergency: true
       - name: 'Philippine Red Cross'
-        description: 'Blood services and emergency assistance (national)'
+        description: '24/7 emergency ambulance and blood services (national)'
         numbers: ['143']
         icon: 'Cross'
         emergency: true
@@ -52,7 +54,7 @@ groups:
     hotlines:
       # The official Hotlines page also lists this number as "AVQO".
       - name: 'Municipal Hotline'
-        description: 'General inquiries, Municipal Hall, Poblacion (Mon–Fri, 8 AM – 5 PM)'
+        description: 'General inquiries, Sto. Niño Municipal Hall (Mon–Fri, 8 AM – 5 PM)'
         numbers: ['0917-562-7773']
         email: 'lgustonino1@gmail.com'
         icon: 'Landmark'

@@ -34,3 +34,5 @@ The municipal gym in Centro Sur is also an evacuation center. Reservations may b
 
 - **General Services Office:** EnP. Robert D. Simeon, General Services Officer
 - **Office of the Mayor:** Municipal Hall
+
+Source: [Executive Department](https://santonino.gov.ph/?page_id=795), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask the General Services Office to confirm.

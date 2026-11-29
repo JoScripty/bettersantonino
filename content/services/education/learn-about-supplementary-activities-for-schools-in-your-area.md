@@ -29,3 +29,5 @@ Learners can join activities outside regular classes, such as sports meets, read
 
 - **Local Youth Development Office:** Ramon M. Daquioag, Local Youth Development Officer · [LYDO on Facebook](https://www.facebook.com/serbisyongkabataan.stonino)
 - **SK Federation:** Hon. Jamaica A. Robles, SK Federation President
+
+Source: [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask the LYDO or your school to confirm.

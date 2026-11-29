@@ -34,4 +34,4 @@ Families affected by typhoons, floods, fires, and other disasters can receive re
 - **MDRRMO:** 0916-604-9218 / 0997-681-8744
 - **Rescue:** 0965-651-3118
 
-The MSWDO's programs (Disaster Response, Cash for Work, Food for Work) are listed on the Social Welfare page of the Municipality of Santo Niño website.
+Source: [Social Welfare](https://santonino.gov.ph/?page_id=5367), [Hotlines](https://santonino.gov.ph/?page_id=553), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

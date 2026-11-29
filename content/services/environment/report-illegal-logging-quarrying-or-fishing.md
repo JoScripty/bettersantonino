@@ -30,4 +30,4 @@ Report environmental crimes, such as cutting trees without a permit, unauthorize
 - **MENRO:** Engr. Dennis I. Piñera, EnP., MENRO-Designate · [MENRO on Facebook](https://www.facebook.com/profile.php?id=100080447322744)
 - **PNP Sto. Niño:** 0906-346-6951 · [PNP on Facebook](https://www.facebook.com/profile.php?id=100068891152796)
 
-The hotlines and Facebook pages are from the Municipality of Santo Niño website.
+Source: [Hotlines](https://santonino.gov.ph/?page_id=553), [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

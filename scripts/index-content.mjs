@@ -40,6 +40,7 @@ function extractDescription(markdown) {
 
 function stripMarkdown(content) {
   return content
+    .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/^#{1,6}\s+/gm, '')
     .replace(/\*\*(.+?)\*\*/gs, '$1')
     .replace(/\*(.+?)\*/gs, '$1')

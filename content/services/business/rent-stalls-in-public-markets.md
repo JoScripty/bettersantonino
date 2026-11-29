@@ -37,3 +37,5 @@ The municipality leases stalls in the Santo Niño public market to vendors.
 
 - **Market Supervisor:** at the public market
 - **BPLO:** Business Permit and Licensing Office, Municipal Hall
+
+Source: [Executive Department](https://santonino.gov.ph/?page_id=795), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask the BPLO to confirm.

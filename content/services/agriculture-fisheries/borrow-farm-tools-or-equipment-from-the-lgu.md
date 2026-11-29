@@ -39,4 +39,4 @@ Agricultural equipment such as reapers must be registered at the **Municipal Tre
 - **Office:** Office of the Municipal Agriculturist, Rosalie S. Tomaneng, Municipal Agriculturist
 - **Facebook:** [MAO Sto. Niño](https://www.facebook.com/profile.php?id=100087824375671)
 
-The equipment registration details come from the [Citizen's Charter of the Municipal Treasury Office](https://santonino.gov.ph/wp-content/uploads/2026/07/4-Municipal-Treasurers-Office.pdf) (service 12).
+Source: [Citizen's Charter of the Municipal Treasury Office](https://santonino.gov.ph/wp-content/uploads/2026/07/4-Municipal-Treasurers-Office.pdf) (service 12) and [Executive Department](https://santonino.gov.ph/?page_id=795), published on the Municipality of Santo Niño website.

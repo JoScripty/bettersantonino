@@ -37,4 +37,4 @@ For cases that need a hospital, the Rural Health Unit will refer you to the righ
 - **Rescue:** 0965-651-3118
 - **MDRRMO:** 0916-604-9218 / 0997-681-8744
 
-Hotline numbers are from the Hotlines page of the Municipality of Santo Niño website.
+Source: [Hotlines](https://santonino.gov.ph/?page_id=553), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

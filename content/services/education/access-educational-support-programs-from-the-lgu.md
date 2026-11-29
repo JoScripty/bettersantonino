@@ -29,3 +29,5 @@ School enrollment data for Santo Niño (2015–2024) is published as a [PDF](htt
 
 - **PESO:** Nelia B. Dannug, Public Employment Service Officer · [PESO on Facebook](https://www.facebook.com/profile.php?id=61558469562946)
 - **DepEd Santo Niño District Office**
+
+Source: [School Data/Enrollment](https://santonino.gov.ph/?page_id=2762), [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask PESO or the DepEd district office to confirm.

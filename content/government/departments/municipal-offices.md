@@ -1,6 +1,6 @@
 # Municipal Offices
 
-A directory of the offices of the Municipality of Santo Niño, Cagayan. All offices are at the Municipal Hall in Poblacion and are open **Monday to Friday, 8:00 AM – 5:00 PM**. For general inquiries, call the municipal hotline at **(+63) 917-562-7773** or e-mail **lgustonino1@gmail.com**.
+A directory of the offices of the Municipality of Santo Niño, Cagayan. All offices are at the Sto. Niño Municipal Hall and are open **Monday to Friday, 8:00 AM – 5:00 PM**. For general inquiries, call the municipal hotline at **(+63) 917-562-7773** or e-mail **lgustonino1@gmail.com**.
 
 ## Directory
 

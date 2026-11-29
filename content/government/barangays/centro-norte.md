@@ -23,27 +23,11 @@ Barangay Centro Norte is one of the 31 barangays of Santo Niño, Cagayan. Its ba
 
 ## History and profile
 
-Barangay Centro Norte was then part of the Poblacion or town proper of the
+Barangay Centro Norte was then part of the Poblacion or town proper of the Municipality. When the said Poblacion that composed of 8 zones was divided into two, authorities named the southern portion composed of Zone 1, Zone 2, Zone 3 and Zone 4 as Centro Sur and the northern portion composed of Zone 5, Zone 6, Zone 7 and Zone 8 as Centro Norte.
 
-Municipality. When the said Poblacion that composed of 8 zones was divided into two,
+There’s no authentic record available which definitely tells the date of the establishment of the barangay. The prominent families that originally occupied the barangay were the Gabriels, the Singsons, the Agustins, the Simeons, the Abedes, the Fayres, the Malamugs, the Manuels, the Formozos, the Correas, the Luzs and the Lazos.
 
-authorities named the southern portion composed of Zone 1, Zone 2, Zone 3 and Zone 4
-
-as Centro Sur and the northern portion composed of Zone 5, Zone 6, Zone 7 and Zone 8
-
-as Centro Norte.
-
-There’s no authentic record available which definitely tells the date of the
-
-establishment of the barangay. The prominent families that originally occupied the
-
-barangay were the Gabriels, the Singsons, the Agustins, the Simeons, the Abedes, the
-
-Fayres, the Malamugs, the Manuels, the Formozos, the Correas, the Luzs and the Lazos.
-
-The prominent of the barangay were as follows:
-
-Name of the Punong Barangay Term/Year
+Past and present Punong Barangays (as listed by the municipality):
 
 - BENJAMIN LAZO (1) 1979-1982
 - ANDRES AGUSTIN (1) 1982-1985

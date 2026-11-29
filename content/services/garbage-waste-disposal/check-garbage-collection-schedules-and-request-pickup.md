@@ -30,4 +30,4 @@ MENRO collects segregated waste from barangays on a regular schedule. Compost bi
 - **Office:** MENRO, Engr. Dennis I. Piñera, EnP., MENRO-Designate
 - **Facebook:** [MENRO Sto. Niño](https://www.facebook.com/profile.php?id=100080447322744)
 
-Garbage collection is listed among MENRO's services on the Environment and Waste Management page of the Municipality of Santo Niño website.
+Source: [Environment and Waste Management](https://santonino.gov.ph/?page_id=5389), [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

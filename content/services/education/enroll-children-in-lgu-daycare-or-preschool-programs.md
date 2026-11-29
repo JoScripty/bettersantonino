@@ -36,3 +36,5 @@ No birth certificate yet? See [Register a Birth](/services/civil-registry/regist
 
 - **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
 - Your barangay's Child Development Worker
+
+Source: [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask the MSWDO to confirm.

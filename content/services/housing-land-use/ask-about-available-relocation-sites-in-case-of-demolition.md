@@ -32,3 +32,5 @@ The municipality's flood susceptibility and landslide maps are on the Maps page 
 
 - **MPDO:** Engr. Dennis I. Piñera, EnP., Municipal Planning and Development Coordinator · [MPDO on Facebook](https://www.facebook.com/profile.php?id=61566331283225)
 - **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
+
+Source: [Maps](https://santonino.gov.ph/?page_id=1012), [Executive Department](https://santonino.gov.ph/?page_id=795), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website. The steps above are general guidance and are not in the Citizen's Charter; ask the MPDO or MSWDO to confirm.

@@ -34,4 +34,4 @@ Local entrepreneurs, MSMEs, and farmers can show their products during the town 
 - **Municipal Tourism Office:** [Facebook page](https://www.facebook.com/stoninotourismoffice)
 - **DTI Cagayan Provincial Office**
 
-Local products are listed on the Products & Delicacies page of the Municipality of Santo Niño website.
+Source: [Products & Delicacies](https://santonino.gov.ph/?page_id=4336), [the home page Quick Links](https://santonino.gov.ph/), published on the Municipality of Santo Niño website.

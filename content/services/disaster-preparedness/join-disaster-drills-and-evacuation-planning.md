@@ -44,4 +44,4 @@ Water, ready-to-eat food for 3 days, flashlight and batteries, power bank, first
 - **MDRRMO:** 0916-604-9218 / 0997-681-8744
 - **Rescue:** 0965-651-3118
 
-The MDRRMO's services are listed on the Disaster Risk Management page of the Municipality of Santo Niño website.
+Source: [Disaster Risk Management](https://santonino.gov.ph/?page_id=5384), [Hotlines](https://santonino.gov.ph/?page_id=553), published on the Municipality of Santo Niño website.

@@ -38,4 +38,4 @@ Know your flood risk: the municipality's flood susceptibility, landslide, and ma
 
 <!-- TODO: Add the official MDRRMO advisory channel (Facebook page or radio) if one exists. -->
 
-The hotlines are from the Hotlines page of the Municipality of Santo Niño website.
+Source: [Hotlines](https://santonino.gov.ph/?page_id=553), published on the Municipality of Santo Niño website.

@@ -31,4 +31,4 @@ Help keep roads and drainage safe. Report potholes, damaged bridges, clogged can
 - **Office:** Municipal Engineering Office, Engr. Zoilo P. Piñera, Municipal Engineer
 - **Emergencies:** Rescue 0965-651-3118 · MDRRMO 0916-604-9218 / 0997-681-8744
 
-The office head and hotlines are from the Municipality of Santo Niño website.
+Source: [Executive Department](https://santonino.gov.ph/?page_id=795), [Hotlines](https://santonino.gov.ph/?page_id=553), published on the Municipality of Santo Niño website.

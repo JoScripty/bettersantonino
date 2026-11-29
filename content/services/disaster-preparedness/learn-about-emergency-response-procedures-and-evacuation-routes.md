@@ -69,4 +69,4 @@ Know where to go before a disaster strikes. Barangays along the Cagayan and Chic
 
 See also [Emergency Hotlines](/hotlines).
 
-The evacuation centers and hotlines are from the Municipality of Santo Niño website.
+Source: [Evacuation Centers](https://santonino.gov.ph/?page_id=536), [Hotlines](https://santonino.gov.ph/?page_id=553), published on the Municipality of Santo Niño website.
