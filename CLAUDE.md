@@ -6,16 +6,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 npm run dev            # Start development server (localhost:5173)
-npm run build          # TypeScript check + Vite production build
+npm run build          # TypeScript check + Vite build + dist/sitemap.xml
 npm run lint           # Run ESLint
 npm run lint:fix       # Auto-fix ESLint issues
 npm run format         # Format with Prettier
-npm run dev:yaml       # Convert YAML to JSON, then start dev server
-npm run setup          # Interactive setup script for new installations
+npm run preview        # Serve the production build locally
+npm run og-image       # Re-render og-image.png, favicon.ico, and app icons from the site logo
 npm run index-content  # Index content into Meilisearch (optional)
 ```
 
 Pre-commit hook runs `lint-staged` automatically (ESLint + Prettier on staged files).
+
+### Deployment
+
+The site deploys to Vercel at https://bettersantonino.org (`vercel.json`: SPA rewrite, cache and security headers). `site.websiteUrl` (`VITE_WEBSITE_URL`) feeds canonical URLs, link previews, and `scripts/generate-sitemap.mjs`. Static link-preview tags live in `index.html` because Facebook and Messenger don't run JavaScript; `src/components/SEO.tsx` sets the per-page ones.
 
 ## Architecture
 
@@ -42,7 +46,7 @@ Menus are built in `src/data/navigation.ts`, which also defines `transparencySec
 
 #### Services (`content/services/`) and Government (`content/government/`)
 
-1. **`src/data/services.yaml`** / **`src/data/government.yaml`** — Top-level categories (`category`, `slug`, `icon`, `description`). `icon` must be a valid Lucide React icon name.
+1. **`src/data/services.yaml`** / **`src/data/government.yaml`** — Top-level categories (`category`, `slug`, `icon`, `description`). `icon` must be a Lucide icon name registered in `src/lib/icons.ts` (only those icons are bundled).
 2. **`content/{services|government}/{category-slug}/index.yaml`** — Pages in the category (`pages:` with `name`, `slug`, `description`; optional `layout: grid|list`, `title`, `description`, and `searchable: true` to show a filter box above the cards). Each `name` must match the page's `# Title`. Service categories can also have `office` (`name`, `head`, `headTitle`, `phone`, `facebook`, `charter` PDF link) and `forms` (`name`, `url`), shown in the "Office in charge" panel (`src/components/services/OfficePanel.tsx`).
 3. **`content/{services|government}/{category-slug}/{page-slug}.md`** — Page content.
 

@@ -1,6 +1,5 @@
 import { Link, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
-import * as LucideIcons from 'lucide-react';
 import { ArrowRight, ChevronDown, ExternalLink, FileText } from 'lucide-react';
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import Section from '../components/ui/Section';
@@ -25,18 +24,14 @@ import {
   type Measure,
 } from '../lib/transparencyLoader';
 import { cn } from '../lib/utils';
+import { getIcon, type IconType } from '../lib/icons';
 import NotFound from './NotFound';
 
 type SectionSlug = (typeof transparencySections)[number]['slug'];
 
-type IconType = React.ComponentType<{ className?: string }>;
-
 /** Lucide icon for each section, resolved once at module load. */
 const sectionIcons = Object.fromEntries(
-  transparencySections.map(s => [
-    s.slug,
-    LucideIcons[s.icon as keyof typeof LucideIcons] as IconType,
-  ])
+  transparencySections.map(s => [s.slug, getIcon(s.icon, FileText)])
 ) as Record<SectionSlug, IconType>;
 
 const linkClass =

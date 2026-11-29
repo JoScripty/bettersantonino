@@ -25,17 +25,23 @@ export const site = {
     'A community-run guide to the services and public records of Santo Niño, Cagayan.',
   disclaimer:
     'BetterSantoNiño.org is an independent community project. It is not the official website of the Municipality of Santo Niño and is not affiliated with the municipal government.',
-  /** Contact details of the organization (TODO: fill in) */
+  /** E-mail of this website's team (optional; hidden when empty) */
   email: env.VITE_CONTACT_EMAIL || '',
   /** Municipal Hall details, shown as government contact information */
   lguAddress:
-    env.VITE_ADDRESS || 'Municipal Hall, Poblacion, Santo Niño, Cagayan',
+    env.VITE_ADDRESS ||
+    'Sto. Niño Municipal Hall, Municipal Road, Santo Niño, Cagayan',
   /** Municipal hotline for general inquiries (santonino.gov.ph Contact Us) */
   lguPhone: env.VITE_CONTACT_PHONE || '(+63) 917-562-7773',
   /** Municipal e-mail (santonino.gov.ph Contact Us) */
   lguEmail: env.VITE_LGU_EMAIL || 'lgustonino1@gmail.com',
   officeHours: env.VITE_OFFICE_HOURS || 'Monday to Friday, 8:00 AM – 5:00 PM',
-  websiteUrl: env.VITE_WEBSITE_URL || '',
+  /** Public address of this website, without a trailing slash */
+  websiteUrl: String(
+    env.VITE_WEBSITE_URL || 'https://bettersantonino.org'
+  ).replace(/\/+$/, ''),
+  /** The municipal government's own (official) website */
+  officialUrl: 'https://santonino.gov.ph',
   social: {
     facebook: env.VITE_FACEBOOK_URL || '',
     youtube: env.VITE_YOUTUBE_URL || '',

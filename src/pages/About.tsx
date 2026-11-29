@@ -103,10 +103,18 @@ export default function About() {
             use on a phone.
           </p>
           <p className="mb-6 max-w-3xl text-gray-700">
-            The information comes from the {site.lguName} website
-            (santonino.gov.ph) and its Citizen’s Charter. Each page says where
-            its information came from, and documents link to the files on the
-            municipality’s site.
+            The information comes from the {site.lguName} website (
+            <a
+              href={site.officialUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              santonino.gov.ph
+            </a>
+            ) and its Citizen’s Charter. Each page says where its information
+            came from, and documents link to the files on the municipality’s
+            site.
           </p>
 
           <div className="mb-8 flex max-w-3xl gap-3 rounded-lg border border-warning-200 bg-warning-50 p-4 text-warning-900">
@@ -114,7 +122,16 @@ export default function About() {
             <p className="text-sm">
               <span className="font-semibold">Not an official website.</span>{' '}
               {site.disclaimer} For official transactions, visit or call the
-              Municipal Hall.
+              Municipal Hall, or go to the official website at{' '}
+              <a
+                href={site.officialUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold underline"
+              >
+                santonino.gov.ph
+              </a>
+              .
             </p>
           </div>
 

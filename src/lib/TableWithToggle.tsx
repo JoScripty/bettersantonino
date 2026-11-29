@@ -75,7 +75,8 @@ const parseTable = (children: ReactNode): ParsedTable => {
 
 const cardClass = 'rounded-lg border border-gray-200 bg-white';
 const labelClass = 'text-sm font-semibold text-gray-900';
-const valueClass = 'mt-1 text-base text-gray-700 break-words';
+const valueClass =
+  'mt-1 min-w-0 text-base text-gray-700 [overflow-wrap:anywhere]';
 
 export const TableWithToggle = ({
   children,
@@ -106,10 +107,10 @@ export const TableWithToggle = ({
       .join(' ');
 
     return (
-      <div className="mb-6">
+      <div className="mb-6 overflow-x-auto">
         <table
           {...tableProps}
-          className={`${keyValueTableClass} hidden sm:table`}
+          className={`${keyValueTableClass} hidden table-fixed sm:table`}
         >
           <tbody className={theme.components.tbody}>
             {rows.map((cells, rowIndex) => (
@@ -123,7 +124,7 @@ export const TableWithToggle = ({
                 {cells.slice(1).map((cell, cellIndex) => (
                   <td
                     key={cellIndex}
-                    className={`${theme.components.td ?? ''} align-top break-words`}
+                    className={`${theme.components.td ?? ''} [overflow-wrap:anywhere]`}
                   >
                     {cell}
                   </td>

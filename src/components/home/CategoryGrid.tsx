@@ -1,10 +1,8 @@
-import * as LucideIcons from 'lucide-react';
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import { Link } from 'react-router';
 import { Text } from '../ui/Text';
 import type { Category } from '../../data/yamlLoader';
-
-type IconType = React.ComponentType<{ className?: string }>;
+import { getIcon } from '../../lib/icons';
 
 interface CategoryGridProps {
   categories: Category[];
@@ -21,10 +19,9 @@ export default function CategoryGrid({
   badges,
 }: CategoryGridProps) {
   return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {categories.map(category => {
-        const Icon = LucideIcons[category.icon as keyof typeof LucideIcons] as
-          IconType | undefined;
+        const Icon = getIcon(category.icon);
 
         return (
           <Card
@@ -41,7 +38,7 @@ export default function CategoryGrid({
                   <div className="shrink-0 rounded-md bg-primary-100 p-3 text-primary-600">
                     {Icon && <Icon className="h-6 w-6" />}
                   </div>
-                  <h3 className="text-lg font-semibold text-gray-900">
+                  <h3 className="min-w-0 hyphens-auto break-words text-lg font-semibold text-gray-900">
                     {category.category}
                   </h3>
                 </div>

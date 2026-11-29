@@ -1,0 +1,33 @@
+<!doctype html>
+<!--
+  Source for the favicons (favicon.ico, icon-192.png, icon-512.png): the
+  BetterSantoNiño.org logo on a transparent square. Not the municipal seal.
+  Rebuild with: npm run og-image
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: transparent;
+      }
+      img {
+        display: block;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="../../public/images/logo.webp" alt="" />
+    <script>
+      // The icon size in pixels comes from the URL: favicon.html#32
+      const size = `${Number(location.hash.slice(1)) || 512}px`;
+      const img = document.querySelector('img');
+      img.style.width = size;
+      img.style.height = size;
+    </script>
+  </body>
+</html>

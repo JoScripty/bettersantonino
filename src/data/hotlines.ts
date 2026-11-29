@@ -1,8 +1,7 @@
 import * as yaml from 'js-yaml';
-import * as LucideIcons from 'lucide-react';
+import { Phone } from 'lucide-react';
 import hotlinesYaml from './hotlines.yaml?raw';
-
-type IconType = React.ComponentType<{ className?: string }>;
+import { getIcon, type IconType } from '../lib/icons';
 
 export interface Hotline {
   name: string;
@@ -35,9 +34,7 @@ export const hotlineGroups: HotlineGroup[] = (raw.groups ?? []).map(group => ({
     ...h,
     numbers: (h.numbers ?? []).map(String),
     emergency: Boolean(h.emergency),
-    icon:
-      (LucideIcons[h.icon as keyof typeof LucideIcons] as IconType) ??
-      LucideIcons.Phone,
+    icon: getIcon(h.icon, Phone),
   })),
 }));
 

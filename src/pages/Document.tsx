@@ -62,7 +62,7 @@ export default function Document({
 
   if (!current) {
     return (
-      <Section className="p-3 mb-12">
+      <Section className="pb-16">
         <Banner type="info" description="Loading document..." />
       </Section>
     );
@@ -101,21 +101,23 @@ export default function Document({
         }
         keywords={`${documentSlug}, government services, public services, local government`}
       />
-      <Section className="p-3 mb-12">
-        <Breadcrumbs className="mb-8" items={breadcrumbs} />
-        <Card className="mb-8 markdown-content">
-          <CardHeader>
-            {/* skipHtml drops raw HTML such as <!-- TODO --> comments, which
+      <Section className="pb-16">
+        <div className="mx-auto max-w-4xl">
+          <Breadcrumbs className="mb-8" items={breadcrumbs} />
+          <Card className="markdown-content">
+            <CardHeader>
+              {/* skipHtml drops raw HTML such as <!-- TODO --> comments, which
                 react-markdown otherwise prints as literal text. */}
-            <ReactMarkdown
-              remarkPlugins={[remarkGfm]}
-              components={markdownComponents}
-              skipHtml
-            >
-              {markdownContent.content}
-            </ReactMarkdown>
-          </CardHeader>
-        </Card>
+              <ReactMarkdown
+                remarkPlugins={[remarkGfm]}
+                components={markdownComponents}
+                skipHtml
+              >
+                {markdownContent.content}
+              </ReactMarkdown>
+            </CardHeader>
+          </Card>
+        </div>
       </Section>
     </>
   );

@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { useLocation } from 'react-router';
 import { lguFullName, site } from '../config/site';
 
 interface SEOProps {
@@ -6,10 +7,19 @@ interface SEOProps {
   description?: string;
   keywords?: string;
   image?: string;
+  /** Full URL of the page; defaults to the site URL plus the current path. */
   url?: string;
   type?: string;
   siteName?: string;
+  /** Keep this page out of search results (used by the 404 page). */
+  noindex?: boolean;
 }
+
+/** Makes a site-relative path such as "/og-image.png" absolute. */
+const absolute = (pathOrUrl: string) =>
+  /^https?:\/\//.test(pathOrUrl)
+    ? pathOrUrl
+    : `${site.websiteUrl}${pathOrUrl.startsWith('/') ? '' : '/'}${pathOrUrl}`;
 
 export default function SEO({
   title,
@@ -19,71 +29,55 @@ export default function SEO({
   url,
   type = 'website',
   siteName = site.name,
+  noindex = false,
 }: SEOProps) {
-  const defaultTitle = `${siteName} - Community portal for ${site.shortName}, ${site.province}`;
+  const { pathname } = useLocation();
+
+  const defaultTitle = `${siteName} | Community portal for ${site.shortName}, ${site.province}`;
   const defaultDescription =
     import.meta.env.VITE_SITE_DESCRIPTION ||
     `${siteName} is an independent community guide to the services and public records of ${lguFullName}. Not an official government website.`;
   const defaultKeywords =
     import.meta.env.VITE_SITE_KEYWORDS ||
-    'government, local government, services, public services, civic services';
+    `${site.shortName}, ${site.province}, ${site.lguName}, services, hotlines, public records, community portal`;
 
   const fullTitle = title ? `${title} | ${siteName}` : defaultTitle;
   const fullDescription = description || defaultDescription;
   const fullKeywords = keywords || defaultKeywords;
-  const fullUrl = url || import.meta.env.VITE_WEBSITE_URL || '';
-  const fullImage =
-    image || import.meta.env.VITE_OG_IMAGE_URL || `${fullUrl}/og-image.jpg`;
+  // Canonical URLs have no trailing slash, except the home page.
+  const path = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
+  const fullUrl = url || absolute(path);
+  const fullImage = absolute(
+    image || import.meta.env.VITE_OG_IMAGE_URL || '/og-image.png'
+  );
   const twitterHandle = import.meta.env.VITE_TWITTER_HANDLE || '';
 
   return (
     <Helmet>
-      {/* Basic Meta Tags */}
       <title>{fullTitle}</title>
       <meta name="description" content={fullDescription} />
       <meta name="keywords" content={fullKeywords} />
-      <meta name="author" content={siteName} />
-      <meta name="robots" content="index, follow" />
-      <meta name="language" content="English" />
-      <meta name="revisit-after" content="7 days" />
+      <meta
+        name="robots"
+        content={noindex ? 'noindex, follow' : 'index, follow'}
+      />
+      <link rel="canonical" href={fullUrl} />
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={type} />
-      {fullUrl && <meta property="og:url" content={fullUrl} />}
+      <meta property="og:url" content={fullUrl} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={fullDescription} />
       <meta property="og:image" content={fullImage} />
       <meta property="og:site_name" content={siteName} />
-      <meta property="og:locale" content="en_US" />
+      <meta property="og:locale" content="en_PH" />
 
-      {/* Twitter */}
-      <meta property="twitter:card" content="summary_large_image" />
-      {fullUrl && <meta property="twitter:url" content={fullUrl} />}
-      <meta property="twitter:title" content={fullTitle} />
-      <meta property="twitter:description" content={fullDescription} />
-      <meta property="twitter:image" content={fullImage} />
-      {twitterHandle && (
-        <meta property="twitter:site" content={twitterHandle} />
-      )}
-
-      {/* Additional Meta Tags */}
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
-      <meta name="theme-color" content="#0052bc" />
-
-      {/* Canonical URL (only when VITE_WEBSITE_URL or `url` is set) */}
-      {fullUrl && <link rel="canonical" href={fullUrl} />}
-
-      {/* Favicon. TODO: replace public/favicon.svg with the municipal seal */}
-      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-      {/* Preconnect to external domains */}
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link
-        rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossOrigin="anonymous"
-      />
+      {/* Twitter / X */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={fullTitle} />
+      <meta name="twitter:description" content={fullDescription} />
+      <meta name="twitter:image" content={fullImage} />
+      {twitterHandle && <meta name="twitter:site" content={twitterHandle} />}
     </Helmet>
   );
 }

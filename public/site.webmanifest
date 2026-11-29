@@ -1,0 +1,13 @@
+{
+  "name": "BetterSantoNiño.org",
+  "short_name": "Santo Niño",
+  "description": "An independent community guide to the services and public records of Santo Niño, Cagayan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0052bc",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

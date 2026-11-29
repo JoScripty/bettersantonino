@@ -134,7 +134,7 @@ export default function RecordTable<T>({
       ) : (
         <>
           {/* Desktop table */}
-          <div className="hidden overflow-x-auto rounded-lg border border-gray-200 md:block">
+          <div className="hidden overflow-x-auto rounded-lg border border-gray-200 lg:block">
             <table className="w-full text-left text-sm">
               <thead className="bg-gray-50 text-xs uppercase tracking-wide text-gray-600">
                 <tr>
@@ -176,7 +176,7 @@ export default function RecordTable<T>({
           </div>
 
           {/* Mobile cards */}
-          <ul className="space-y-3 md:hidden">
+          <ul className="space-y-3 lg:hidden">
             {visible.map(row => (
               <li
                 key={rowKey(row)}
@@ -190,7 +190,9 @@ export default function RecordTable<T>({
                   {columns.slice(1).map(col => (
                     <div key={col.label} className="contents">
                       <dt className="text-gray-500">{col.label}</dt>
-                      <dd className="text-gray-800">{col.render(row)}</dd>
+                      <dd className="min-w-0 break-words text-gray-800">
+                        {col.render(row)}
+                      </dd>
                     </div>
                   ))}
                 </dl>

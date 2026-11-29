@@ -52,7 +52,7 @@ const Navbar: React.FC = () => {
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       {/* Top bar */}
       <div className="bg-slate-50 border-b border-slate-200 text-slate-600">
-        <div className="container mx-auto px-4 flex justify-end items-center gap-4 h-8 text-[10px]">
+        <div className="container mx-auto px-4 flex justify-end items-center gap-4 h-8 text-xs">
           <div className="flex min-w-0 items-center gap-3 sm:gap-4">
             <TopBarStatus />
             <Link
@@ -97,7 +97,18 @@ const Navbar: React.FC = () => {
           {/* Desktop navigation (centered) */}
           <div className="hidden lg:flex items-center justify-center gap-1">
             {mainNavigation.map(item => (
-              <div key={item.label} className="relative group">
+              <div
+                key={item.label}
+                className="relative group flex items-center"
+                onBlur={e => {
+                  if (!e.currentTarget.contains(e.relatedTarget)) {
+                    setActiveMenu(null);
+                  }
+                }}
+                onKeyDown={e => {
+                  if (e.key === 'Escape') setActiveMenu(null);
+                }}
+              >
                 <NavLink
                   to={item.href}
                   className={({ isActive }) =>
@@ -110,15 +121,32 @@ const Navbar: React.FC = () => {
                   }
                 >
                   {label(item.label)}
-                  {item.children && (
-                    <ChevronDown
-                      className="ml-1 h-4 w-4 transition-transform group-hover:rotate-180"
-                      aria-hidden="true"
-                    />
-                  )}
                 </NavLink>
                 {item.children && (
-                  <div className="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-150 z-50">
+                  // Opens the menu on tap, for touch screens without hover.
+                  <button
+                    type="button"
+                    onClick={() => toggleSubmenu(item.label)}
+                    aria-expanded={activeMenu === item.label}
+                    aria-label={`${label(item.label)} menu`}
+                    className="-ml-2 rounded-md p-2 text-gray-700 hover:text-primary-600"
+                  >
+                    <ChevronDown
+                      className={cn(
+                        'h-4 w-4 transition-transform group-hover:rotate-180',
+                        activeMenu === item.label && 'rotate-180'
+                      )}
+                      aria-hidden="true"
+                    />
+                  </button>
+                )}
+                {item.children && (
+                  <div
+                    className={cn(
+                      'absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-150 z-50',
+                      activeMenu === item.label && 'opacity-100 visible'
+                    )}
+                  >
                     <div
                       className="py-2 rounded-lg shadow-lg bg-white ring-1 ring-black/5"
                       role="menu"
@@ -129,6 +157,7 @@ const Navbar: React.FC = () => {
                           to={child.href}
                           className="block px-4 py-2 text-sm text-gray-700 hover:bg-primary-50 hover:text-primary-700"
                           role="menuitem"
+                          onClick={() => setActiveMenu(null)}
                         >
                           {child.label}
                         </Link>
@@ -187,11 +216,11 @@ const Navbar: React.FC = () => {
       <div
         id="mobile-menu"
         className={cn(
-          'lg:hidden max-h-[calc(100vh-7rem)] overflow-y-auto',
+          'lg:hidden max-h-[calc(100dvh-7rem)] overflow-y-auto',
           isOpen ? 'block' : 'hidden'
         )}
       >
-        <div className="container mx-auto px-2 pt-2 pb-4 space-y-1 border-t border-gray-200 bg-white">
+        <div className="container mx-auto pt-2 pb-4 space-y-1 border-t border-gray-200 bg-white">
           {mainNavigation.map(item =>
             item.children ? (
               <div key={item.label}>
@@ -215,7 +244,10 @@ const Navbar: React.FC = () => {
                       to={item.href}
                       className="block px-4 py-2 text-sm font-semibold text-primary-700"
                     >
-                      All {item.label}
+                      {t('navbar.all', {
+                        label: label(item.label),
+                        defaultValue: 'All {{label}}',
+                      })}
                     </Link>
                     {item.children.map(child => (
                       <Link

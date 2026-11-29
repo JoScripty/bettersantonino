@@ -17,7 +17,7 @@ export default function NotFound() {
   const { t } = useTranslation('common');
   return (
     <>
-      <SEO title={t('notFound.title', 'Page not found')} />
+      <SEO title={t('notFound.title', 'Page not found')} noindex />
       <Section className="py-20 text-center">
         <p className="text-6xl font-bold text-primary-600 mb-4">404</p>
         <Heading level={2}>{t('notFound.title', 'Page not found')}</Heading>

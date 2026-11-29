@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import * as LucideIcons from 'lucide-react';
 import { Search } from 'lucide-react';
 import { Banner } from '@bettergov/kapwa/banner';
 import Section from '../ui/Section';
@@ -10,13 +9,12 @@ import PageCardList from '../ui/PageCardList';
 import OfficePanel from '../services/OfficePanel';
 import SEO from '../SEO';
 import { normalize } from '../../lib/localSearch';
+import { icons } from '../../lib/icons';
 import {
   getCategorySubcategories,
   type Category,
   type CategoryIndex,
 } from '../../data/yamlLoader';
-
-type IconType = React.ComponentType<{ className?: string }>;
 
 interface CategoryPageProps {
   /** Slug from the URL. */
@@ -47,8 +45,8 @@ export default function CategoryPage({
   const [query, setQuery] = useState('');
 
   const categoryData = categories.find(c => c.slug === slug);
-  const Icon = LucideIcons[categoryData?.icon as keyof typeof LucideIcons] as
-    IconType | undefined;
+  // A lookup, not a call, so the linter knows no component is created here.
+  const Icon = categoryData ? icons[categoryData.icon] : undefined;
   const categoryIndex = loaded && loaded.slug === slug ? loaded.index : null;
 
   useEffect(() => {
@@ -157,7 +155,7 @@ export default function CategoryPage({
                 </Text>
               )}
             </div>
-            <aside className="lg:sticky lg:top-24 lg:self-start">
+            <aside className="lg:sticky lg:top-28 lg:max-h-[calc(100dvh-8rem)] lg:self-start lg:overflow-y-auto">
               <OfficePanel
                 office={categoryIndex.office}
                 forms={categoryIndex.forms}

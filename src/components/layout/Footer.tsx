@@ -8,6 +8,7 @@ import {
   Phone,
   Mail,
   Clock,
+  Globe,
   HandCoins,
 } from 'lucide-react';
 import { Link } from 'react-router';
@@ -57,6 +58,17 @@ const Footer: React.FC = () => {
             <p className="mb-5 max-w-sm text-sm text-white/70">
               {site.disclaimer}
             </p>
+            {site.email && (
+              <p className="mb-5 flex gap-2 text-sm text-white/70">
+                <Mail className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                <a
+                  href={`mailto:${site.email}`}
+                  className="break-all hover:text-white"
+                >
+                  {site.email}
+                </a>
+              </p>
+            )}
             <div className="inline-flex items-center gap-2.5 rounded-lg bg-white/10 px-3 py-2 text-sm font-medium leading-tight ring-1 ring-white/20">
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white/15">
                 <HandCoins className="h-4 w-4" aria-hidden="true" />
@@ -71,7 +83,7 @@ const Footer: React.FC = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-2 xl:grid-cols-4">
             <div>
               <h2 className={headingClass}>Municipal Hall</h2>
               <ul className="space-y-3 text-sm text-white/70">
@@ -92,17 +104,26 @@ const Footer: React.FC = () => {
                   <Clock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
                   {site.officeHours}
                 </li>
-                {site.email && (
-                  <li className="flex gap-2">
-                    <Mail className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-                    <a
-                      href={`mailto:${site.email}`}
-                      className="break-all hover:text-white"
-                    >
-                      {site.email}
-                    </a>
-                  </li>
-                )}
+                <li className="flex gap-2">
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <a
+                    href={`mailto:${site.lguEmail}`}
+                    className="break-all hover:text-white"
+                  >
+                    {site.lguEmail}
+                  </a>
+                </li>
+                <li className="flex gap-2">
+                  <Globe className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <a
+                    href={site.officialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white"
+                  >
+                    Official website: santonino.gov.ph
+                  </a>
+                </li>
               </ul>
             </div>
 
@@ -141,7 +162,7 @@ const Footer: React.FC = () => {
             © {year} {site.name}.{' '}
             {t(
               'footer.rights',
-              'All content is in the public domain unless otherwise stated.'
+              'Compiled from public records of the Municipality of Santo Niño. Always confirm with the office concerned.'
             )}
           </p>
           {footerNavigation.socialLinks.length > 0 && (

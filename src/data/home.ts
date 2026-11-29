@@ -1,8 +1,7 @@
 import * as yaml from 'js-yaml';
-import * as LucideIcons from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import homeYaml from './home.yaml?raw';
-
-type IconType = React.ComponentType<{ className?: string }>;
+import { getIcon, type IconType } from '../lib/icons';
 
 export interface HomeFact {
   label: string;
@@ -29,7 +28,5 @@ export const homeFacts: HomeFact[] = (raw.facts ?? []).map(fact => ({
 export const popularLinks: PopularLink[] = (raw.popular ?? []).map(link => ({
   label: link.label,
   to: link.to,
-  icon:
-    (LucideIcons[link.icon as keyof typeof LucideIcons] as IconType) ??
-    LucideIcons.ArrowRight,
+  icon: getIcon(link.icon, ArrowRight),
 }));

@@ -188,9 +188,9 @@ A: [Clear, helpful answer]
 Use tables for structured information:
 
 ```markdown
-| Service         | Location           | Hours            | Contact        |
-| --------------- | ------------------ | ---------------- | -------------- |
-| Health Check-up | City Health Office | Mon-Fri, 8AM-5PM | (032) 123-4567 |
+| Service         | Office                  | Hours            | Contact       |
+| --------------- | ----------------------- | ---------------- | ------------- |
+| Health Check-up | Municipal Health Office | Mon-Fri, 8AM-5PM | 0953-194-8128 |
 ```
 
 #### Lists

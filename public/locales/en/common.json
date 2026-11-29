@@ -40,7 +40,7 @@
     "description": "The page you are looking for does not exist or may have been moved."
   },
   "footer": {
-    "rights": "All content is in the public domain unless otherwise stated.",
+    "rights": "Compiled from public records of the Municipality of Santo Niño. Always confirm with the office concerned.",
     "cost": "Cost to the people of {{place}}:"
   },
   "navbar": {
@@ -48,7 +48,8 @@
     "government": "Government",
     "transparency": "Transparency",
     "aboutus": "About Us",
-    "hotlines": "Hotlines"
+    "hotlines": "Hotlines",
+    "all": "All {{label}}"
   },
   "about": {
     "title": "About",

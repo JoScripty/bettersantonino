@@ -4,7 +4,7 @@ import { isPlaceholder, telHref, type Hotline } from '../../data/hotlines';
 import { cn } from '../../lib/utils';
 
 const linkClass =
-  'inline-flex items-center gap-1.5 text-sm font-medium text-primary-700 hover:underline focus:outline-none focus:ring-2 focus:ring-primary-300 rounded-sm';
+  'inline-flex min-w-0 max-w-full items-center gap-1.5 text-sm font-medium text-primary-700 hover:underline focus:outline-none focus:ring-2 focus:ring-primary-300 rounded-sm';
 
 /** A hotline card: emergency entries use red accents, others primary. */
 export default function HotlineCard({ hotline }: { hotline: Hotline }) {
@@ -70,8 +70,8 @@ export default function HotlineCard({ hotline }: { hotline: Hotline }) {
               )}
               {hotline.email && (
                 <a href={`mailto:${hotline.email}`} className={linkClass}>
-                  <Mail className="h-4 w-4" aria-hidden="true" />
-                  {hotline.email}
+                  <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span className="min-w-0 break-all">{hotline.email}</span>
                 </a>
               )}
             </div>

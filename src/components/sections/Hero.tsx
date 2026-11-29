@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from 'react';
+import { Fragment, useId, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, Search } from 'lucide-react';
@@ -13,6 +13,10 @@ const factColors = [
   'text-secondary-300',
   'text-primary-200',
 ];
+
+/** "BetterSantoNiño.org" → ["Better", "Santo", "Niño", ".org"], so the
+ *  name can wrap between words instead of in the middle of one. */
+const nameParts: string[] = String(site.name).split(/(?=[A-Z.])/);
 
 export default function Hero() {
   const { t } = useTranslation('common');
@@ -38,8 +42,13 @@ export default function Hero() {
             <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-white/80">
               {t('hero.welcome')}
             </p>
-            <h1 className="mb-4 break-words text-4xl font-bold leading-tight md:text-5xl">
-              {site.name}
+            <h1 className="mb-4 break-words text-3xl font-bold leading-tight sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl">
+              {nameParts.map((part, i) => (
+                <Fragment key={i}>
+                  {i > 0 && <wbr />}
+                  {part}
+                </Fragment>
+              ))}
             </h1>
             <p className="max-w-xl text-white/90">{t('hero.subtitle')}</p>
 

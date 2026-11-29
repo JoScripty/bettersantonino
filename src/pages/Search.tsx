@@ -73,7 +73,7 @@ export default function Search() {
   return (
     <>
       <SEO title="Search" />
-      <Section className="mb-12">
+      <Section className="pb-16">
         <div className="mx-auto max-w-3xl">
           <Heading level={2}>Search</Heading>
           <div className="relative mb-8">
