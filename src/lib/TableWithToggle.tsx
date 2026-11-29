@@ -1,297 +1,187 @@
 /**
- * Table component with view toggle functionality
+ * Responsive Markdown table: a regular table from 640px (Tailwind `sm`) up,
+ * stacked cards below that.
+ *
+ * A table whose header cells are all empty (the service-page summary tables,
+ * written `|   |   |`) is a key/value list: it renders without the empty
+ * header row, with the first column as each row's label.
  */
 
 import {
-  type ReactNode,
+  Children,
+  isValidElement,
+  type CSSProperties,
   type HTMLAttributes,
-  useState,
-  useMemo,
-  useEffect,
+  type ReactNode,
 } from 'react';
-import { Table, List } from 'lucide-react';
+import { type ExtraProps } from 'react-markdown';
 import { type TypographyTheme } from './typographyThemes';
 
-// Helper functions to extract text from React children
-const extractTextFromChildren = (children: ReactNode): string[] => {
-  const texts: string[] = [];
+interface MarkdownElementProps {
+  children?: ReactNode;
+  node?: ExtraProps['node'];
+}
 
-  const processNode = (node: ReactNode): void => {
-    if (typeof node === 'string') {
-      const trimmed = node.trim();
-      if (trimmed) texts.push(trimmed);
-    } else if (typeof node === 'number') {
-      texts.push(node.toString());
-    } else if (Array.isArray(node)) {
-      node.forEach(processNode);
-    } else if (node && typeof node === 'object' && 'props' in node) {
-      const nodeProps = node as { props?: { children?: ReactNode } };
-      if (nodeProps.props?.children) {
-        processNode(nodeProps.props.children);
-      }
-    }
-  };
+interface ParsedTable {
+  headers: ReactNode[];
+  rows: ReactNode[][];
+}
 
-  processNode(children);
-  return texts;
+const childrenOf = (node: ReactNode): ReactNode =>
+  isValidElement<MarkdownElementProps>(node) ? node.props.children : undefined;
+
+/** The HTML tag an element renders, including react-markdown components. */
+const tagNameOf = (node: ReactNode): string | undefined => {
+  if (!isValidElement<MarkdownElementProps>(node)) return undefined;
+  return typeof node.type === 'string' ? node.type : node.props.node?.tagName;
 };
 
-const extractRowsFromChildren = (
-  children: ReactNode
-): Array<Record<string, string>> => {
-  const rows: Array<Record<string, string>> = [];
+const textOf = (node: ReactNode): string =>
+  Children.toArray(node)
+    .map(child =>
+      typeof child === 'string' || typeof child === 'number'
+        ? String(child)
+        : textOf(childrenOf(child))
+    )
+    .join('');
 
-  const processNode = (node: ReactNode): void => {
-    if (Array.isArray(node)) {
-      node.forEach(processNode);
-    } else if (node && typeof node === 'object' && 'props' in node) {
-      const nodeProps = node as {
-        props?: { children?: ReactNode; className?: string };
-        key?: string;
-      };
+const isBlank = (node: ReactNode) => textOf(node).trim() === '';
 
-      // Check if this is a table row (tr element) by key or className
-      if (
-        nodeProps.key?.includes('tr') ||
-        nodeProps.props?.className?.includes('tr')
-      ) {
-        // Extract text from all direct children (td/th elements)
-        const cellTexts = extractTextFromChildren(nodeProps.props?.children);
+/** Collects header and body cell contents from the table's children. */
+const parseTable = (children: ReactNode): ParsedTable => {
+  const headers: ReactNode[] = [];
+  const rows: ReactNode[][] = [];
 
-        if (cellTexts.length > 0) {
-          const row: Record<string, string> = {};
-          cellTexts.forEach((text, index) => {
-            row[`column_${index}`] = text;
-          });
-          rows.push(row);
-        }
-      } else if (nodeProps.props?.children) {
-        processNode(nodeProps.props.children);
+  const cellsOf = (row: ReactNode) =>
+    Children.toArray(childrenOf(row))
+      .filter(cell => ['th', 'td'].includes(tagNameOf(cell) ?? ''))
+      .map(childrenOf);
+
+  const visit = (node: ReactNode, inHead: boolean) => {
+    Children.forEach(node, child => {
+      const tag = tagNameOf(child);
+      if (tag === 'tr') {
+        if (inHead) headers.push(...cellsOf(child));
+        else rows.push(cellsOf(child));
+      } else if (tag === 'thead' || tag === 'tbody' || tag === 'tfoot') {
+        visit(childrenOf(child), tag === 'thead');
       }
-    }
+    });
   };
 
-  processNode(children);
-  return rows;
+  visit(children, false);
+  return { headers, rows };
 };
 
-// Custom Table Component with view toggle
+const cardClass = 'rounded-lg border border-gray-200 bg-white';
+const labelClass = 'text-sm font-semibold text-gray-900';
+const valueClass = 'mt-1 text-base text-gray-700 break-words';
+
 export const TableWithToggle = ({
   children,
   theme,
   ...props
 }: {
-  children: ReactNode;
+  children?: ReactNode;
   theme: TypographyTheme;
-} & HTMLAttributes<HTMLTableElement>) => {
-  const [viewMode, setViewMode] = useState<'table' | 'list'>('table');
-  const [isMobile, setIsMobile] = useState(false);
+} & ExtraProps &
+  HTMLAttributes<HTMLTableElement>) => {
+  // react-markdown also passes its syntax-tree `node`; keep it off the DOM.
+  const tableProps: HTMLAttributes<HTMLTableElement> & ExtraProps = {
+    ...props,
+  };
+  delete tableProps.node;
 
-  // Set responsive default view
-  useEffect(() => {
-    const checkScreenSize = () => {
-      setIsMobile(window.innerWidth < 640); // sm breakpoint
-    };
+  const { headers, rows } = parseTable(children);
+  const isKeyValue = headers.every(isBlank);
+  const tableClass = theme.components.table ?? '';
 
-    // Check on mount
-    checkScreenSize();
+  if (isKeyValue) {
+    if (rows.length === 0) return null;
 
-    // Listen for resize events
-    window.addEventListener('resize', checkScreenSize);
+    // Let long values wrap instead of forcing a sideways scroll.
+    const keyValueTableClass = tableClass
+      .split(/\s+/)
+      .filter(name => name && name !== 'min-w-max')
+      .join(' ');
 
-    return () => window.removeEventListener('resize', checkScreenSize);
-  }, []);
+    return (
+      <div className="mb-6">
+        <table
+          {...tableProps}
+          className={`${keyValueTableClass} hidden sm:table`}
+        >
+          <tbody className={theme.components.tbody}>
+            {rows.map((cells, rowIndex) => (
+              <tr key={rowIndex} className={theme.components.tr}>
+                <th
+                  scope="row"
+                  className={`${theme.components.th ?? ''} w-48 bg-gray-50 align-top`}
+                >
+                  {cells[0]}
+                </th>
+                {cells.slice(1).map((cell, cellIndex) => (
+                  <td
+                    key={cellIndex}
+                    className={`${theme.components.td ?? ''} align-top break-words`}
+                  >
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
 
-  // Set default view based on screen size
-  useEffect(() => {
-    if (isMobile) {
-      setViewMode('list');
-    } else {
-      setViewMode('table');
-    }
-  }, [isMobile]);
+        <dl className={`${cardClass} divide-y divide-gray-200 px-4 sm:hidden`}>
+          {rows.map((cells, rowIndex) => (
+            <div key={rowIndex} className="py-3">
+              <dt className={labelClass}>{cells[0]}</dt>
+              {cells.slice(1).map((cell, cellIndex) => (
+                <dd key={cellIndex} className={valueClass}>
+                  {cell}
+                </dd>
+              ))}
+            </div>
+          ))}
+        </dl>
+      </div>
+    );
+  }
 
-  // Extract table data for list view
-  const tableData = useMemo(() => {
-    if (viewMode === 'table') return null;
+  const table = (
+    <table
+      {...tableProps}
+      className={`${tableClass} sticky-table`}
+      style={{ '--first-col-width': '12rem' } as CSSProperties}
+    >
+      {children}
+    </table>
+  );
 
-    const rows: Array<Record<string, string>> = [];
-    const headers: string[] = [];
-
-    // Parse the table structure from children
-    const processTableElement = (element: ReactNode): void => {
-      if (
-        typeof element === 'object' &&
-        element !== null &&
-        'props' in element
-      ) {
-        const elementProps = element as {
-          props?: { children?: ReactNode; className?: string };
-          key?: string;
-        };
-
-        // Check by key first (for thead/tbody elements)
-        if (elementProps.key?.includes('thead')) {
-          const headerCells = extractTextFromChildren(
-            elementProps.props?.children
-          );
-          headers.push(...headerCells);
-        } else if (elementProps.key?.includes('tbody')) {
-          const bodyRows = extractRowsFromChildren(
-            elementProps.props?.children
-          );
-          rows.push(...bodyRows);
-        } else if (elementProps.key?.includes('tr')) {
-          const rowCells = extractTextFromChildren(
-            elementProps.props?.children
-          );
-          if (rowCells.length > 0) {
-            const row: Record<string, string> = {};
-            rowCells.forEach((text, index) => {
-              row[`column_${index}`] = text;
-            });
-            rows.push(row);
-          }
-        } else if (elementProps.props?.className?.includes('thead')) {
-          const headerCells = extractTextFromChildren(
-            elementProps.props.children
-          );
-          headers.push(...headerCells);
-        } else if (elementProps.props?.className?.includes('tbody')) {
-          const bodyRows = extractRowsFromChildren(elementProps.props.children);
-          rows.push(...bodyRows);
-        } else if (elementProps.props?.className?.includes('tr')) {
-          const rowCells = extractTextFromChildren(elementProps.props.children);
-          if (rowCells.length > 0) {
-            const row: Record<string, string> = {};
-            rowCells.forEach((text, index) => {
-              row[`column_${index}`] = text;
-            });
-            rows.push(row);
-          }
-        } else {
-          // Recursively process children
-          if (elementProps.props?.children) {
-            if (Array.isArray(elementProps.props.children)) {
-              elementProps.props.children.forEach(child => {
-                processTableElement(child);
-              });
-            } else {
-              processTableElement(elementProps.props.children);
-            }
-          }
-        }
-      }
-    };
-
-    if (Array.isArray(children)) {
-      children.forEach(processTableElement);
-    } else {
-      processTableElement(children);
-    }
-
-    // Map row data to headers
-    const mappedRows = rows.map(row => {
-      const mappedRow: Record<string, string> = {};
-      headers.forEach((header, index) => {
-        mappedRow[header] = row[`column_${index}`] || '';
-      });
-      return mappedRow;
-    });
-
-    return { headers, rows: mappedRows };
-  }, [children, viewMode]);
+  // A header row with no body rows has nothing to stack into cards.
+  if (rows.length === 0) {
+    return <div className="mb-6 overflow-x-auto">{table}</div>;
+  }
 
   return (
-    <div className="-mx-4 sm:mx-0 mb-6">
-      {/* View Toggle Buttons */}
-      <div className="flex justify-end mb-4 gap-2 px-4 sm:px-0">
-        <button
-          onClick={() => setViewMode('table')}
-          className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
-            viewMode === 'table'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-          }`}
-        >
-          <Table size={16} />
-          Table
-        </button>
-        <button
-          onClick={() => setViewMode('list')}
-          className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
-            viewMode === 'list'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-          }`}
-        >
-          <List size={16} />
-          List
-        </button>
-      </div>
+    <div className="mb-6">
+      <div className="hidden overflow-x-auto sm:block">{table}</div>
 
-      {viewMode === 'table' ? (
-        <div className="overflow-x-auto">
-          <table
-            className={`${theme.components.table} sticky-table`}
-            style={
-              {
-                '--first-col-width': '12rem',
-              } as React.CSSProperties
-            }
-            {...props}
-          >
-            {children}
-          </table>
-        </div>
-      ) : (
-        <div className="space-y-4 px-4 sm:px-0">
-          {tableData?.rows && tableData.rows.length > 0 ? (
-            tableData.rows.map((row, index) => (
-              <div
-                key={index}
-                className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm mx-2 sm:mx-0"
-              >
-                <div className="grid gap-3">
-                  {tableData.headers.map((header, headerIndex) => (
-                    <div
-                      key={headerIndex}
-                      className="flex flex-col sm:flex-row sm:items-center"
-                    >
-                      <div className="font-semibold text-gray-800 text-sm mb-1 sm:mb-0 sm:w-1/3 sm:pr-4">
-                        {header}:
-                      </div>
-                      <div className="text-gray-700 text-sm sm:w-2/3">
-                        {row[header] || ''}
-                      </div>
-                    </div>
-                  ))}
+      <ul className="space-y-3 sm:hidden">
+        {rows.map((cells, rowIndex) => (
+          <li key={rowIndex} className={`${cardClass} p-4`}>
+            <dl className="space-y-3">
+              {headers.map((header, cellIndex) => (
+                <div key={cellIndex}>
+                  {!isBlank(header) && <dt className={labelClass}>{header}</dt>}
+                  <dd className={valueClass}>{cells[cellIndex]}</dd>
                 </div>
-              </div>
-            ))
-          ) : (
-            <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mx-2 sm:mx-0">
-              <div className="text-yellow-800 text-sm">
-                <strong>Debug Info:</strong>
-                <br />
-                Headers: {JSON.stringify(tableData?.headers || [])}
-                <br />
-                Rows: {JSON.stringify(tableData?.rows || [])}
-                <br />
-                Children type: {typeof children}
-                <br />
-                Children is array: {Array.isArray(children) ? 'Yes' : 'No'}
-                <br />
-                Children length:{' '}
-                {Array.isArray(children) ? children.length : 'N/A'}
-                <br />
-                <br />
-                <strong>Check browser console for detailed parsing logs</strong>
-              </div>
-            </div>
-          )}
-        </div>
-      )}
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 };

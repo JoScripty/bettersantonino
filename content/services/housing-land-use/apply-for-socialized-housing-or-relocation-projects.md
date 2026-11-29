@@ -1,14 +1,14 @@
 # Apply for Socialized Housing
 
-Low-income families without homes may qualify for socialized housing programs of the municipality and national agencies (Pambansang Pabahay para sa Pilipino, NHA).
+Low-income families without a home may qualify for socialized housing programs of the municipality and national agencies, such as the Pambansang Pabahay para sa Pilipino and NHA projects.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Socialized housing is not in the Citizen's Charter, and projects open only from time to time. Ask the MSWDO or the MPDO whether a project is accepting applicants.
 
-|                     |                                                  |
-| ------------------- | ------------------------------------------------ |
-| **Office**          | Municipal Housing Office / MSWDO (TODO: confirm) |
-| **Fee**             | Depends on the project                           |
-| **Processing time** | Depends on the project                           |
+|                     |                        |
+| ------------------- | ---------------------- |
+| **Office**          | MSWDO · MPDO           |
+| **Fee**             | Depends on the project |
+| **Processing time** | Depends on the project |
 
 ## Who can apply
 
@@ -19,17 +19,20 @@ Low-income families without homes may qualify for socialized housing programs of
 
 - Application form
 - Valid IDs of the household head and spouse
-- Certificate of no property from the Municipal Assessor
-- Proof of income or certificate of indigency
+- Certificate of no property (Municipal Assessor's Office)
+- Proof of income or a certificate of indigency
 - Barangay certificate of residency
 
 ## How to apply
 
-1. Inquire at the MSWDO or the municipal housing focal person about current projects.
+1. Ask the MSWDO or the MPDO about current projects.
 2. Fill out the application and submit the requirements.
 3. Wait for the validation and census.
-4. Attend the orientation if qualified.
+4. Attend the orientation if you qualify.
 
-## Need help?
+<!-- TODO: Confirm which office is the municipal housing focal person and any current housing projects. -->
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+## Where to get help
+
+- **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
+- **MPDO:** Engr. Dennis I. Piñera, EnP., Municipal Planning and Development Coordinator · [MPDO on Facebook](https://www.facebook.com/profile.php?id=61566331283225)

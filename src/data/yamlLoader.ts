@@ -20,10 +20,30 @@ export interface CategoryData {
   description: string;
 }
 
+/** The municipal office responsible for a category (from the official site). */
+export interface OfficeInfo {
+  name: string;
+  head?: string;
+  headTitle?: string;
+  facebook?: string;
+  phone?: string;
+  /** Link to the office's Citizen's Charter PDF. */
+  charter?: string;
+}
+
+export interface FormLink {
+  name: string;
+  url: string;
+}
+
 export interface CategoryIndexData {
   title?: string;
   description?: string;
   layout?: 'grid' | 'list';
+  /** Show a filter box above the page cards (e.g. for long lists). */
+  searchable?: boolean;
+  office?: OfficeInfo;
+  forms?: FormLink[];
   pages: Subcategory[];
 }
 
@@ -42,9 +62,10 @@ import garbageWasteDisposalIndex from '../../content/services/garbage-waste-disp
 import environmentIndex from '../../content/services/environment/index.yaml?raw';
 import disasterPreparednessIndex from '../../content/services/disaster-preparedness/index.yaml?raw';
 import housingLandUseIndex from '../../content/services/housing-land-use/index.yaml?raw';
+import civilRegistryIndex from '../../content/services/civil-registry/index.yaml?raw';
 import governmentDepartmentsIndex from '../../content/government/departments/index.yaml?raw';
-import governmentDepartmentsLegislativeIndex from '../../content/government/departments/legislative/index.yaml?raw';
 import aboutSantoNinoIndex from '../../content/government/about-santo-nino/index.yaml?raw';
+import barangaysIndex from '../../content/government/barangays/index.yaml?raw';
 import plansAndProgramsIndex from '../../content/government/plans-and-programs/index.yaml?raw';
 import publicParticipationIndex from '../../content/government/public-participation/index.yaml?raw';
 
@@ -60,9 +81,10 @@ const categoryIndexMap: { [key: string]: string } = {
   environment: environmentIndex,
   'disaster-preparedness': disasterPreparednessIndex,
   'housing-land-use': housingLandUseIndex,
+  'civil-registry': civilRegistryIndex,
   departments: governmentDepartmentsIndex,
-  legislative: governmentDepartmentsLegislativeIndex,
   'about-santo-nino': aboutSantoNinoIndex,
+  barangays: barangaysIndex,
   'plans-and-programs': plansAndProgramsIndex,
   'public-participation': publicParticipationIndex,
 };
@@ -80,6 +102,9 @@ export interface CategoryIndex {
   title?: string;
   description?: string;
   layout: 'grid' | 'list';
+  searchable?: boolean;
+  office?: OfficeInfo;
+  forms?: FormLink[];
   pages: Subcategory[];
 }
 
@@ -99,6 +124,9 @@ export async function loadCategoryIndex(
       title: indexData.title,
       description: indexData.description,
       layout: indexData.layout ?? 'list',
+      searchable: Boolean(indexData.searchable),
+      office: indexData.office,
+      forms: indexData.forms ?? [],
       pages: indexData.pages || [],
     };
   } catch (parseError) {
@@ -123,11 +151,6 @@ export async function getCategorySubcategories(
   const result = await loadCategoryIndex(categorySlug);
   categoryCache.set(categorySlug, result);
   return result;
-}
-
-/** Returns true if a slug has a registered index in categoryIndexMap */
-export function isNestedCategory(slug: string): boolean {
-  return slug in categoryIndexMap;
 }
 
 export interface PageEntry {

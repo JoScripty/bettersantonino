@@ -1,7 +1,5 @@
 import Section from '../components/ui/Section';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
-import { Heading } from '../components/ui/Heading';
-import { Text } from '../components/ui/Text';
 import { Banner } from '@bettergov/kapwa/banner';
 import { useParams } from 'react-router';
 import { useEffect, useState } from 'react';
@@ -12,16 +10,9 @@ import {
   type MarkdownContent,
 } from '../lib/markdownLoader';
 import { createMarkdownComponents } from '../lib/markdownComponents';
-import { Card, CardContent, CardHeader } from '@bettergov/kapwa/card';
+import { Card, CardHeader } from '@bettergov/kapwa/card';
 import { getTypographyTheme } from '../lib/typographyThemes';
-import {
-  serviceCategories,
-  governmentCategories,
-  getCategorySubcategories,
-  isNestedCategory,
-  type Subcategory,
-  type CategoryIndex,
-} from '../data/yamlLoader';
+import { serviceCategories, governmentCategories } from '../data/yamlLoader';
 import SEO from '../components/SEO';
 import NotFound from './NotFound';
 
@@ -30,96 +21,46 @@ interface DocumentProps {
   categoryType?: 'service' | 'government';
 }
 
+type LoadState =
+  | { key: string; status: 'ready'; content: MarkdownContent }
+  | { key: string; status: 'error' };
+
 export default function Document({
   theme: initialTheme = 'default',
   categoryType,
 }: DocumentProps) {
   const { documentSlug, category } = useParams();
-  const [markdownContent, setMarkdownContent] =
-    useState<MarkdownContent | null>(null);
-  const [nestedIndex, setNestedIndex] = useState<CategoryIndex | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  // Results are tagged with the page they belong to, so the previous page is
+  // never shown while the next one loads.
+  const pageKey = `${categoryType}/${category}/${documentSlug}`;
+  const [state, setState] = useState<LoadState | null>(null);
 
   const markdownComponents = createMarkdownComponents(
     getTypographyTheme(initialTheme)
   );
 
-  const [breadcrumbs, setBreadcrumbs] = useState([
-    { label: 'Home', href: '/' },
-  ]);
-
   useEffect(() => {
-    if (!documentSlug || !category || !categoryType) {
-      setError('No document specified');
-      setLoading(false);
-      return;
-    }
-
-    const loadContent = async () => {
-      try {
-        setLoading(true);
-        setError(null);
-
-        const isGovernment = categoryType === 'government';
-        const categories = isGovernment
-          ? governmentCategories.categories
-          : serviceCategories.categories;
-        const sectionLabel = isGovernment ? 'Government' : 'Services';
-        const sectionHref = isGovernment ? '/government' : '/services';
-        const categoryData = categories.find(c => c.slug === category);
-
-        // If the slug maps to its own index, render it as a nested listing
-        if (isNestedCategory(documentSlug)) {
-          const index = await getCategorySubcategories(documentSlug);
-          setNestedIndex(index);
-          setBreadcrumbs([
-            { label: 'Home', href: '/' },
-            { label: sectionLabel, href: sectionHref },
-            {
-              label: categoryData?.category ?? category,
-              href: `${sectionHref}/${category}`,
-            },
-            {
-              label: index.title ?? documentSlug,
-              href: `${sectionHref}/${category}/${documentSlug}`,
-            },
-          ]);
-          return;
-        }
-
-        const content = await loadMarkdownContent(
-          documentSlug,
-          category,
-          categoryType
-        );
-        setMarkdownContent(content);
-
-        setBreadcrumbs([
-          { label: 'Home', href: '/' },
-          { label: sectionLabel, href: sectionHref },
-          {
-            label: categoryData?.category ?? category,
-            href: `${sectionHref}/${category}`,
-          },
-          {
-            label: content.title ?? documentSlug,
-            href: `${sectionHref}/${category}/${documentSlug}`,
-          },
-        ]);
-      } catch (err) {
-        setError(
-          err instanceof Error ? err.message : 'Failed to load document'
-        );
-      } finally {
-        setLoading(false);
-      }
+    if (!documentSlug || !category || !categoryType) return;
+    let active = true;
+    loadMarkdownContent(documentSlug, category, categoryType)
+      .then(content => {
+        if (active) setState({ key: pageKey, status: 'ready', content });
+      })
+      .catch(() => {
+        if (active) setState({ key: pageKey, status: 'error' });
+      });
+    return () => {
+      active = false;
     };
+  }, [documentSlug, category, categoryType, pageKey]);
 
-    loadContent();
-  }, [documentSlug, category, categoryType]);
+  if (!documentSlug || !category || !categoryType) {
+    return <NotFound />;
+  }
 
-  if (loading) {
+  const current = state && state.key === pageKey ? state : null;
+
+  if (!current) {
     return (
       <Section className="p-3 mb-12">
         <Banner type="info" description="Loading document..." />
@@ -127,72 +68,28 @@ export default function Document({
     );
   }
 
-  if (error) {
+  if (current.status === 'error') {
     return <NotFound />;
   }
 
-  if (nestedIndex) {
-    const nestedPages: Subcategory[] = nestedIndex.pages;
-    return (
-      <>
-        <SEO
-          title={nestedIndex.title ?? documentSlug}
-          description={nestedIndex.description}
-          keywords={`${documentSlug}, government services, local government`}
-        />
-        <Section className="p-3 mb-12">
-          <Breadcrumbs className="mb-8" items={breadcrumbs} />
-          {nestedIndex.title && (
-            <Heading level={2}>{nestedIndex.title}</Heading>
-          )}
-          {nestedIndex.description && (
-            <Text className="text-gray-600 mb-4">
-              {nestedIndex.description}
-            </Text>
-          )}
-          {nestedIndex.layout === 'grid' ? (
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {nestedPages.map((page, i) => (
-                <Card hoverable key={page.slug ?? i} className="h-full">
-                  <CardContent>
-                    <h4 className="text-lg font-medium text-gray-900">
-                      {page.name}
-                    </h4>
-                    {page.description && (
-                      <p className="mt-2 text-sm text-gray-600">
-                        {page.description}
-                      </p>
-                    )}
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          ) : (
-            <div className="space-y-4">
-              {nestedPages.map((page, i) => (
-                <Card key={page.slug ?? i} className="mb-4">
-                  <CardContent>
-                    <h4 className="text-lg font-medium text-gray-900">
-                      {page.name}
-                    </h4>
-                    {page.description && (
-                      <p className="mt-2 text-sm text-gray-600">
-                        {page.description}
-                      </p>
-                    )}
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          )}
-        </Section>
-      </>
-    );
-  }
-
-  if (!markdownContent) {
-    return null;
-  }
+  const markdownContent = current.content;
+  const isGovernment = categoryType === 'government';
+  const sectionHref = isGovernment ? '/government' : '/services';
+  const categoryData = (
+    isGovernment ? governmentCategories : serviceCategories
+  ).categories.find(c => c.slug === category);
+  const breadcrumbs = [
+    { label: 'Home', href: '/' },
+    { label: isGovernment ? 'Government' : 'Services', href: sectionHref },
+    {
+      label: categoryData?.category ?? category,
+      href: `${sectionHref}/${category}`,
+    },
+    {
+      label: markdownContent.title ?? documentSlug,
+      href: `${sectionHref}/${category}/${documentSlug}`,
+    },
+  ];
 
   return (
     <>
@@ -208,12 +105,12 @@ export default function Document({
         <Breadcrumbs className="mb-8" items={breadcrumbs} />
         <Card className="mb-8 markdown-content">
           <CardHeader>
-            {markdownContent.description && (
-              <CardContent>{markdownContent.description}</CardContent>
-            )}
+            {/* skipHtml drops raw HTML such as <!-- TODO --> comments, which
+                react-markdown otherwise prints as literal text. */}
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
               components={markdownComponents}
+              skipHtml
             >
               {markdownContent.content}
             </ReactMarkdown>

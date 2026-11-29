@@ -1,19 +1,37 @@
-# Social Welfare Category Pages
-# This file contains all the pages/services available under the Social Welfare category
+# Social Welfare pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Social Welfare and Development Office (MSWDO)'
+  head: 'Romel M. Tejada'
+  headTitle: 'Municipal Social Welfare and Development Officer'
+  facebook: 'https://www.facebook.com/profile.php?id=100080780292178'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/9-Municipal-Social-Welfare-and-Development-Office.pdf'
+
+forms:
+  - name: 'Senior Citizen Membership Form'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Senior-Citizen-Membership-Form.pdf'
+  - name: 'PWD Application Form (Apparent)'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/PWD-application-Form-Apparent.pdf'
+  - name: 'PWD Application Form (Non-Apparent)'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/PWD-Application-Form-Non-Apparent.pdf'
+  - name: 'Application Form for Solo Parent'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Application-Form-for-Solo-Parent.pdf'
 
 pages:
-  - name: 'Apply for senior citizen, solo parent, or PWD assistance'
+  - name: 'Apply for Senior Citizen, Solo Parent, or PWD IDs and Benefits'
     slug: 'apply-for-senior-citizen-solo-parent-or-pwd-assistance'
-    description: 'Information about applying for assistance programs for senior citizens, solo parents, and persons with disabilities.'
+    description: 'Free ID cards and purchase booklets for seniors (60+), persons with disability, and solo parents.'
 
-  - name: 'Receive relief goods or cash aid during disasters'
-    slug: 'receive-relief-goods-or-cash-aid-during-disasters'
-    description: 'How to access relief goods and cash assistance during natural disasters and emergencies.'
-
-  - name: 'Join livelihood or skills training programs'
-    slug: 'join-livelihood-or-skills-training-programs'
-    description: 'Participate in livelihood and skills training programs offered by your local government.'
-
-  - name: 'Get family and community welfare support'
+  - name: 'Get Family and Community Welfare Support'
     slug: 'get-family-and-community-welfare-support'
-    description: 'Access family and community welfare support services from your local government.'
+    description: 'AICS help for medical, burial, educational, food, and transportation needs, and protection for women and children.'
+
+  - name: 'Receive Relief Goods or Cash Aid During Disasters'
+    slug: 'receive-relief-goods-or-cash-aid-during-disasters'
+    description: 'Relief goods, Cash for Work, and Food for Work for families affected by typhoons, floods, and fires.'
+
+  - name: 'Join Livelihood and Skills Training Programs'
+    slug: 'join-livelihood-or-skills-training-programs'
+    description: 'Skills training, livelihood help, and job openings through the PESO and MSWDO.'

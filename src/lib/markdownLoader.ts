@@ -16,6 +16,51 @@ export function interpolate(
   });
 }
 
+const HTML_COMMENT = /<!--[\s\S]*?-->/g;
+
+/** Removes inline Markdown formatting, leaving plain text. */
+function stripMarkdown(text: string): string {
+  return text
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1') // images
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') // links
+    .replace(/\[([^\]]+)\]\[[^\]]*\]/g, '$1') // reference links
+    .replace(/<(https?:\/\/[^>]+)>/g, '$1') // autolinks
+    .replace(/<\/?[a-zA-Z][^>]*>/g, '') // inline HTML
+    .replace(/`([^`]+)`/g, '$1') // inline code
+    .replace(/(\*\*|__)(\S(?:.*?\S)?)\1/g, '$2') // bold
+    .replace(/(^|[^\w*])([*_])(\S(?:.*?\S)?)\2(?=[^\w*]|$)/g, '$1$3') // italic
+    .replace(/~~(.+?)~~/g, '$1') // strikethrough
+    .replace(/\\([\\`*_{}[\]()#+\-.!|~<>])/g, '$1') // escapes
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Returns the first paragraph after the `# Title`, as plain text. Skips
+ * blockquotes, tables, lists, code, rules and HTML comments, and stops at the
+ * next heading so it never picks text from deeper in the page.
+ */
+function extractDescription(content: string): string | undefined {
+  const lines = content.replace(HTML_COMMENT, '').split('\n');
+  const titleIndex = lines.findIndex(line => /^#[ \t]+\S/.test(line));
+  const blocks = lines
+    .slice(titleIndex + 1)
+    .join('\n')
+    .split(/\n[ \t]*\n/)
+    .map(block => block.trim())
+    .filter(Boolean);
+
+  for (const block of blocks) {
+    if (/^#{1,6}(\s|$)/.test(block)) return undefined;
+    const isOtherBlock =
+      /^(>|\||<|```|~~~|[-*+][ \t]|\d+[.)][ \t]|([-*_][ \t]*){3,}$)/.test(
+        block
+      );
+    if (!isOtherBlock) return stripMarkdown(block) || undefined;
+  }
+  return undefined;
+}
+
 export interface MarkdownContent {
   content: string;
   title?: string;
@@ -53,15 +98,15 @@ export async function loadMarkdownContent(
     const module = await import(
       `../../content/${dir}/${categorySlug}/${documentSlug}.md?raw`
     );
-    const content = interpolate(module.default, data);
+    // Normalize CRLF so line-based parsing works on Windows checkouts.
+    const content = interpolate(module.default, data).replace(/\r\n?/g, '\n');
 
-    const titleMatch = content.match(/^#\s+(.+)$/m);
+    const titleMatch = content
+      .replace(HTML_COMMENT, '')
+      .match(/^#[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$/m);
     const title = titleMatch ? titleMatch[1] : undefined;
 
-    const descriptionMatch = content.match(/^#\s+.+$\n\n(.+?)(?:\n\n|$)/s);
-    const description = descriptionMatch
-      ? descriptionMatch[1].replace(/^>\s*/, '').trim()
-      : undefined;
+    const description = extractDescription(content);
 
     return { content, title, description, data };
   } catch (error) {

@@ -1,41 +1,75 @@
 # Bids and procurement opportunities
-# Post every invitation here and on PhilGEPS (https://www.philgeps.gov.ph).
-# TODO: sample entries. Replace with actual procurement notices.
+# Source: the Invitation to Bid page on santonino.gov.ph, the website of the
+# Municipality of Santo Niño. Its one PDF (posted 12 Feb 2024) holds the
+# PhilGEPS bid notices for six January 2024 public biddings, so every entry
+# links to that same file. Live notices are on PhilGEPS (https://www.philgeps.gov.ph).
+#
+# `reference` is the solicitation number; the PhilGEPS reference number is in a
+# comment. `posted` is the PhilGEPS publish date. `deadline` is the "Deadline of
+# Submission of Bids" in the notice text, which for some notices is later than
+# the PhilGEPS closing date (noted per entry).
 #
 # Fields: reference, title, type (Civil Works | Goods | Services | Consulting),
 #         abc (Approved Budget for the Contract, in PHP), status (Open | Closed | Awarded),
 #         posted (YYYY-MM-DD), deadline (YYYY-MM-DD), awardee (when awarded), file
 bids:
-  - reference: 'ITB-2026-015'
-    title: 'Concreting of Farm-to-Market Road, Barangay [Name]'
-    type: 'Civil Works'
-    abc: 4850000
-    status: 'Open'
-    posted: '2026-11-12'
-    deadline: '2026-12-02'
-    file: '/documents/transparency/sample.pdf'
-  - reference: 'ITB-2026-014'
-    title: 'Supply and Delivery of Medicines for the Rural Health Unit'
+  # PhilGEPS ref. 10476825. Closing date on PhilGEPS: 23 Jan 2024.
+  - reference: '2024-GOODS-006'
+    title: 'Procurement of supplies, materials and equipment for livelihood assistance (Niug Norte)'
     type: 'Goods'
-    abc: 1200000
-    status: 'Open'
-    posted: '2026-11-05'
-    deadline: '2026-11-26'
-    file: '/documents/transparency/sample.pdf'
-  - reference: 'ITB-2026-012'
-    title: 'Rehabilitation of Barangay Health Station, Barangay [Name]'
-    type: 'Civil Works'
-    abc: 950000
+    abc: 298810
     status: 'Closed'
-    posted: '2026-10-01'
-    deadline: '2026-10-21'
-    file: '/documents/transparency/sample.pdf'
-  - reference: 'ITB-2026-009'
-    title: 'Supply and Delivery of Certified Rice Seeds'
+    posted: '2024-01-16'
+    deadline: '2024-01-23'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'
+  # PhilGEPS ref. 10476767. Closing date on PhilGEPS: 23 Jan 2024.
+  - reference: '2024-GOODS-005'
+    title: 'Procurement of supplies, raw materials and equipment for livelihood assistance (Dagum)'
     type: 'Goods'
-    abc: 780000
-    status: 'Awarded'
-    posted: '2026-08-14'
-    deadline: '2026-09-03'
-    awardee: '[Supplier name]'
-    file: '/documents/transparency/sample.pdf'
+    abc: 298135
+    status: 'Closed'
+    posted: '2024-01-16'
+    deadline: '2024-01-23'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'
+  # PhilGEPS ref. 10475913. Closing date on PhilGEPS: 23 Jan 2024; the notice
+  # text sets the bid deadline at 5 Feb 2024. The ABC is PHP 999,999.75 in the
+  # PhilGEPS summary but PHP 999,999.57 in the notice text.
+  - reference: '2024-GOODS-004'
+    title: 'Procurement of drugs and medicines for the Municipal Health Office'
+    type: 'Goods'
+    abc: 999999.75
+    status: 'Closed'
+    posted: '2024-01-16'
+    deadline: '2024-02-05'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'
+  # PhilGEPS ref. 10472301. Closing date on PhilGEPS: 22 Jan 2024; the notice
+  # text gives "February 2, 2023", read here as 2 Feb 2024 (the year is a typo:
+  # the notice was published in January 2024).
+  - reference: '2024-GOODS-003'
+    title: 'Procurement of tires for the maintenance of municipal vehicles'
+    type: 'Goods'
+    abc: 847200
+    status: 'Closed'
+    posted: '2024-01-13'
+    deadline: '2024-02-02'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'
+  # PhilGEPS ref. 10464099. Closing date on PhilGEPS: 22 Jan 2024; the notice
+  # text sets the bid deadline at 2 Feb 2024.
+  - reference: '2024-GOODS-002'
+    title: 'Procurement of diesel and gasoline'
+    type: 'Goods'
+    abc: 4599580
+    status: 'Closed'
+    posted: '2024-01-13'
+    deadline: '2024-02-02'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'
+  # PhilGEPS ref. 10464171. Closing date on PhilGEPS: 22 Jan 2024; the notice
+  # text sets the receipt of bids at 2 Feb 2024. Completion: 65 calendar days.
+  - reference: '2024-INFRA-001'
+    title: 'Supply and installation of an automatic flood detector siren with water level monitoring system in Dungao'
+    type: 'Civil Works'
+    abc: 3500000
+    status: 'Closed'
+    posted: '2024-01-13'
+    deadline: '2024-02-02'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/02/Invitation-to-Bid.Procurement.pdf'

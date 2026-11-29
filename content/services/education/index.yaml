@@ -1,19 +1,21 @@
-# Education Category Pages
-# This file contains all the pages/services available under the Education category
+# Education pages.
+# `name` must match the page's `# Title`. No single office is in charge of
+# education, so this category has no `office` block (the panel shows the
+# Municipal Hall contact only).
 
 pages:
-  - name: 'Enroll children in LGU daycare or preschool programs'
+  - name: 'Enroll Children in Child Development Centers (Day Care)'
     slug: 'enroll-children-in-lgu-daycare-or-preschool-programs'
-    description: 'Information about enrolling your children in local government daycare and preschool programs.'
+    description: 'Free early childhood care and education for children 3 to 4 years old in barangay centers.'
 
-  - name: 'Apply for local scholarships'
+  - name: 'Apply for Scholarships and Educational Assistance'
     slug: 'apply-for-local-scholarships'
-    description: 'How to apply for scholarships and educational financial assistance from your local government.'
+    description: 'Educational assistance from the MSWDO for low-income students, plus municipal and national scholarships.'
 
-  - name: 'Access educational support programs from the LGU'
+  - name: 'Access Educational Support Programs'
     slug: 'access-educational-support-programs-from-the-lgu'
-    description: 'Various educational support programs and resources provided by your local government unit.'
+    description: 'Special Education Fund support, the Alternative Learning System, and SPES summer jobs.'
 
-  - name: 'Learn about supplementary activities for schools in your area'
+  - name: 'Learn About Supplementary Activities for Schools'
     slug: 'learn-about-supplementary-activities-for-schools-in-your-area'
-    description: 'Information about supplementary educational activities and programs available for schools in your area.'
+    description: 'Sports meets, reading programs, contests, and youth leadership trainings.'

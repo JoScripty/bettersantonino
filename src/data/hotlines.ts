@@ -8,6 +8,9 @@ export interface Hotline {
   name: string;
   description?: string;
   numbers: string[];
+  /** Office Facebook page, for offices without a published phone number. */
+  facebook?: string;
+  email?: string;
   icon: IconType;
   emergency: boolean;
 }

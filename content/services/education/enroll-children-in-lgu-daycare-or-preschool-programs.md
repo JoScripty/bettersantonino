@@ -2,7 +2,7 @@
 
 Barangay Child Development Centers, supervised by the MSWDO, provide early childhood care and education for children 3 to 4 years old.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Day care enrollment is not in the Citizen's Charter. Ask the Child Development Worker in your barangay for the enrollment schedule and requirements.
 
 |                     |                                            |
 | ------------------- | ------------------------------------------ |
@@ -12,22 +12,27 @@ Barangay Child Development Centers, supervised by the MSWDO, provide early child
 
 ## Who can apply
 
-- Children aged 3 to 4 years old residing in Santo Niño
+- Children aged 3 to 4 who live in Santo Niño
 
 ## Requirements
 
-- PSA birth certificate (photocopy)
+- Photocopy of the PSA birth certificate
 - Immunization card
 - Barangay certificate of residency
-- 2 pieces 1x1 ID photos (TODO: confirm)
+- ID photos, if asked
 
 ## How to apply
 
-1. Visit the Child Development Center in your barangay during the enrollment period (usually before the school year opens).
+1. Visit the Child Development Center in your barangay during the enrollment period, usually before the school year opens.
 2. Fill out the enrollment form with the Child Development Worker.
 3. Submit the requirements.
 4. Attend the parents' orientation.
 
-## Need help?
+No birth certificate yet? See [Register a Birth](/services/civil-registry/register-a-birth).
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+<!-- TODO: Confirm Child Development Center enrollment requirements with the MSWDO. -->
+
+## Where to get help
+
+- **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
+- Your barangay's Child Development Worker

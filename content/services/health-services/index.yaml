@@ -1,19 +1,28 @@
-# Health Services Category Pages
-# This file contains all the pages/services available under the Health Services category
+# Health Services pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Office of the Municipal Health Officer (Rural Health Unit)'
+  head: 'Dr. Ethel P. Simeon'
+  headTitle: 'Municipal Health Officer'
+  phone: '0953-194-8128'
+  facebook: 'https://www.facebook.com/rhu.stonino'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/10-Municipal-Health-Office.pdf'
 
 pages:
-  - name: 'Get free check-ups, basic medicines, and vaccines'
+  - name: 'Get Free Check-ups, Basic Medicines, and Vaccines'
     slug: 'get-free-check-ups-basic-medicines-and-vaccines'
-    description: 'Access free medical check-ups, basic medicines, and vaccination services provided by your local government.'
+    description: 'Free medical consultation and dental care at the Rural Health Unit, with available medicines.'
 
-  - name: 'Access maternal care and child immunization'
+  - name: 'Access Maternal Care and Child Immunization'
     slug: 'access-maternal-care-and-child-immunization'
-    description: 'Information about maternal health services and child immunization programs available in your area.'
+    description: 'Prenatal check-ups, safe delivery at the Birthing Center, postpartum care, and vaccines for children 0–59 months.'
 
-  - name: 'Go to the local hospital for treatment or confinement'
+  - name: 'Go to the Hospital for Treatment or Confinement'
     slug: 'go-to-the-local-hospital-for-treatment-or-confinement'
-    description: 'Details about local hospital services, treatment options, and confinement procedures.'
+    description: 'How to get referred to a hospital, and who to call for an ambulance in an emergency.'
 
-  - name: 'Join health programs (nutrition, dengue control, TB treatment)'
+  - name: 'Join Health Programs (Family Planning, Nutrition, Dengue Control, TB Treatment)'
     slug: 'join-health-programs-nutrition-dengue-control-tb-treatment'
-    description: 'Participate in various health programs including nutrition support, dengue control, and TB treatment initiatives.'
+    description: 'Family planning counseling and supplies, nutrition programs, dengue prevention, and free TB treatment.'

@@ -1,8 +1,8 @@
 # Join Disaster Drills and Evacuation Planning
 
-The MDRRMO trains barangays, schools, and families to respond to typhoons, floods, earthquakes, and fires.
+The MDRRMO provides disaster preparedness and capacity-building services: it trains barangays, schools, and families to respond to typhoons, floods, earthquakes, and fires.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** The MDRRMO has no published Citizen's Charter. Ask the office about training schedules and requirements.
 
 |                     |                                                                  |
 | ------------------- | ---------------------------------------------------------------- |
@@ -10,7 +10,7 @@ The MDRRMO trains barangays, schools, and families to respond to typhoons, flood
 | **Fee**             | Free                                                             |
 | **Processing time** | Per schedule                                                     |
 
-## Who can apply
+## Who can join
 
 - Barangay officials and BDRRM committees
 - Schools and offices
@@ -18,18 +18,30 @@ The MDRRMO trains barangays, schools, and families to respond to typhoons, flood
 
 ## Requirements
 
-- Letter of request (for trainings in your barangay or organization)
+- Letter of request, for training in your barangay or organization
 
-## How to apply
+## How to join
 
-1. Join the quarterly Nationwide Simultaneous Earthquake Drill.
+1. Take part in the quarterly Nationwide Simultaneous Earthquake Drill.
 2. Ask the MDRRMO for training in first aid, basic life support, and water search and rescue.
 3. Prepare a family emergency plan and a go-bag.
 
+## What the MDRRMO does
+
+- Disaster preparedness and capacity-building services
+- Disaster response
+- Disaster prevention and mitigation
+- Rehabilitation and recovery
+- Emergency medical services
+- Search and rescue services
+
 ## Go-bag checklist
 
-Water, ready-to-eat food for 3 days, flashlight and batteries, power bank, first aid kit, medicines, copies of IDs and documents in a waterproof bag, whistle, extra clothes, cash.
+Water, ready-to-eat food for 3 days, flashlight and batteries, power bank, first aid kit, medicines, copies of IDs and documents in a waterproof bag, whistle, extra clothes, and cash.
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **MDRRMO:** 0916-604-9218 / 0997-681-8744
+- **Rescue:** 0965-651-3118
+
+The MDRRMO's services are listed on the Disaster Risk Management page of the Municipality of Santo Niño website.

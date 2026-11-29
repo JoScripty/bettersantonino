@@ -1,8 +1,8 @@
 # Join Clean-up Drives and Tree Planting
 
-Volunteer for river clean-ups, coastal and roadside clean-ups, and tree planting activities organized by the municipality and partner agencies.
+Volunteer for river, roadside, and community clean-ups and for tree planting activities. MENRO provides seedlings for tree planting activities on request.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Seedling requests are not in the Citizen's Charter. Ask MENRO about available seedlings and how far ahead to request them.
 
 |                     |                    |
 | ------------------- | ------------------ |
@@ -10,7 +10,7 @@ Volunteer for river clean-ups, coastal and roadside clean-ups, and tree planting
 | **Fee**             | Free               |
 | **Processing time** | Per activity       |
 
-## Who can apply
+## Who can join
 
 - Residents, students, organizations, and companies
 
@@ -18,13 +18,22 @@ Volunteer for river clean-ups, coastal and roadside clean-ups, and tree planting
 
 - Registration with the organizer
 - Waiver or parental consent for minors, if required
+- **For a seedling request:** a letter with the number of seedlings, the planting site, and the date of your activity
 
-## How to apply
+## How to join or organize
 
-1. Watch for announcements on the municipal Facebook page.
+1. Watch for announcements on the [MENRO Facebook page](https://www.facebook.com/profile.php?id=100080447322744).
 2. Register your group with MENRO.
-3. Bring water, a hat, gloves, and a reusable bag on the activity day.
+3. To hold your own tree planting, request seedlings from MENRO ahead of time.
+4. Bring water, a hat, gloves, and a reusable bag on the activity day.
 
-## Need help?
+Schools and barangays can also join MENRO's **"Search for Best Barangay and School ESWM Implementer."**
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+<!-- TODO: Confirm MENRO's seedling request process and lead time. -->
+
+## Where to get help
+
+- **Office:** MENRO, Engr. Dennis I. Piñera, EnP., MENRO-Designate
+- **Facebook:** [MENRO Sto. Niño](https://www.facebook.com/profile.php?id=100080447322744)
+
+Seedling requests and the ESWM search are listed among MENRO's services on the Environment and Waste Management page of the Municipality of Santo Niño website.

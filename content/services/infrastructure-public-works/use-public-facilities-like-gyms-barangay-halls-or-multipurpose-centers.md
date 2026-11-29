@@ -1,14 +1,14 @@
 # Reserve Public Facilities
 
-Residents and groups can reserve the municipal gymnasium, covered courts, and multipurpose halls for events.
+Residents and groups can ask to use the municipal gymnasium, covered courts, and multipurpose halls for events.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Facility reservations are not in the Citizen's Charter. Ask the General Services Office about availability and rates before you plan your event.
 
-|                     |                                                      |
-| ------------------- | ---------------------------------------------------- |
-| **Office**          | General Services Office · Office of the Mayor        |
-| **Fee**             | Per the municipal Revenue Code (TODO: confirm rates) |
-| **Processing time** | 1–3 working days                                     |
+|                     |                                                     |
+| ------------------- | --------------------------------------------------- |
+| **Office**          | General Services Office (GSO) · Office of the Mayor |
+| **Fee**             | Per the municipal Revenue Code, if any              |
+| **Processing time** | Usually 1–3 working days                            |
 
 ## Who can apply
 
@@ -16,16 +16,21 @@ Residents and groups can reserve the municipal gymnasium, covered courts, and mu
 
 ## Requirements
 
-- Letter of request stating the date, time, and purpose
+- Letter of request with the date, time, and purpose of the event
 - Valid ID of the contact person
 
 ## How to apply
 
-1. Send a letter of request to the Office of the Mayor or the General Services Office at least one week ahead.
-2. Wait for confirmation of the schedule.
-3. Pay the rental fee at the Municipal Treasurer's Office, if applicable.
+1. Send a letter of request to the Office of the Mayor or the General Services Office at least one week before the event.
+2. Wait for your schedule to be confirmed.
+3. Pay the rental fee at the Municipal Treasury Office, if any.
 4. Clean the facility after use.
 
-## Need help?
+The municipal gym in Centro Sur is also an evacuation center. Reservations may be cancelled during emergencies.
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+<!-- TODO: Confirm facility rental rates and who approves reservations. -->
+
+## Where to get help
+
+- **General Services Office:** EnP. Robert D. Simeon, General Services Officer
+- **Office of the Mayor:** Municipal Hall

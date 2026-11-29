@@ -1,36 +1,55 @@
 # Municipal Offices
 
-Directory of the offices of the Municipality of Santo Niño, Cagayan. All offices are at the Municipal Hall in Poblacion unless stated otherwise, and are open **Monday to Friday, 8:00 AM – 5:00 PM** (no noon break under the Ease of Doing Business Act).
+A directory of the offices of the Municipality of Santo Niño, Cagayan. All offices are at the Municipal Hall in Poblacion and are open **Monday to Friday, 8:00 AM – 5:00 PM**. For general inquiries, call the municipal hotline at **(+63) 917-562-7773** or e-mail **lgustonino1@gmail.com**.
 
-> **TODO:** Confirm every department head, room location, and contact number before publishing.
+## Directory
 
-| Office                                                     | What they do                                                             | Head                     | Contact |
-| ---------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------ | ------- |
-| Office of the Mayor                                        | Executive direction, Mayor's permits and clearances, assistance requests | Hon. [Mayor's Name]      | [Phone] |
-| Office of the Vice Mayor / Sangguniang Bayan               | Ordinances, resolutions, legislative records                             | Hon. [Vice Mayor's Name] | [Phone] |
-| Municipal Administrator                                    | Day-to-day operations of the municipal government                        | [Name]                   | [Phone] |
-| Municipal Planning and Development Office (MPDO)           | Development plans, zoning and locational clearance                       | [Name]                   | [Phone] |
-| Business Permits and Licensing Office (BPLO)               | New and renewal business permits                                         | [Name]                   | [Phone] |
-| Municipal Treasurer's Office (MTO)                         | Taxes, fees, cedula (CTC), real property tax payments                    | [Name]                   | [Phone] |
-| Municipal Assessor's Office                                | Tax declarations and property assessment                                 | [Name]                   | [Phone] |
-| Municipal Accounting Office                                | Financial records and disbursements                                      | [Name]                   | [Phone] |
-| Municipal Budget Office                                    | Annual budget preparation and monitoring                                 | [Name]                   | [Phone] |
-| Municipal Civil Registrar (MCR)                            | Birth, marriage, and death registration; certified copies                | [Name]                   | [Phone] |
-| Municipal Health Office / Rural Health Unit (RHU)          | Consultations, immunization, maternal care, sanitation permits           | [Name]                   | [Phone] |
-| Municipal Social Welfare and Development Office (MSWDO)    | Senior citizen, PWD, solo parent, AICS, day care                         | [Name]                   | [Phone] |
-| Municipal Agriculture Office (MAO)                         | Farm inputs, trainings, crop insurance, RSBSA                            | [Name]                   | [Phone] |
-| Municipal Engineering Office (MEO)                         | Infrastructure projects, building permits                                | [Name]                   | [Phone] |
-| MDRRMO                                                     | Disaster preparedness, early warning, emergency response                 | [Name]                   | [Phone] |
-| Municipal Environment and Natural Resources Office (MENRO) | Solid waste, environmental protection                                    | [Name]                   | [Phone] |
-| Human Resource Management Office (HRMO)                    | Job vacancies and personnel records                                      | [Name]                   | [Phone] |
-| Public Employment Service Office (PESO)                    | Job fairs, SPES, employment referrals                                    | [Name]                   | [Phone] |
-| General Services Office (GSO)                              | Procurement support, property and facilities                             | [Name]                   | [Phone] |
+| Office                                                           | What they do                                                             | Head                                                                         | Contact                                                                                                                                                                                       |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Office of the Mayor](/government/departments/executive)         | Executive direction, Mayor's clearance, affidavits, assistance           | Hon. Andrew Vincent R. Pagurayan, Municipal Mayor                            | [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/1-Mayors-Office.pdf)                                                                                                            |
+| [Sangguniang Bayan](/government/departments/legislative)         | Ordinances, resolutions, budget approval                                 | Atty. Vicente G. Pagurayan, Vice Mayor                                       | Municipal Hall                                                                                                                                                                                |
+| Municipal Planning and Development Office (MPDO)                 | Development planning, zoning and locational clearance                    | Engr. Dennis I. Piñera, EnP., Municipal Planning and Development Coordinator | [Facebook](https://www.facebook.com/profile.php?id=61566331283225) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/2-Municipal-Planning-and-Development-Office.pdf)           |
+| Municipal Environment and Natural Resources Office (MENRO)       | Solid waste, garbage collection, environment                             | Engr. Dennis I. Piñera, EnP., MENRO-Designate                                | [Facebook](https://www.facebook.com/profile.php?id=100080447322744) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/3-Municipal-Environment-and-Natural-Resources-Office.pdf) |
+| Municipal Treasury Office (MTO)                                  | Taxes, fees, cedula, real property tax                                   | Herminigildo C. Luis, Municipal Treasurer                                    | [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/4-Municipal-Treasurers-Office.pdf)                                                                                              |
+| Municipal Assessor's Office                                      | Tax declarations and property assessment                                 | Herminigildo C. Luis, Municipal Assessor (concurrent)                        | Municipal Hall                                                                                                                                                                                |
+| Municipal Engineering Office (MEO)                               | Infrastructure, building permits, certificates of occupancy              | Engr. Zoilo P. Piñera, Municipal Engineer                                    | [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/5-Municipal-Engineering-Office.pdf)                                                                                             |
+| Human Resource Management Office (HRMO)                          | Job vacancies and personnel records                                      | Not listed on the official site                                              | hrmo.lgunino@gmail.com · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/6-Human-Resource-Management-Office.pdf)                                                                |
+| Office of the Municipal Agriculturist (MAO)                      | Seeds, farm services, livestock, crop insurance                          | Rosalie S. Tomaneng, Municipal Agriculturist                                 | [Facebook](https://www.facebook.com/profile.php?id=100087824375671) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/7-Municipal-Agriculturist-Office.pdf)                     |
+| Municipal Civil Registrar (MCR)                                  | Birth, marriage, and death records; marriage licenses                    | Engr. Haydee P. Catalos, Municipal Civil Registrar                           | [Facebook](https://www.facebook.com/mcrosantonino) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/8-Municipal-Civil-Registrars-Office.pdf)                                   |
+| Municipal Social Welfare and Development Office (MSWDO)          | Senior, PWD, and solo parent IDs; AICS; protection of women and children | Romel M. Tejada, Municipal Social Welfare and Development Officer            | [Facebook](https://www.facebook.com/profile.php?id=100080780292178) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/9-Municipal-Social-Welfare-and-Development-Office.pdf)    |
+| Municipal Health Office / Rural Health Unit (RHU)                | Consultations, maternal care, immunization, sanitation permits           | Dr. Ethel P. Simeon, Municipal Health Officer                                | 0953-194-8128 · [Facebook](https://www.facebook.com/rhu.stonino) · [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/10-Municipal-Health-Office.pdf)                              |
+| Municipal Budget Office                                          | Budget preparation; review of barangay budgets                           | Loyda B. Piñera, Municipal Budget Officer                                    | [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/11-Municipal-Budget-Office.pdf)                                                                                                 |
+| Municipal Accounting Office                                      | Financial records and disbursements                                      | Joyal S. Burbon, MBA, MPA, Municipal Accountant (OIC)                        | Municipal Hall                                                                                                                                                                                |
+| Business Permit and Licensing Office (BPLO)                      | New and renewal business permits                                         | Not listed on the official site                                              | [Charter](https://santonino.gov.ph/wp-content/uploads/2026/07/12-Business-Permit-and-Licensing-Office.pdf)                                                                                    |
+| General Services Office (GSO)                                    | Property, supplies, and facilities                                       | EnP. Robert D. Simeon, General Services Officer                              | Municipal Hall                                                                                                                                                                                |
+| Public Employment Service Office (PESO)                          | Job openings, employment referrals                                       | Nelia B. Dannug, Public Employment Service Officer                           | [Facebook](https://www.facebook.com/profile.php?id=61558469562946)                                                                                                                            |
+| Local Youth Development Office (LYDO)                            | Youth programs                                                           | Ramon M. Daquioag, Local Youth Development Officer                           | [Facebook](https://www.facebook.com/serbisyongkabataan.stonino)                                                                                                                               |
+| Municipal Disaster Risk Reduction and Management Office (MDRRMO) | Disaster preparedness, response, rescue                                  | Not listed on the official site                                              | 0916-604-9218 / 0997-681-8744                                                                                                                                                                 |
+| Municipal Tourism Office                                         | Tourism promotion                                                        | Not listed on the official site                                              | [Facebook](https://www.facebook.com/stoninotourismoffice)                                                                                                                                     |
+| Santo Niño Water System (SNWS)                                   | Water service in the Poblacion                                           | Not listed on the official site                                              | 0905-816-5208 · [Facebook](https://www.facebook.com/profile.php?id=100080947840395)                                                                                                           |
+| Santo Niño Public Information Office (SNPIO)                     | Public information and announcements                                     | Not listed on the official site                                              | [Facebook](https://www.facebook.com/profile.php?id=100083296901304)                                                                                                                           |
 
-## National government agencies in Santo Niño
+## Department heads
 
-| Agency                                    | Location       | Contact |
-| ----------------------------------------- | -------------- | ------- |
-| PNP – Santo Niño Municipal Police Station | [Location]     | [Phone] |
-| BFP – Santo Niño Fire Station             | [Location]     | [Phone] |
-| DILG – MLGOO                              | Municipal Hall | [Phone] |
-| COMELEC – Office of the Election Officer  | [Location]     | [Phone] |
+```officials
+department-heads
+```
+
+## Section chiefs
+
+```officials
+section-chiefs
+```
+
+## National government offices in Santo Niño
+
+| Office                                    | Contact                                                                             |
+| ----------------------------------------- | ----------------------------------------------------------------------------------- |
+| PNP – Santo Niño Municipal Police Station | 0906-346-6951 · [Facebook](https://www.facebook.com/profile.php?id=100068891152796) |
+| BFP – Santo Niño Fire Station             | 0955-209-8425 · [Facebook](https://www.facebook.com/profile.php?id=61581016983977)  |
+
+See [Emergency Hotlines](/hotlines) for all emergency numbers.
+
+<!-- TODO: Add the Municipal Administrator, the DILG MLGOO, and the COMELEC Election Officer if the municipality publishes them. -->
+
+Source: the [Executive Department](https://santonino.gov.ph/?page_id=795), [Hotlines](https://santonino.gov.ph/?page_id=553), and [Citizen's Charter](https://santonino.gov.ph/?page_id=631) pages and the office Facebook links, published on the Municipality of Santo Niño website.

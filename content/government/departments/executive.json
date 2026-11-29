@@ -1,9 +1,6 @@
 {
   "GOVERNMENT_NAME": "Santo Niño, Cagayan",
-  "MAYOR": "[Mayor's Name]",
-  "MAYOR_HE_SHE": "they",
+  "MAYOR": "Andrew Vincent R. Pagurayan",
   "HONORIFIC_TITLE": "Honorable",
-  "VICE_MAYOR": "[Vice Mayor's Name]",
-  "VICE_MAYOR_HE_SHE": "they",
-  "YEAR_ELECTED": "2025"
+  "VICE_MAYOR": "Atty. Vicente G. Pagurayan"
 }

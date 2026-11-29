@@ -1,40 +1,59 @@
 # Apply for Senior Citizen, Solo Parent, or PWD IDs and Benefits
 
-The MSWDO and the Office of Senior Citizens Affairs (OSCA) issue IDs that give discounts and benefits under national law.
+The MSWDO issues free ID cards and purchase booklets to senior citizens, persons with disability, and solo parents, which give discounts and benefits under national law.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
-
-|                     |                                                                                 |
-| ------------------- | ------------------------------------------------------------------------------- |
-| **Office**          | MSWDO · Office of Senior Citizens Affairs (OSCA)                                |
-| **Fee**             | Free                                                                            |
-| **Processing time** | Senior citizen and PWD IDs: same day to 1 week. Solo parent ID: within 30 days. |
+|                     |                                                                                           |
+| ------------------- | ----------------------------------------------------------------------------------------- |
+| **Office**          | Municipal Social Welfare and Development Office (MSWDO)                                   |
+| **Fee**             | Free                                                                                      |
+| **Processing time** | Senior citizen ID: 30 minutes. PWD ID: 36 minutes. Solo parent ID: 30 minutes (may vary). |
 
 ## Who can apply
 
-- Senior citizens: residents 60 years old and above (RA 9994)
-- Solo parents (RA 11861)
-- Persons with disability (RA 10754)
+- **Senior citizen ID:** Filipino citizens 60 years old and above
+- **PWD ID:** persons with disability, ages 0–59
+- **Solo parent ID:** solo parents with children aged 22 and below
 
 ## Requirements
 
-- **Senior citizen:** PSA birth certificate or any valid ID showing date of birth, barangay certificate of residency, 1x1 photo
-- **Solo parent:** barangay certificate of solo parent status, PSA birth certificates of children, proof of solo parent circumstance (e.g. death certificate of spouse, court decision)
-- **PWD:** medical certificate or certificate of disability from a licensed physician, barangay certificate of residency, 1x1 photos
+**Senior citizen ID and purchase booklet**
+
+- 2 pcs 2×2 photo and 1 pc 1×1 photo
+- 1 photocopy of your birth certificate
+- Senior Citizen Application Form (from the MSWDO, or [download it](https://santonino.gov.ph/wp-content/uploads/2023/12/Senior-Citizen-Membership-Form.pdf))
+
+**PWD ID and purchase booklet**
+
+- Valid ID (1 original)
+- 2 pcs 2×2 photo and 2 pcs 1×1 photo
+- PWD Registration Form (from the MSWDO, or download the form for an [apparent](https://santonino.gov.ph/wp-content/uploads/2023/12/PWD-application-Form-Apparent.pdf) or [non-apparent](https://santonino.gov.ph/wp-content/uploads/2023/12/PWD-Application-Form-Non-Apparent.pdf) disability)
+- Certification of your disability from the Municipal Health Office or a physician of your choice
+
+**Solo parent ID**
+
+- Solo Parent Application Form (from the MSWDO, or [download it](https://santonino.gov.ph/wp-content/uploads/2023/12/Application-Form-for-Solo-Parent.pdf))
+- Birth certificate(s) and supporting documents that show your solo parent status
+
+> **Before you go:** The solo parent requirements published in the Citizen's Charter look copied from another service. Confirm the exact list with the MSWDO before you go.
+
+<!-- TODO: Get the actual Solo Parent ID requirements from the MSWDO (the Charter repeats the child-protection list: birth certificate, marriage certificate, complaint/referral letter, medical certificate, police blotter). -->
 
 ## How to apply
 
-1. Get a barangay certificate of residency.
-2. Go to the MSWDO (or OSCA for seniors) and fill out the application form.
-3. Submit the requirements and have your photo taken if required.
-4. Claim your ID on the date given.
+1. Go to the MSWDO and sign the visitor's logbook. You will be referred to the focal person for senior citizens, PWDs, or solo parents.
+2. Get and fill out the application form. **PWD applicants:** have your disability certified by the MHO or your doctor first.
+3. Submit the form with your requirements. Staff check them (PWD data is entered in the Philippine Registry for PWD) and forward your ID to the Mayor's Office for signature.
+4. Receive your ID card and purchase booklet.
 
 ## Benefits
 
-- 20% discount and VAT exemption for seniors and PWDs on medicines, medical services, transport, and restaurants
-- Social pension for indigent seniors (DSWD)
-- 10% discount and VAT exemption on certain items for qualified solo parents, plus monthly cash subsidy for those earning minimum wage or less
+- **Seniors:** 20% discount on medicines, recreation centers, restaurants, funeral and burial services, medical and dental services, diagnostic and laboratory fees, public transport fares, and some basic necessities and prime commodities identified by DTI and DSWD
+- **PWDs:** 20% discount and VAT exemption on medicines, medical services, transport, and restaurants (RA 10754)
+- **Solo parents:** benefits under the Expanded Solo Parents Welfare Act (RA 11861)
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **Office:** MSWDO, Romel M. Tejada, Municipal Social Welfare and Development Officer
+- **Facebook:** [MSWDO Sto. Niño](https://www.facebook.com/profile.php?id=100080780292178)
+
+Source: [Citizen's Charter of the MSWDO](https://santonino.gov.ph/wp-content/uploads/2026/07/9-Municipal-Social-Welfare-and-Development-Office.pdf) (services 4, 5 and 7) and the Downloadables page, published on the Municipality of Santo Niño website.

@@ -1,25 +1,28 @@
 import { Link, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import * as LucideIcons from 'lucide-react';
-import { ArrowRight, ChevronDown, ExternalLink } from 'lucide-react';
+import { ArrowRight, ChevronDown, ExternalLink, FileText } from 'lucide-react';
+import { Card, CardContent } from '@bettergov/kapwa/card';
 import Section from '../components/ui/Section';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import SEO from '../components/SEO';
+import CategoryGrid from '../components/home/CategoryGrid';
 import RecordTable, {
   DownloadLink,
 } from '../components/transparency/RecordTable';
 import { transparencySections } from '../data/navigation';
+import { site } from '../config/site';
 import {
   bids,
-  charterFile,
   charterOffices,
   disclosureDocuments,
   formatDate,
   formatPeso,
   measures,
   type Bid,
+  type Measure,
 } from '../lib/transparencyLoader';
 import { cn } from '../lib/utils';
 import NotFound from './NotFound';
@@ -36,11 +39,21 @@ const sectionIcons = Object.fromEntries(
   ])
 ) as Record<SectionSlug, IconType>;
 
+const linkClass =
+  'font-medium text-primary-700 underline hover:text-primary-800';
+
 const bidStatusStyle: Record<Bid['status'], string> = {
   Open: 'bg-success-50 text-success-700',
   Closed: 'bg-gray-100 text-gray-700',
   Awarded: 'bg-primary-50 text-primary-700',
 };
+
+const measureStatusStyle = (status: Measure['status']) =>
+  status === 'Approved'
+    ? 'bg-success-50 text-success-700'
+    : status === 'Issued'
+      ? 'bg-primary-50 text-primary-700'
+      : 'bg-warning-50 text-warning-800';
 
 function StatusPill({
   className,
@@ -61,18 +74,27 @@ function StatusPill({
   );
 }
 
+function SourceNote() {
+  return (
+    <p className="mt-8 text-xs text-gray-500">
+      Records and files from the {site.lguName} website (santonino.gov.ph).
+      Download links open the files on that site.
+    </p>
+  );
+}
+
 function FullDisclosure() {
   return (
     <>
       <Text className="mb-6 max-w-3xl text-gray-700">
         Under the DILG Full Disclosure Policy, the municipality posts its
         budget, finances, and procurement reports in conspicuous places and
-        online. The same documents are on the{' '}
+        online. The same reports are also on the{' '}
         <a
           href="https://fdpp.dilg.gov.ph"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-medium text-primary-700 underline"
+          className={linkClass}
         >
           DILG Full Disclosure Policy Portal
         </a>
@@ -104,22 +126,29 @@ function FullDisclosure() {
 }
 
 function Bids() {
+  const open = bids.filter(b => b.status === 'Open').length;
   return (
     <>
       <Text className="mb-6 max-w-3xl text-gray-700">
-        Invitations to bid, requests for quotation, and notices of award.
-        Procurement follows RA 12009 (New Government Procurement Act), and every
-        opportunity is also posted on{' '}
+        Projects the municipality puts up for public bidding. Procurement
+        follows RA 12009 (New Government Procurement Act), and every opportunity
+        is also posted on{' '}
         <a
           href="https://www.philgeps.gov.ph"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-medium text-primary-700 underline"
+          className={linkClass}
         >
           PhilGEPS
         </a>
         .
       </Text>
+      {open === 0 && (
+        <p className="mb-6 rounded-lg border border-dashed border-gray-300 p-4 text-sm text-gray-700">
+          No open bids are posted on the official site right now. Past
+          invitations are listed below.
+        </p>
+      )}
       <RecordTable
         rows={bids}
         rowKey={b => b.reference}
@@ -167,9 +196,9 @@ function Ordinances() {
   return (
     <>
       <Text className="mb-6 max-w-3xl text-gray-700">
-        Ordinances and resolutions of the Sangguniang Bayan of Santo Niño.
-        Certified copies are available at the Office of the Sangguniang Bayan
-        Secretary.
+        Ordinances enacted by the Sangguniang Bayan and executive orders issued
+        by the Municipal Mayor. For certified copies, ask the Office of the
+        Sangguniang Bayan Secretary or the Office of the Mayor.
       </Text>
       <RecordTable
         rows={measures}
@@ -202,13 +231,7 @@ function Ordinances() {
           {
             label: 'Status',
             render: m => (
-              <StatusPill
-                className={
-                  m.status === 'Approved'
-                    ? 'bg-success-50 text-success-700'
-                    : 'bg-warning-50 text-warning-800'
-                }
-              >
+              <StatusPill className={measureStatusStyle(m.status)}>
                 {m.status}
               </StatusPill>
             ),
@@ -222,21 +245,42 @@ function Ordinances() {
 function CitizensCharter() {
   return (
     <>
-      <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <Text className="mb-0 max-w-3xl text-gray-700">
-          Every frontline service with its requirements, steps, fees, and
-          processing time, as required by the Ease of Doing Business Act (RA
-          11032). Simple transactions: 3 working days. Complex: 7. Highly
-          technical: 20.
-        </Text>
-        {charterFile && <DownloadLink href={charterFile} />}
-      </div>
-      <div className="space-y-8">
+      <Text className="mb-6 max-w-3xl text-gray-700">
+        Every frontline service with its requirements, steps, fees, and
+        processing time, as required by the Ease of Doing Business Act (RA
+        11032). Simple transactions: 3 working days. Complex: 7. Highly
+        technical: 20.
+      </Text>
+      <div className="space-y-10">
         {charterOffices.map(office => (
-          <div key={office.office}>
-            <h3 className="mb-3 text-lg font-semibold text-gray-900">
-              {office.office}
-            </h3>
+          <section key={office.office} aria-label={office.office}>
+            <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <h3 className="text-lg font-semibold text-gray-900">
+                {office.office}
+              </h3>
+              <div className="flex shrink-0 flex-wrap items-center gap-3 text-sm">
+                {office.file && (
+                  <a
+                    href={office.file}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-primary-700 hover:underline"
+                  >
+                    <FileText className="h-4 w-4" aria-hidden="true" />
+                    Charter PDF
+                  </a>
+                )}
+                {office.link && (
+                  <Link
+                    to={office.link}
+                    className="inline-flex items-center gap-1 font-medium text-primary-700 hover:underline"
+                  >
+                    Service guides
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
+            </div>
             <div className="space-y-2">
               {office.services.map(service => (
                 <details
@@ -249,7 +293,9 @@ function CitizensCharter() {
                         {service.name}
                       </span>
                       <span className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-600">
-                        <span>{service.classification}</span>
+                        {service.classification && (
+                          <span>{service.classification}</span>
+                        )}
                         <span>Fee: {service.fee}</span>
                         <span>Time: {service.time}</span>
                       </span>
@@ -288,7 +334,7 @@ function CitizensCharter() {
                 </details>
               ))}
             </div>
-          </div>
+          </section>
         ))}
       </div>
     </>
@@ -302,135 +348,162 @@ const sectionViews: Record<SectionSlug, React.ReactElement> = {
   'citizens-charter': <CitizensCharter />,
 };
 
+const charterServiceCount = charterOffices.reduce(
+  (n, o) => n + o.services.length,
+  0
+);
+
 const sectionCounts: Record<SectionSlug, string> = {
   'full-disclosure': `${disclosureDocuments.length} documents`,
-  bids: `${bids.filter(b => b.status === 'Open').length} open bids`,
-  ordinances: `${measures.length} measures`,
-  'citizens-charter': `${charterOffices.reduce((n, o) => n + o.services.length, 0)} services`,
+  bids: `${bids.length} ${bids.length === 1 ? 'project' : 'projects'}`,
+  ordinances: `${measures.length} records`,
+  'citizens-charter': `${charterServiceCount} services`,
 };
+
+/** Transparency sections in the shape CategoryGrid expects. */
+const sectionCards = transparencySections.map(s => ({
+  category: s.label,
+  slug: s.slug,
+  description: s.description,
+  icon: s.icon,
+}));
+
+function RecentList<T>({
+  title,
+  items,
+  itemKey,
+  render,
+  file,
+  fileName,
+  moreHref,
+  moreLabel,
+}: {
+  title: string;
+  items: T[];
+  itemKey: (item: T) => string;
+  render: (item: T) => React.ReactNode;
+  file: (item: T) => string | undefined;
+  /** Document name for the download button's accessible label. */
+  fileName: (item: T) => string;
+  moreHref: string;
+  moreLabel: string;
+}) {
+  return (
+    <div>
+      <h2 className="mb-4 text-xl font-bold text-gray-900">{title}</h2>
+      <Card>
+        <CardContent className="p-0">
+          <ul className="divide-y divide-gray-200">
+            {items.map(item => (
+              <li
+                key={itemKey(item)}
+                className="flex items-center justify-between gap-4 p-4"
+              >
+                <span className="min-w-0">{render(item)}</span>
+                <DownloadLink href={file(item)} name={fileName(item)} />
+              </li>
+            ))}
+          </ul>
+        </CardContent>
+      </Card>
+      <Link
+        to={moreHref}
+        className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary-700 hover:underline"
+      >
+        {moreLabel}
+        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      </Link>
+    </div>
+  );
+}
 
 function Overview() {
   const { t } = useTranslation('common');
-  const openBids = bids.filter(b => b.status === 'Open').slice(0, 3);
   const latestDocs = disclosureDocuments.slice(0, 4);
+  const latestMeasures = measures.slice(0, 4);
 
   return (
     <>
       <SEO
         title={t('transparency.title')}
         description={t('transparency.description')}
-        keywords="Santo Niño full disclosure, budget, bids, procurement, ordinances, citizen's charter"
+        keywords="Santo Niño full disclosure, budget, bids, procurement, ordinances, executive orders, citizen's charter"
       />
-      <Section className="mb-0">
+      <Section>
         <Breadcrumbs className="mb-8" />
         <Heading>{t('transparency.title')}</Heading>
-        <Text className="mb-8 text-gray-600">
+        <Text className="mb-8 max-w-2xl text-gray-600">
           {t('transparency.description')}
         </Text>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {transparencySections.map(section => {
-            const Icon = sectionIcons[section.slug];
-            return (
-              <Link
-                key={section.slug}
-                to={`/transparency/${section.slug}`}
-                className="group flex flex-col rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-md"
-              >
-                <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-lg bg-primary-100 text-primary-700">
-                  {Icon && <Icon className="h-6 w-6" />}
-                </span>
-                <span className="mb-1 font-semibold text-gray-900 group-hover:text-primary-700">
-                  {section.label}
-                </span>
-                <span className="mb-4 flex-1 text-sm text-gray-600">
-                  {section.description}
-                </span>
-                <span className="text-xs font-semibold uppercase tracking-wide text-primary-700">
-                  {sectionCounts[section.slug]}
-                </span>
-              </Link>
-            );
-          })}
-        </div>
-      </Section>
+        <CategoryGrid
+          categories={sectionCards}
+          basePath="/transparency"
+          badges={sectionCounts}
+        />
 
-      <Section className="mb-12">
-        <div className="grid gap-8 lg:grid-cols-2">
-          <div>
-            <h2 className="mb-4 text-xl font-bold text-gray-900">
-              Latest disclosures
-            </h2>
-            <ul className="divide-y divide-gray-200 rounded-xl border border-gray-200">
-              {latestDocs.map(doc => (
-                <li
-                  key={`${doc.title}-${doc.year}-${doc.period}`}
-                  className="flex items-center justify-between gap-4 p-4"
-                >
-                  <span>
-                    <span className="block font-medium text-gray-900">
-                      {doc.title}
-                    </span>
-                    <span className="text-xs text-gray-500">
-                      {doc.period} {doc.year} · {doc.category}
-                    </span>
-                  </span>
-                  <DownloadLink href={doc.file} />
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className="mb-4 text-xl font-bold text-gray-900">
-              Open for bidding
-            </h2>
-            {openBids.length === 0 ? (
-              <p className="rounded-xl border border-dashed border-gray-300 p-6 text-gray-600">
-                No open bids at the moment.
-              </p>
-            ) : (
-              <ul className="divide-y divide-gray-200 rounded-xl border border-gray-200">
-                {openBids.map(bid => (
-                  <li key={bid.reference} className="p-4">
-                    <span className="block font-medium text-gray-900">
-                      {bid.title}
-                    </span>
-                    <span className="text-xs text-gray-500">
-                      {bid.reference} · ABC {formatPeso(bid.abc)} · Deadline{' '}
-                      {formatDate(bid.deadline)}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+        <div className="mt-12 grid gap-8 lg:grid-cols-2">
+          <RecentList
+            title="Latest disclosures"
+            items={latestDocs}
+            itemKey={d => `${d.title}-${d.year}-${d.period}`}
+            file={d => d.file}
+            fileName={d => `${d.title}, ${d.period} ${d.year}`}
+            render={d => (
+              <>
+                <span className="block font-medium text-gray-900">
+                  {d.title}
+                </span>
+                <span className="text-xs text-gray-500">
+                  {d.period} {d.year} · {d.category}
+                </span>
+              </>
             )}
-            <Link
-              to="/transparency/bids"
-              className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary-700 hover:underline"
-            >
-              All bids and awards
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
+            moreHref="/transparency/full-disclosure"
+            moreLabel="All Full Disclosure reports"
+          />
+          <RecentList
+            title="Latest ordinances and executive orders"
+            items={latestMeasures}
+            itemKey={m => m.number}
+            file={m => m.file}
+            fileName={m => m.number}
+            render={m => (
+              <>
+                <span className="block font-medium text-gray-900">
+                  {m.title}
+                </span>
+                <span className="text-xs text-gray-500">
+                  {m.number} · {formatDate(m.date)}
+                </span>
+              </>
+            )}
+            moreHref="/transparency/ordinances"
+            moreLabel="All ordinances and executive orders"
+          />
         </div>
 
-        <div className="mt-10 rounded-xl bg-gray-50 p-6">
+        <div className="mt-10 rounded-lg bg-gray-50 p-6">
           <h2 className="mb-2 text-lg font-semibold text-gray-900">
-            Can't find a document?
+            Can&apos;t find a document?
           </h2>
           <p className="text-sm text-gray-700">
-            You can request public records under the Freedom of Information
-            program. See{' '}
+            You can ask the municipality at{' '}
+            <a href={`mailto:${site.lguEmail}`} className={linkClass}>
+              {site.lguEmail}
+            </a>
+            , see{' '}
             <Link
               to="/government/public-participation/feedback-and-complaints"
-              className="font-medium text-primary-700 underline"
+              className={linkClass}
             >
               Feedback and Complaints
-            </Link>{' '}
-            or file a request on{' '}
+            </Link>
+            , or file a Freedom of Information request on{' '}
             <a
               href="https://www.foi.gov.ph"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-0.5 font-medium text-primary-700 underline"
+              className={cn(linkClass, 'inline-flex items-center gap-0.5')}
             >
               foi.gov.ph
               <ExternalLink className="h-3 w-3" aria-hidden="true" />
@@ -438,6 +511,7 @@ function Overview() {
             .
           </p>
         </div>
+        <SourceNote />
       </Section>
     </>
   );
@@ -456,7 +530,7 @@ export default function Transparency() {
   return (
     <>
       <SEO title={meta.label} description={meta.description} />
-      <Section className="mb-12">
+      <Section>
         <Breadcrumbs
           className="mb-8"
           items={[
@@ -465,10 +539,17 @@ export default function Transparency() {
             { label: meta.label },
           ]}
         />
-        <div className="mb-6 flex items-center gap-3">
-          {Icon && <Icon className="h-8 w-8 text-primary-600" />}
-          <Heading className="mb-0">{meta.label}</Heading>
-        </div>
+        <header className="mb-6 flex items-start gap-4">
+          {Icon && (
+            <div className="shrink-0 rounded-md bg-primary-100 p-3 text-primary-600">
+              <Icon className="h-8 w-8" />
+            </div>
+          )}
+          <div className="min-w-0">
+            <Heading className="mb-2 leading-tight">{meta.label}</Heading>
+            <Text className="max-w-2xl text-gray-600">{meta.description}</Text>
+          </div>
+        </header>
 
         <nav
           className="-mx-4 mb-6 flex gap-2 overflow-x-auto px-4 pb-1"
@@ -492,6 +573,7 @@ export default function Transparency() {
         </nav>
 
         {sectionViews[meta.slug]}
+        <SourceNote />
       </Section>
     </>
   );

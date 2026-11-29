@@ -1,19 +1,28 @@
-# Business & Livelihood Category Pages
-# This file contains all the pages/services available under the Business & Livelihood category
+# Business and Livelihood pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Business Permit and Licensing Office (BPLO)'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/12-Business-Permit-and-Licensing-Office.pdf'
+
+forms:
+  - name: 'Business Permit application form'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Business-Permit.pdf'
 
 pages:
-  - name: "Apply for barangay clearance and mayor's business permits"
+  - name: "Apply for a Barangay Clearance and Mayor's Business Permit"
     slug: 'apply-for-barangay-clearance-and-mayors-business-permits'
-    description: "Step-by-step guide to applying for barangay clearance and mayor's business permits for your business."
+    description: "Requirements, fees, and the 3-step process for a new business's Mayor's permit."
 
-  - name: 'Renew permits and pay local business taxes'
+  - name: 'Renew Business Permits and Pay Local Business Taxes'
     slug: 'renew-permits-and-pay-local-business-taxes'
-    description: 'Information about renewing business permits and paying local business taxes to your local government.'
+    description: 'Renew your permit every January, and pay the cedula, real property tax, and other fees at the Treasury.'
 
-  - name: 'Rent stalls in public markets'
+  - name: 'Rent a Stall in the Public Market'
     slug: 'rent-stalls-in-public-markets'
-    description: 'How to rent stalls in local government public markets for your business.'
+    description: 'How to apply for a market stall and what vendors need.'
 
-  - name: 'Join trade fairs, business expos, or tourism promotions'
+  - name: 'Join Trade Fairs, Business Expos, and Tourism Promotions'
     slug: 'join-trade-fairs-business-expos-or-tourism-promotions'
-    description: 'Participate in local trade fairs, business expos, and tourism promotion activities.'
+    description: 'Show local products at the town fiesta, agri-trade fairs, and DTI expos.'

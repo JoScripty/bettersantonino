@@ -1,8 +1,11 @@
+# Public Participation pages.
+# `name` must match the page's `# Title`.
+
 layout: list
 pages:
   - name: 'Public Consultations'
     slug: 'public-consultations'
-    description: 'Upcoming hearings and consultations on proposed ordinances, budgets, and projects.'
+    description: 'How hearings on ordinances, the budget, and projects work, how to take part, and how organizations can join local special bodies.'
   - name: 'Feedback and Complaints'
     slug: 'feedback-and-complaints'
-    description: 'How to send feedback, file a complaint, or request information from the municipality.'
+    description: 'The municipal hotline, e-mail, and online form, what to include in a complaint, and national channels like the Contact Center ng Bayan.'

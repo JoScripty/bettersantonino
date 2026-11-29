@@ -1,11 +1,19 @@
-# Environment Category Pages
-# This file contains all the pages/services available under the Environment category
+# Environment pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Environment and Natural Resources Office (MENRO)'
+  head: 'Engr. Dennis I. Piñera, EnP.'
+  headTitle: 'MENRO-Designate'
+  facebook: 'https://www.facebook.com/profile.php?id=100080447322744'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/3-Municipal-Environment-and-Natural-Resources-Office.pdf'
 
 pages:
-  - name: 'Join clean-up drives and tree planting activities'
+  - name: 'Join Clean-up Drives and Tree Planting'
     slug: 'join-clean-up-drives-and-tree-planting-activities'
-    description: 'Information about participating in community clean-up drives and tree planting activities.'
+    description: 'Volunteer for clean-ups and tree planting, and request seedlings from MENRO for your activity.'
 
-  - name: 'Report illegal logging, quarrying, or fishing'
+  - name: 'Report Illegal Logging, Quarrying, or Fishing'
     slug: 'report-illegal-logging-quarrying-or-fishing'
-    description: 'How to report illegal environmental activities like logging, quarrying, or illegal fishing.'
+    description: 'Report tree cutting, illegal sand and gravel extraction, and illegal fishing.'

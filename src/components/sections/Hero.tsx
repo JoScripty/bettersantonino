@@ -1,28 +1,17 @@
 import { useId, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
-import { Search } from 'lucide-react';
+import { ArrowRight, Search } from 'lucide-react';
 import { site } from '../../config/site';
+import { homeFacts, popularLinks } from '../../data/home';
 import { localSearch } from '../../lib/localSearch';
 
-const popular = [
-  {
-    label: 'Business permit',
-    to: '/services/business/apply-for-barangay-clearance-and-mayors-business-permits',
-  },
-  {
-    label: 'Senior / PWD ID',
-    to: '/services/social-welfare/apply-for-senior-citizen-solo-parent-or-pwd-assistance',
-  },
-  {
-    label: 'Scholarship',
-    to: '/services/education/apply-for-local-scholarships',
-  },
-  {
-    label: 'Building permit',
-    to: '/services/housing-land-use/request-zoning-land-use-or-building-permits',
-  },
-  { label: "Citizen's Charter", to: '/transparency/citizens-charter' },
+/** Light theme tints that stay readable on the blue hero, one per fact. */
+const factColors = [
+  'text-warning-300',
+  'text-success-300',
+  'text-secondary-300',
+  'text-primary-200',
 ];
 
 export default function Hero() {
@@ -43,7 +32,7 @@ export default function Hero() {
 
   return (
     <div className="relative bg-gradient-to-br from-primary-700 via-primary-600 to-primary-800 text-white">
-      <div className="container relative mx-auto px-4 py-12 md:py-20">
+      <div className="container relative mx-auto px-4 py-16 md:py-28">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
           <div className="min-w-0 animate-fade-in">
             <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-white/80">
@@ -53,9 +42,38 @@ export default function Hero() {
               {site.name}
             </h1>
             <p className="max-w-xl text-white/90">{t('hero.subtitle')}</p>
+
+            <dl className="mt-8 grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {homeFacts.map((fact, i) => (
+                <div
+                  key={fact.label}
+                  title={fact.note}
+                  className="min-w-0 rounded-lg bg-white/10 px-3 py-3 ring-1 ring-white/20"
+                >
+                  <dt className="text-xs text-white/80">{fact.label}</dt>
+                  <dd
+                    className={`break-words text-xl font-bold leading-tight ${
+                      factColors[i % factColors.length]
+                    }`}
+                  >
+                    {fact.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-3 text-xs text-white/70">
+              {t('hero.factsSource')}{' '}
+              <Link
+                to="/government/about-santo-nino"
+                className="inline-flex items-center gap-1 font-medium text-white underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-white/60"
+              >
+                {t('hero.factsLink')}
+                <ArrowRight className="h-3 w-3" aria-hidden="true" />
+              </Link>
+            </p>
           </div>
 
-          <div className="min-w-0 rounded-2xl bg-white/10 p-5 ring-1 ring-white/20 backdrop-blur sm:p-6">
+          <div className="min-w-0 rounded-2xl bg-white/10 p-5 shadow-2xl shadow-primary-900/40 ring-1 ring-white/20 backdrop-blur sm:p-7">
             <h2 className="mb-4 text-lg font-semibold">
               {t('hero.cardTitle', 'Find a service')}
             </h2>
@@ -63,7 +81,7 @@ export default function Hero() {
               <label htmlFor="hero-search" className="sr-only">
                 Search the website
               </label>
-              <div className="flex rounded-lg bg-white p-1.5">
+              <div className="flex rounded-lg bg-white p-1.5 ring-2 ring-transparent transition focus-within:shadow-lg focus-within:shadow-primary-900/30 focus-within:ring-primary-300 [&:focus-within_svg]:text-primary-600">
                 <Search
                   className="ml-3 h-5 w-5 shrink-0 self-center text-gray-400"
                   aria-hidden="true"
@@ -112,15 +130,20 @@ export default function Hero() {
               )}
             </form>
 
-            <div className="mt-5 flex flex-wrap items-center gap-2 text-sm">
-              <span className="text-white/80">{t('hero.popular')}</span>
-              {popular.map(item => (
+            <p className="mt-6 mb-3 text-sm text-white/80">
+              {t('hero.popular')}
+            </p>
+            <div className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3">
+              {popularLinks.map(({ label, to, icon: Icon }) => (
                 <Link
-                  key={item.to}
-                  to={item.to}
-                  className="rounded-md bg-white/10 px-3 py-1 ring-1 ring-white/20 transition hover:bg-white/20"
+                  key={to}
+                  to={to}
+                  className="flex min-w-0 items-center gap-2 rounded-lg bg-white/10 px-2.5 py-2.5 font-medium leading-tight ring-1 ring-white/20 transition hover:-translate-y-0.5 hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60 sm:gap-2.5 sm:px-3"
                 >
-                  {item.label}
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white/15 sm:h-8 sm:w-8">
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <span className="min-w-0 break-words">{label}</span>
                 </Link>
               ))}
             </div>

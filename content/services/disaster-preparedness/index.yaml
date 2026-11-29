@@ -1,15 +1,20 @@
-# Disaster Preparedness Category Pages
-# This file contains all the pages/services available under the Disaster Preparedness category
+# Disaster Preparedness pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Disaster Risk Reduction and Management Office (MDRRMO)'
+  phone: '0916-604-9218'
 
 pages:
-  - name: 'Join disaster drills and evacuation planning'
-    slug: 'join-disaster-drills-and-evacuation-planning'
-    description: 'Information about participating in disaster drills and evacuation planning activities.'
-
-  - name: 'Learn about emergency response procedures and evacuation routes'
+  - name: 'Know Your Evacuation Center and Route'
     slug: 'learn-about-emergency-response-procedures-and-evacuation-routes'
-    description: 'Details about emergency response procedures and evacuation routes in your area.'
+    description: 'The evacuation centers of all 31 barangays, what to do when told to evacuate, and emergency numbers.'
 
-  - name: 'Access disaster preparedness information and early warning systems'
+  - name: 'Join Disaster Drills and Evacuation Planning'
+    slug: 'join-disaster-drills-and-evacuation-planning'
+    description: 'Drills, first aid and rescue training, and how to prepare a family emergency plan and go-bag.'
+
+  - name: 'Get Early Warnings and Advisories'
     slug: 'access-disaster-preparedness-information-and-early-warning-systems'
-    description: 'How to access disaster preparedness information and early warning systems.'
+    description: 'Where to get typhoon and flood warnings, and who to call in an emergency.'

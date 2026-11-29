@@ -1,19 +1,27 @@
-# Garbage and Waste Disposal Category Pages
-# This file contains all the pages/services available under the Garbage and Waste Disposal category
+# Garbage and Waste Disposal pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Environment and Natural Resources Office (MENRO)'
+  head: 'Engr. Dennis I. Piñera, EnP.'
+  headTitle: 'MENRO-Designate'
+  facebook: 'https://www.facebook.com/profile.php?id=100080447322744'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/3-Municipal-Environment-and-Natural-Resources-Office.pdf'
 
 pages:
-  - name: 'Check garbage collection schedules and request pickup'
+  - name: 'Check Garbage Collection Schedules'
     slug: 'check-garbage-collection-schedules-and-request-pickup'
-    description: 'Information about garbage collection schedules and how to request special garbage pickup services.'
+    description: 'When garbage is collected in your barangay and how to put out your waste.'
 
-  - name: 'Learn proper waste segregation and disposal methods'
+  - name: 'Learn Proper Waste Segregation'
     slug: 'learn-proper-waste-segregation-and-disposal-methods'
-    description: 'Guidelines for proper waste segregation and disposal methods in your area.'
+    description: 'The three bins MENRO requires, what goes in each, and why open burning is banned.'
 
-  - name: 'Request special waste collection (hazardous materials, electronics)'
+  - name: 'Dispose of Hazardous Waste and Electronics'
     slug: 'request-special-waste-collection-hazardous-materials-electronics'
-    description: 'How to request special collection services for hazardous materials and electronic waste.'
+    description: 'How to keep batteries, bulbs, paint, and electronics out of regular garbage.'
 
-  - name: 'Report illegal dumping or waste management violations'
+  - name: 'Report Illegal Dumping or Burning'
     slug: 'report-illegal-dumping-or-waste-management-violations'
-    description: 'How to report illegal dumping activities and waste management violations in your area.'
+    description: 'Report illegal dumping, open burning, and littering to MENRO or your barangay.'

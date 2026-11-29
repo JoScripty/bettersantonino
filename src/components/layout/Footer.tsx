@@ -4,11 +4,11 @@ import {
   Twitter,
   Instagram,
   Youtube,
-  Landmark,
   MapPin,
   Phone,
   Mail,
   Clock,
+  HandCoins,
 } from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
@@ -24,103 +24,119 @@ const socialIcons: Record<string, React.ReactNode> = {
 
 const isExternal = (href: string) => /^https?:\/\//.test(href);
 
+const linkClass = 'text-sm text-white/70 transition-colors hover:text-white';
+const headingClass =
+  'mb-4 text-xs font-semibold uppercase tracking-wider text-white';
+
 const Footer: React.FC = () => {
   const { t } = useTranslation('common');
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-gray-900 text-white mt-auto">
-      <div className="container mx-auto px-4 pt-12 pb-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
-          <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary-600">
-                <Landmark className="h-6 w-6" aria-hidden="true" />
-              </span>
-              <div>
-                <div className="font-bold">{site.name}</div>
-                <div className="text-xs text-gray-400">
+    <footer className="mt-auto bg-primary-800 text-white">
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <Link to="/" className="group mb-4 inline-flex items-center gap-3">
+              {/* Grayscale until hovered or focused, then full color. */}
+              <img
+                src="/images/logo.webp"
+                alt=""
+                width={256}
+                height={285}
+                loading="lazy"
+                className="h-12 w-auto shrink-0 grayscale transition duration-300 group-hover:grayscale-0 group-focus-visible:grayscale-0"
+              />
+              <span>
+                <span className="block font-bold">{site.name}</span>
+                <span className="block text-xs text-white/70">
                   Community portal for {site.shortName}, {site.province}
-                </div>
-              </div>
-            </div>
-            <p className="mb-4 text-sm text-gray-300">{site.disclaimer}</p>
-            {site.email && (
-              <p className="mb-4 flex gap-2 text-sm text-gray-300">
-                <Mail className="h-4 w-4 mt-0.5 shrink-0" aria-hidden />
-                <a href={`mailto:${site.email}`} className="break-all">
-                  {site.email}
-                </a>
-              </p>
-            )}
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-400">
-              {site.lguName} (Municipal Hall)
+                </span>
+              </span>
+            </Link>
+            <p className="mb-5 max-w-sm text-sm text-white/70">
+              {site.disclaimer}
             </p>
-            <ul className="space-y-2 text-sm text-gray-300">
-              <li className="flex gap-2">
-                <MapPin className="h-4 w-4 mt-0.5 shrink-0" aria-hidden />
-                {site.lguAddress}
-              </li>
-              <li className="flex gap-2">
-                <Phone className="h-4 w-4 mt-0.5 shrink-0" aria-hidden />
-                <a href={`tel:${site.lguPhone.replace(/[^\d+]/g, '')}`}>
-                  {site.lguPhone}
-                </a>
-              </li>
-              <li className="flex gap-2">
-                <Clock className="h-4 w-4 mt-0.5 shrink-0" aria-hidden />
-                {site.officeHours}
-              </li>
-            </ul>
-            {footerNavigation.socialLinks.length > 0 && (
-              <div className="flex gap-4 mt-4">
-                {footerNavigation.socialLinks.map(link => (
-                  <a
-                    key={link.label}
-                    href={link.href}
-                    aria-label={link.label}
-                    className="text-gray-400 hover:text-white transition-colors"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {socialIcons[link.label]}
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className="inline-flex items-center gap-2.5 rounded-lg bg-white/10 px-3 py-2 text-sm font-medium leading-tight ring-1 ring-white/20">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white/15">
+                <HandCoins className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <span>
+                {t('footer.cost', {
+                  place: site.shortName,
+                  defaultValue: 'Cost to the people of {{place}}:',
+                })}{' '}
+                <span className="font-bold text-success-300">₱0.00</span>
+              </span>
+            </div>
           </div>
 
-          {footerNavigation.mainSections.map(section => (
-            <div key={section.title}>
-              <h2 className="text-base font-semibold mb-4">{section.title}</h2>
-              <ul className="space-y-2">
-                {section.links.map(link => (
-                  <li key={link.label}>
-                    {isExternal(link.href) ? (
-                      <a
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-gray-400 hover:text-white text-sm transition-colors"
-                      >
-                        {link.label}
-                      </a>
-                    ) : (
-                      <Link
-                        to={link.href}
-                        className="text-gray-400 hover:text-white text-sm transition-colors"
-                      >
-                        {link.label}
-                      </Link>
-                    )}
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-4">
+            <div>
+              <h2 className={headingClass}>Municipal Hall</h2>
+              <ul className="space-y-3 text-sm text-white/70">
+                <li className="flex gap-2">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  {site.lguAddress}
+                </li>
+                <li className="flex gap-2">
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <a
+                    href={`tel:${site.lguPhone.replace(/[^\d+]/g, '')}`}
+                    className="hover:text-white"
+                  >
+                    {site.lguPhone}
+                  </a>
+                </li>
+                <li className="flex gap-2">
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  {site.officeHours}
+                </li>
+                {site.email && (
+                  <li className="flex gap-2">
+                    <Mail className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                    <a
+                      href={`mailto:${site.email}`}
+                      className="break-all hover:text-white"
+                    >
+                      {site.email}
+                    </a>
                   </li>
-                ))}
+                )}
               </ul>
             </div>
-          ))}
-        </div>
 
-        <div className="border-t border-gray-800 mt-10 pt-6 flex flex-col md:flex-row justify-between gap-2 text-sm text-gray-400">
+            {footerNavigation.mainSections.map(section => (
+              <div key={section.title}>
+                <h2 className={headingClass}>{section.title}</h2>
+                <ul className="space-y-2.5">
+                  {section.links.map(link => (
+                    <li key={link.label}>
+                      {isExternal(link.href) ? (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          {link.label}
+                        </a>
+                      ) : (
+                        <Link to={link.href} className={linkClass}>
+                          {link.label}
+                        </Link>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-white/15">
+        <div className="container mx-auto flex flex-col gap-3 px-4 py-5 text-xs text-white/70 md:flex-row md:items-center md:justify-between">
           <p>
             © {year} {site.name}.{' '}
             {t(
@@ -128,7 +144,22 @@ const Footer: React.FC = () => {
               'All content is in the public domain unless otherwise stated.'
             )}
           </p>
-          <p>{site.tagline}</p>
+          {footerNavigation.socialLinks.length > 0 && (
+            <div className="flex gap-4">
+              {footerNavigation.socialLinks.map(link => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  aria-label={link.label}
+                  className="text-white/70 transition-colors hover:text-white"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {socialIcons[link.label]}
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </footer>

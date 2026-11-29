@@ -1,19 +1,31 @@
-# Agriculture & Fisheries Category Pages
-# This file contains all the pages/services available under the Agriculture & Fisheries category
+# Agriculture & Fisheries pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Office of the Municipal Agriculturist (MAO)'
+  head: 'Rosalie S. Tomaneng'
+  headTitle: 'Municipal Agriculturist'
+  facebook: 'https://www.facebook.com/profile.php?id=100087824375671'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/7-Municipal-Agriculturist-Office.pdf'
 
 pages:
-  - name: 'Ask for free seeds, seedlings, fertilizers, or fingerlings'
+  - name: 'Ask for Free Seeds, Seedlings, Fertilizers, or Fingerlings'
     slug: 'ask-for-free-seeds-seedlings-fertilizers-or-fingerlings'
-    description: 'How to request free agricultural inputs like seeds, seedlings, fertilizers, and fingerlings from your local government.'
+    description: 'Free rice, corn, and vegetable seeds for RSBSA farmers, other farm inputs, and farmer certifications.'
 
-  - name: 'Get veterinary services for livestock'
+  - name: 'Get Crop or Livestock Insurance (PCIC)'
+    slug: 'get-crop-or-livestock-insurance'
+    description: 'Enroll your crops or livestock with PCIC through the MAO, and file a claim after a loss.'
+
+  - name: 'Get Veterinary Services for Livestock and Pets'
     slug: 'get-veterinary-services-for-livestock'
-    description: 'Access veterinary services for your livestock and farm animals from local government veterinarians.'
+    description: 'Free vaccination, deworming, castration, and treatment for animals, plus papers for selling or moving livestock.'
 
-  - name: 'Attend farming or fishing training'
+  - name: 'Attend Farming or Fishing Training'
     slug: 'attend-farming-or-fishing-training'
-    description: 'Join training programs for farming and fishing techniques offered by your local government.'
+    description: "Free farmers' classes, meetings, farm visits, and walk-in consultations with your Agricultural Technologist."
 
-  - name: 'Borrow farm tools or equipment from the LGU'
+  - name: 'Borrow Farm Machinery or Equipment'
     slug: 'borrow-farm-tools-or-equipment-from-the-lgu'
-    description: 'How to borrow farm tools and equipment from your local government unit.'
+    description: 'How farmer associations can request municipal or DA farm machinery, and how to register your own harvester.'

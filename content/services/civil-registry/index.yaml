@@ -1,0 +1,39 @@
+# Civil Registry pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Office of the Municipal Civil Registrar (MCR)'
+  head: 'Engr. Haydee P. Catalos'
+  headTitle: 'Municipal Civil Registrar'
+  facebook: 'https://www.facebook.com/mcrosantonino'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/8-Municipal-Civil-Registrars-Office.pdf'
+
+pages:
+  - name: 'Register a Birth'
+    slug: 'register-a-birth'
+    description: 'Register a birth within 30 days for free, or apply for late registration.'
+
+  - name: 'Get Copies of Birth, Marriage, and Death Certificates'
+    slug: 'get-certified-copies-of-civil-registry-documents'
+    description: 'Certified true copies from the local registry, and PSA copies or a CENOMAR through BREQS.'
+
+  - name: 'Get a Marriage License'
+    slug: 'get-a-marriage-license'
+    description: 'Requirements, fees, pre-marriage orientation, and the 10-day posting period.'
+
+  - name: 'Register a Marriage'
+    slug: 'register-a-marriage'
+    description: 'Register a marriage after the wedding, or apply for late registration.'
+
+  - name: 'Register a Death'
+    slug: 'register-a-death'
+    description: 'Register a death and get a burial permit, or apply for late registration.'
+
+  - name: 'Correct a Civil Registry Record (RA 9048 / RA 10172)'
+    slug: 'correct-a-civil-registry-record'
+    description: 'Fix clerical errors, change a first name, correct a birth date or sex, or add missing information.'
+
+  - name: 'Register Court Orders, Legitimation, and Other Legal Documents'
+    slug: 'register-court-orders-and-legal-instruments'
+    description: "Annotate court decisions and legal instruments, and get affidavits from the Mayor's Office."

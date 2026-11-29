@@ -1,8 +1,8 @@
 # Access Educational Support Programs
 
-Through the Special Education Fund (SEF) and the Local School Board, the municipality supports public schools and learners.
+Through the Special Education Fund (SEF) and the Local School Board, the municipality supports public schools and learners. Out-of-school youth can continue their studies through the Alternative Learning System.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** These programs are not in the Citizen's Charter. Ask your school principal, the DepEd district office, or the PESO about current programs.
 
 |                     |                                                       |
 | ------------------- | ----------------------------------------------------- |
@@ -13,19 +13,19 @@ Through the Special Education Fund (SEF) and the Local School Board, the municip
 ## Who can apply
 
 - Public school learners and teachers in Santo Niño
-- Out-of-school youth (Alternative Learning System)
+- Out-of-school youth and adults (Alternative Learning System)
 - Students who qualify for SPES summer jobs
-
-## Requirements
-
-- Depends on the program; see each item below
 
 ## How to apply
 
-1. Ask your school principal about SEF-funded support such as school supplies and repairs.
+1. Ask your school principal about SEF-funded support, such as school supplies and repairs.
 2. Out-of-school youth and adults can enroll in the Alternative Learning System (ALS) through the DepEd district office.
 3. Students 15–30 years old can apply for the Special Program for Employment of Students (SPES) at the PESO.
+4. For help with school costs, see [Apply for Scholarships and Educational Assistance](/services/education/apply-for-local-scholarships).
 
-## Need help?
+School enrollment data for Santo Niño (2015–2024) is published as a [PDF](https://santonino.gov.ph/wp-content/uploads/2024/02/data-enrollment2015-2024.pdf) on the Municipality of Santo Niño website.
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+## Where to get help
+
+- **PESO:** Nelia B. Dannug, Public Employment Service Officer · [PESO on Facebook](https://www.facebook.com/profile.php?id=61558469562946)
+- **DepEd Santo Niño District Office**

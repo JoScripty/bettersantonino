@@ -1,31 +1,34 @@
 # Report Damaged Roads, Bridges, or Drainage
 
-Help keep roads and drainage safe. Report potholes, damaged bridges, clogged canals, and broken streetlights.
+Help keep roads and drainage safe. Report potholes, damaged bridges, clogged canals, and broken streetlights to the Municipal Engineering Office.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Reporting road damage is not in the Citizen's Charter, so there is no published processing time. Report it to your barangay or the Engineering Office and keep a note of when you reported.
 
-|                     |                                                  |
-| ------------------- | ------------------------------------------------ |
-| **Office**          | Municipal Engineering Office (MEO)               |
-| **Fee**             | Free                                             |
-| **Processing time** | Inspection within 3 working days (TODO: confirm) |
+|                     |                                               |
+| ------------------- | --------------------------------------------- |
+| **Office**          | Municipal Engineering Office (MEO)            |
+| **Fee**             | Free                                          |
+| **Processing time** | Depends on the inspection and repair schedule |
 
-## Who can apply
+## Who can report
 
 - Any resident or motorist
 
-## Requirements
+## What to give
 
-- Exact location (barangay, landmark)
-- Photo of the damage, if possible
+- The exact location (barangay, landmark)
+- A photo of the damage, if possible
 
-## How to apply
+## How to report
 
-1. Report to your barangay or directly to the Municipal Engineering Office.
-2. Give the location and a description; attach photos if you can.
-3. For danger to life (e.g. collapsed bridge), call the MDRRMO hotline right away.
+1. Report to your barangay or directly to the Municipal Engineering Office at the Municipal Hall.
+2. Give the location and a short description, and attach photos if you can.
+3. **If someone's life is in danger** (for example, a collapsed bridge), call Rescue at **0965-651-3118** or the MDRRMO at **0916-604-9218 / 0997-681-8744** right away.
 4. The office will inspect and schedule repairs. National roads are referred to the DPWH.
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **Office:** Municipal Engineering Office, Engr. Zoilo P. Piñera, Municipal Engineer
+- **Emergencies:** Rescue 0965-651-3118 · MDRRMO 0916-604-9218 / 0997-681-8744
+
+The office head and hotlines are from the Municipality of Santo Niño website.

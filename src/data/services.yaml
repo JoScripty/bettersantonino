@@ -7,59 +7,65 @@ categories:
   # Health Services
   - category: 'Health Services'
     slug: 'health-services'
-    description: 'Where to go for free check-ups, vaccines, and medicines, which hospitals are available, and details on health programs in your area.'
+    description: 'Check-ups, maternal and child care, immunization, and sanitation services from the Municipal Health Office and the Rural Health Unit (RHU).'
     icon: 'Heart'
+
+  # Civil Registry Services
+  - category: 'Civil Registry'
+    slug: 'civil-registry'
+    description: 'Register a birth, marriage, or death, get certified copies and PSA documents, apply for a marriage license, and correct records under RA 9048/10172.'
+    icon: 'FileText'
 
   # Education Services
   - category: 'Education'
     slug: 'education'
-    description: 'Where to enroll kids in daycare or preschool, how to apply for scholarships, and what education support your LGU offers.'
+    description: 'Where to enroll children in daycare or preschool, how to apply for local scholarships, and school enrollment data for Santo Niño.'
     icon: 'GraduationCap'
 
   # Business & Livelihood Services
   - category: 'Business and Livelihood'
     slug: 'business'
-    description: 'What permits and clearances you need, where to pay taxes or renew permits, and what livelihood or trade opportunities are offered.'
+    description: "Mayor's and business permits from the Business Permit and Licensing Office, local taxes at the Treasurer's Office, and job openings through PESO."
     icon: 'Building2'
 
   # Social Welfare Services
   - category: 'Social Welfare'
     slug: 'social-welfare'
-    description: 'What assistance is available for seniors, PWDs, solo parents, and indigent families, plus details on relief goods, and livelihood aid.'
+    description: 'Assistance to Individuals in Crisis Situation (AICS), programs for seniors, PWDs, women, children and youth, and Cash for Work from the MSWDO.'
     icon: 'Users'
 
   # Agriculture & Fisheries Services
   - category: 'Agriculture & Fisheries'
     slug: 'agriculture-fisheries'
-    description: 'What farm or fishing support is available, including seeds, fertilizers, veterinary care, and where to join training or borrow equipment.'
+    description: 'Seeds, farm inputs, training, and technical help from the Municipal Agriculture Office for rice, corn, and vegetable farmers and fisherfolk.'
     icon: 'Wheat'
 
   # Infrastructure & Public Works Services
   - category: 'Infrastructure & Public Works'
     slug: 'infrastructure-public-works'
-    description: 'How to report damaged roads or drainage, where to request water supply, and how to access public facilities and markets.'
+    description: 'Report damaged roads, bridges, or drainage to the Municipal Engineering Office, get water service from the water system, and use public facilities.'
     icon: 'Wrench'
 
   # Garbage and Waste Disposal Services
   - category: 'Garbage and Waste Disposal'
     slug: 'garbage-waste-disposal'
-    description: 'Garbage collection schedules, waste disposal guidelines, and how to properly dispose of different types of waste.'
+    description: 'Garbage collection, solid waste management clearance for businesses, and how to segregate and dispose of waste, from MENRO.'
     icon: 'Trash2'
 
   # Environment Services
   - category: 'Environment'
     slug: 'environment'
-    description: 'Clean-up or tree planting activities, environmental protection rules, and conservation programs.'
+    description: 'Request seedlings for tree planting, join clean-up drives and the Best Barangay and School ESWM search, and report illegal logging, quarrying, or fishing.'
     icon: 'TreePine'
 
   # Disaster Preparedness Services
   - category: 'Disaster Preparedness'
     slug: 'disaster-preparedness'
-    description: 'Disaster preparedness plans, emergency response information, and evacuation procedures.'
+    description: 'Preparedness training, search and rescue, emergency medical services, and the evacuation centers in all 31 barangays, from the MDRRMO.'
     icon: 'Shield'
 
   # Housing & Land Use Services
   - category: 'Housing & Land Use'
     slug: 'housing-land-use'
-    description: 'How to apply for housing projects, what zoning and building permits are needed, and where relocation sites are available.'
+    description: 'Zoning certification and compliance from the MPDO, building and electrical permits, and questions about housing or relocation sites.'
     icon: 'Home'

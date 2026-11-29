@@ -1,0 +1,39 @@
+# Local Vacancies
+
+> **Source:** [Local Vacancies](https://santonino.gov.ph/?page_id=2559) on santonino.gov.ph, the official website of the Municipality of Santo Niño, Cagayan.  
+> **Page last updated:** 2024-07-01 · **Gathered:** 2026-11-29
+
+> **Editor's note:** The application deadline on the page (May 20, 2024) has passed, so these openings are probably closed. The vacancy table is loaded by JavaScript (Ninja Tables, table 4209). Its 10 rows are listed below in order of the "No." column. In the official menu, this page sits under "Transparency and Good Governance".
+
+## LOCAL VACANCIES
+
+Interested and qualified applicants should signify their interest in writing. Attach the following Documents to the application letter and send to the address below not later than May 20, 2024
+
+1. Fully accomplished Personal Data Sheet(PDS) with recent passport-sized picture (CS Form No. 212, Revised 2017) which can be downloaded at www.csc.gov.ph;
+2. Performance rating in the last rating period(if applicable);
+3. Photocopy of Certificate of eligibility/rating/license; and
+4. Photocopy of Transcript of Records
+
+QUALIFIED APPLICANTS are advised to hand in or send through courier/email their application to;
+
+NELIA B. DANNUG  
+Administrative Officer II/HRMO-OIC  
+Centro Norte, Sto Nino Cagayan  
+hrmo.lgunino@gmail.com
+
+APPLICATIONS WITH INCOMPLETE DOCUMENTS SHALL NOT BE ENTERTAINED
+
+## Vacancy table
+
+| No. | Position Title                                    | Plantilla Item No. | Salary Grade | Monthly Salary | Education                                                                                                                                                              | Training                                                | Experience                                                                   | Eligibility                                             | Competency | Place of Assignment                             |
+| --- | ------------------------------------------------- | ------------------ | ------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------- | ---------- | ----------------------------------------------- |
+| 1   | Senior Labor and Employment Officer               | 1017-1             | 19           | 43,653.00      | Bachelor's degree preferably in any of the following; Operations Management(OM); Human Resource Management(HRM); Human Resource Development(HRD); and/or allied fields | 8 hours of relevant training on employment facilitation | 2 Years experience in program management relative to employment facilitation | Career Service(Professional)/ Second Level Eligibility  | N/A        | Public Employment Service Office                |
+| 2   | Disability Affairs Officer                        | 7611-8             | 11           | 22,950.00      | Bachelor's Degree                                                                                                                                                      | None Required                                           | None Required                                                                | Career Service(Professional)/ Second Level Eligibility  | N/A        | Municipal Social Welfare and Development Office |
+| 3   | Local Disaster Risk Reduction Management Office I | 1011-21            | 11           | 22,950.00      | Bachelor's Degree                                                                                                                                                      | None Required                                           | None Required                                                                | Career Service(Professional)/ Second Level Eligibility  | N/A        | Office of the LDRRMO                            |
+| 4   | Local Disaster Risk Reduction Management Office I | 1011-22            | 11           | 22,950.00      | Bachelor's Degree                                                                                                                                                      | None Required                                           | None Required                                                                | Career Service(Professional)/ Second Level Eligibility  | N/A        | Office of the LDRRMO                            |
+| 5   | Engineer I                                        | 8751-8             | 12           | 24,790.00      | Bachelor's degree in Engineering relevant to the job                                                                                                                   | None Required                                           | None Required                                                                | RA 1080                                                 | N/A        | Municipal Engineering Office                    |
+| 6   | Nurse I                                           | 4411-23            | 15           | 36,619.00      | Bachelor of Science in Nursing                                                                                                                                         | None Required                                           | None Required                                                                | RA 1080                                                 | N/A        | Municipal Health Office                         |
+| 7   | Administrative Aide IV(Bookbinder II)             | 1051-5             | 4            | 13,248.00      | Elementary School Graduate                                                                                                                                             | None Required                                           | None Required                                                                | None required(MC 10, S. 2013-Cat. III)                  | N/A        | Municipal Civil Registrar Office                |
+| 8   | Administrative Aide II( Messenger)                | 1011-5             | 2            | 11,746.00      | Elementary School Graduate                                                                                                                                             | None Required                                           | None Required                                                                | None Required                                           | N/A        | Mayor's Office                                  |
+| 9   | Administrative Aide IV (Budgeting Aide)           | 1071-4             | 4            | 13,248.00      | Completion of two years studies in College                                                                                                                             | None Required                                           | None Required                                                                | Career Service(Subprofessional)First Level Eligibility  | N/A        | Municipal Budget Office                         |
+| 10  | Assistant Nutritionist and Dietician              | 1011-11            | 7            | 15,827.00      | Completion of two years studies in College                                                                                                                             | None Required                                           | None Required                                                                | Career Service(Subprofessional) First Level Eligibility | N/A        | Mayor’s Office                                  |

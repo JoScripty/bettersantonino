@@ -1,81 +1,906 @@
 # Citizen's Charter (RA 11032, Ease of Doing Business Act)
-# Copy each service from the approved Citizen's Charter of the municipality.
-# TODO: sample entries. Confirm with each office and add every frontline service.
-#
-# classification: Simple (3 working days) | Complex (7 working days) | Highly Technical (20 working days)
-charterFile: '/documents/transparency/sample.pdf'
+# The services come from the Citizen's Charter PDFs published on the
+# Municipality of Santo Niño website (santonino.gov.ph). The text extracts are
+# in docs/official-site/citizens-charter/. `classification` is set only where
+# the extract records it.
 offices:
-  - office: 'Municipal Civil Registrar'
+  - office: 'Office of the Municipal Mayor'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/1-Mayors-Office.pdf'
+    link: '/government/departments/executive'
     services:
-      - name: 'Issuance of certified true copy of birth, marriage, or death certificate'
-        classification: 'Simple'
-        who: 'Document owner or authorized representative'
+      - name: 'Burial assistance for indigent families (funeral, ambulance, and other help)'
+        who: 'All residents of Santo Niño'
         requirements:
+          - 'Death certificate (from the place where the death occurred)'
           - 'Request form'
-          - 'Valid ID of the requester'
-          - 'Authorization letter and ID of the owner (for representatives)'
         steps:
-          - 'Fill out the request form at the MCR.'
-          - "Pay the fee at the Municipal Treasurer's Office."
-          - 'Claim the certified copy at the MCR.'
-        fee: 'PHP [amount]'
-        time: '[minutes]'
-      - name: 'Registration of birth (timely)'
-        classification: 'Simple'
-        who: 'Parents of a child born in Santo Niño, within 30 days of birth'
-        requirements:
-          - 'Certificate of Live Birth (Municipal Form 102) signed by the attendant'
-          - 'Affidavit of Acknowledgment of Paternity (if parents are not married)'
-        steps:
-          - 'Submit the Certificate of Live Birth to the MCR.'
-          - 'Have it reviewed and recorded.'
-          - 'Claim the registered copy.'
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed document.'
         fee: 'Free'
-        time: '[minutes]'
-  - office: 'Business Permits and Licensing Office'
-    services:
-      - name: "New business permit (Mayor's permit)"
-        classification: 'Complex'
-        who: 'New businesses'
-        requirements:
-          - 'DTI, SEC, or CDA registration'
-          - 'Barangay business clearance'
-          - 'Contract of lease or proof of ownership'
-          - 'Community Tax Certificate'
-        steps:
-          - 'Submit the Unified Business Permit Application Form.'
-          - 'Have the application assessed.'
-          - "Pay at the Municipal Treasurer's Office."
-          - 'Undergo inspection.'
-          - 'Claim the permit.'
-        fee: 'Per the municipal Revenue Code'
-        time: 'Up to 3 working days'
-  - office: 'Municipal Social Welfare and Development Office'
-    services:
+        time: '7 minutes'
       - name: 'Assistance to Individuals in Crisis Situation (AICS)'
-        classification: 'Simple'
-        who: 'Residents in crisis (medical, burial, transportation)'
+        who: 'All residents of Santo Niño'
         requirements:
           - 'Valid ID'
           - 'Certificate of indigency'
-          - 'Medical certificate, prescription, bill, or death certificate'
+          - 'Documents for the type of help you need (transportation, medical, educational, food, burial, or after-care), the same as for AICS at the MSWDO'
+          - "For transportation help, one of these: barangay certificate of need, police blotter, police certification, or other proof (social worker's justification, medical or death certificate, or court subpoena)"
         steps:
-          - 'Go to the MSWDO and register.'
-          - 'Undergo interview and assessment by a social worker.'
-          - 'Receive assistance or referral.'
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Go to the MSWDO for the interview when referred.'
+          - 'Wait for the signed document.'
         fee: 'Free'
-        time: '[minutes]'
-  - office: "Municipal Treasurer's Office"
-    services:
-      - name: 'Issuance of Community Tax Certificate (cedula)'
-        classification: 'Simple'
-        who: 'Residents 18 years old and above, and businesses'
+        time: '7 minutes'
+      # Published under the heading "Issuance of Mayor's Clearance".
+      - name: 'Re-certification of large cattle'
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'Valid ID of the affiant'
+          - 'Facsimile signed by the Punong Barangay or a barangay kagawad'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed document.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: "Mayor's Clearance"
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'Police clearance (from the police station)'
+          - 'Community Tax Certificate (cedula) and its official receipt (from the Treasury)'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed clearance.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: 'Affidavits (marriage, birth, death, loss, two names, legitimation, solo parent, Article 34, late registration, single status, non-employment, out-of-town birth registration, legitimation of children of underage parents, and acknowledgment of paternity)'
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'Negative result from the PSA (from the PSA office in Tuguegarao City)'
+          - 'Two disinterested persons as affiants'
+          - 'Two valid IDs of the affiant'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed affidavit.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: 'Affidavit of loss'
+        who: 'All residents of Santo Niño'
         requirements:
           - 'Valid ID'
-          - 'Declaration of gross income or earnings (if applicable)'
         steps:
-          - 'Fill out the CTC form.'
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed affidavit.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: "Mayor's recommendation"
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'Two disinterested persons as affiants'
+          - 'Two valid IDs of the affiant'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed recommendation.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: 'Affidavit of legitimation'
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'One valid ID of the affiant'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed affidavit.'
+        fee: 'Free'
+        time: '12 minutes'
+      - name: 'Article 34 affidavit (marriage of a couple who have lived together for at least 5 years)'
+        who: 'All residents of Santo Niño'
+        requirements:
+          - 'One valid ID of each affiant (the parents)'
+        steps:
+          - "Sign the logbook with the Officer of the Day at the Mayor's Office."
+          - 'Submit the requirements to the staff member in charge.'
+          - 'Wait for the signed affidavit.'
+        fee: 'Free'
+        time: '12 minutes'
+
+  - office: 'Office of the Municipal Civil Registrar'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/8-Municipal-Civil-Registrars-Office.pdf'
+    link: '/services/civil-registry'
+    services:
+      - name: 'Registration of birth on time (within 30 days)'
+        who: 'The attending doctor or midwife, the parents, the nearest relative, a Barangay Health Worker, or an authorized person'
+        requirements:
+          - 'Record of birth (from the birthing center or Municipal Health Office)'
+          - "Copy of the parents' marriage certificate, if the parents are married (from the Civil Registrar or PSA)"
+          - "Photocopy of the informant's valid ID (voter's, PRC, driver's license, employee, TIN, SSS, PhilHealth, or passport)"
+          - "If the parents are not married and the child will use the father's surname (RA 9255): birth certificates of both parents and copies of their IDs, for the Affidavit to Use the Surname of the Father (AUSF)"
+        steps:
+          - 'Sign the logbook and present the record of birth. Staff interview you and prepare the Certificate of Live Birth.'
+          - 'Review the entries and sign.'
+          - 'Bring the certificate to the Municipal Health Office for signature, and pay any fee at the Treasury.'
+          - 'Return the signed certificate with the official receipt. A registry number is assigned.'
+          - 'Receive your copy and the Municipal Health Office copy.'
+        fee: "Free (PHP 250.00 if the child will use the father's surname under RA 9255)"
+        time: '40 minutes'
+      - name: 'Registration of marriage on time'
+        who: "The solemnizing officer's office, or either spouse"
+        requirements:
+          - 'Marriage certificate signed by the couple, the solemnizing officer, and the witnesses (4 copies)'
+          - 'Marriage license (original or photocopy), with the application for the license and its official receipt'
+          - "If married under Article 34 of the Family Code: the spouses' affidavit (4 copies, from the Mayor's Office)"
+          - "Photocopy of the solemnizing officer's Certificate of Registration of Authority to Solemnize Marriage (CRASM, from the PSA)"
+          - 'Certificate of No Marriage (CENOMAR) of both spouses, original and 3 photocopies (from the PSA or through BREQS)'
+          - 'Death certificate of a previous spouse, if any (3 copies)'
+          - 'Certificate of pre-marriage counseling, if the license was issued elsewhere (from the Municipal Health Office or DSWD)'
+          - 'Certificate of legal capacity to contract marriage, if a spouse is a foreigner'
+        steps:
+          - 'Submit the signed marriage certificate and the requirements to the Civil Registrar.'
+          - 'Wait while the marriage is reviewed and registered.'
+          - 'Receive your registered copy.'
+        fee: 'Free'
+        time: '35 minutes'
+      - name: 'Registration of death'
+        who: 'The nearest relative, or anyone who knows about the death'
+        requirements:
+          - "Proof of the deceased's identity (birth, marriage, or baptismal certificate)"
+          - 'Barangay certification that the person died in the barangay'
+          - 'Location clearance (from the Municipal Engineering Office)'
+          - 'Burial permit (from the Treasury)'
+        steps:
+          - 'Present the requirements. Staff prepare the Certificate of Death and give you an Order of Payment.'
+          - 'Review and sign it as the informant.'
+          - 'Bring it to the Municipal Health Office for signature, and pay at the Treasury.'
+          - 'Return it with the official receipt. A registry number is assigned.'
+          - 'Receive your copy.'
+        fee: 'Burial permit PHP 100.00; Certificate of Death PHP 100.00; family estate lot PHP 15,000.00 (if applicable)'
+        time: '40 minutes'
+      - name: 'Certified true copy, clearer copy, inclusion, multiple registration, or physical transfer of a civil registry record'
+        who: 'The owner of the document, or an authorized representative or family member'
+        requirements:
+          - "Requester's ID"
+          - 'Authorization letter, if you are not the owner (you must know the facts on the document)'
+        steps:
+          - 'Fill out the application form. Staff search for the record and give you an Order of Payment.'
+          - 'Pay at the Treasury and present the official receipt.'
+          - 'Receive the certified copy. Requests for a clearer copy, inclusion, correction, multiple registration, or physical transfer are sent to the PSA in Manila by courier.'
+        fee: 'Certified true copy PHP 50.00; transcription PHP 100.00; courier PHP 150.00 (for requests sent to the PSA)'
+        time: '50 minutes'
+      - name: 'PSA copy of a birth, marriage, or death certificate or CENOMAR on security paper (BREQS request)'
+        who: 'The owner of the document, or an authorized person'
+        requirements:
+          - 'ID'
+          - 'Authorization letter, if you are not the owner'
+        steps:
+          - 'Fill out the application form.'
+          - 'Pay the BREQS fee at the Treasury and the PSA certificate fee at the Civil Registrar. Your request is sent to the PSA for printing.'
+          - 'Wait for notice, then claim the document.'
+        fee: 'BREQS fee PHP 75.00; PSA birth, death, or marriage certificate PHP 155.00; CENOMAR PHP 210.00'
+        time: '15 working days and 20 minutes'
+      - name: 'Late registration of birth (more than 30 days after birth)'
+        requirements:
+          - 'Negative certification from the PSA'
+          - "Copy of the parents' marriage certificate, if the parents are married"
+          - "Informant's valid ID"
+          - "Proof of birth, originals and 3 photocopies each (baptismal certificate, school record, immunization record, and the parents' marriage certificate if married)"
+          - 'Notarized affidavit of the birth attendant or of 2 disinterested witnesses (3 copies)'
+          - 'PhilID (national ID) of the person being registered'
+          - 'Both parents must be present if they are not married, and the child too if 7 years old or older'
+          - 'Barangay certification of residency with a 2x2 ID photo'
+          - 'Birth, marriage, or death records of siblings to show family relationship, especially for people in their 80s'
+        steps:
+          - 'Present the requirements. They are checked, and you are interviewed.'
+          - "Review and sign the certificate. A notice of registration is posted on the Civil Registrar's bulletin board for 10 days."
+          - "Get the Municipal Health Office's signature if the birth was at a birthing center, and pay at the Treasury."
+          - 'Return after the 10-day posting period.'
+          - 'Receive the registered birth certificate.'
+        fee: 'PHP 200.00'
+        time: '10 days and 40 minutes'
+      - name: 'Late registration of marriage (more than 30 days after the wedding)'
+        requirements:
+          - 'Marriage certificate signed by the couple (4 copies)'
+          - 'Negative certification from the PSA'
+          - 'Affidavit of 2 disinterested persons (for a religious wedding, at least one must be a member of the church)'
+          - 'Copy of the marriage license and its application, if available'
+          - 'If married under Article 34 of the Family Code: notarized affidavit of the spouses that they lived together for over 5 years (4 copies)'
+          - "Solemnizing officer's CRASM (for church weddings)"
+          - 'CENOMAR of both spouses (4 copies)'
+          - 'Affidavit for delayed registration (4 copies)'
+          - 'Death certificate of a previous spouse, if any (4 copies)'
+          - "If no copy of the marriage certificate exists: proof of the marriage (photos, invitation, or the children's birth certificates showing the parents' marriage date) and notarized affidavits of the spouses (4 copies)"
+        steps:
+          - 'Present the requirements to the Civil Registrar.'
+          - 'Review and sign. A notice is posted for 10 days.'
+          - 'Pay at the Treasury.'
+          - 'Return after the posting period to receive the registered marriage certificate.'
+        fee: 'PHP 200.00'
+        time: '10 days and 40 minutes'
+      - name: 'Late registration of death (more than 30 days after death)'
+        requirements:
+          - "Proof of the deceased's identity"
+          - 'Barangay certification that the person died in the barangay'
+          - 'Affidavit of 2 disinterested persons who witnessed the death (4 copies)'
+          - 'Church death certificate, if available (4 copies)'
+          - 'Burial permit and official receipt for the burial lot (from the Treasury)'
+          - 'Location clearance (from the Municipal Engineering Office)'
+        steps:
+          - 'Fill out the application form and present the requirements.'
+          - 'Review and sign as the informant.'
+          - "Get the Municipal Health Officer's certification."
+          - 'Pay at the Treasury.'
+          - 'Wait for the 10-day posting period.'
+          - 'Receive the registered death certificate.'
+        fee: 'PHP 300.00'
+        time: '10 days and 40 minutes'
+      - name: 'Supplemental report (adding information missing from a birth, marriage, or death certificate)'
+        requirements:
+          - 'PSA copy of the document on security paper (4 photocopies)'
+          - 'Notarized affidavit for the supplemental report, stating the missing information (4 copies)'
+          - "Parents' marriage certificate, if the middle name, a parent's name, or the parents' marriage date is missing (4 copies)"
+          - 'Baptismal certificate, school record, and ID'
+        steps:
+          - 'The Civil Registrar prepares the affidavit (sworn before the Mayor if you live in Santo Niño) and the form.'
+          - 'Review and sign, then pay at the Treasury.'
+          - 'Receive the annotated file copy. If more than 2 entries are missing, it is first sent to the PSA Central Office for approval.'
+        fee: 'PHP 200.00 plus mailing fee'
+        time: '60 minutes'
+      - name: 'Correction of entries and change of first name (RA 9048 and RA 10172)'
+        requirements:
+          - 'Simple clerical errors: PSA copy of the document on security paper (6 copies), at least 2 valid documents supporting the correction, and a government ID of the petitioner'
+          - "Special power of attorney, if the petitioner is not the owner or the owner's parent, spouse, or sibling"
+          - 'Change of first name: also NBI and police clearances, and a certificate of employment or affidavit of non-employment'
+          - 'Correction of date of birth or sex: baptismal certificate, medical record, earliest school record, Municipal Health Office certification (for sex), NBI and police clearances, and a certificate of employment or affidavit of non-employment'
+        steps:
+          - 'Present the documents. The Civil Registrar prepares the petition.'
+          - 'Sign the petition. For a change of first name or a correction of entry, it is posted for 10 days and published where required.'
+          - 'The Civil Registrar decides and sends the decision to the PSA Legal Division for affirmation, then for annotation in the PSA database.'
+          - 'Receive the annotated copy. If the petition is denied, you may file a motion for reconsideration with more supporting documents.'
+        fee: 'Correction of clerical error PHP 1,000.00; change of first name PHP 3,000.00; publication PHP 1,500.00'
+        time: '1 hour 15 minutes at the office, plus the posting and PSA affirmation periods'
+      - name: "Annotation of court orders and legal instruments (legitimation, use of the father's surname, acknowledgment of paternity, annulment)"
+        requirements:
+          - "Court orders: court decision, PSA copy of the birth or marriage certificate on security paper, certificate of finality, and certificate of registration from the Civil Registrar of Tuao, Cagayan (4 copies each); official receipt; requester's ID"
+          - 'Legal instruments: the affidavit and the PSA copy of the birth certificate on security paper (4 copies each)'
+          - "Legitimation: also the parents' marriage certificate and CENOMAR (4 copies each)"
+        steps:
+          - 'Submit the documents to the Civil Registrar and get an Order of Payment.'
+          - 'Pay at the Treasury and present the official receipt.'
+          - 'Receive the annotated record. Annotations are sent to the PSA by courier.'
+        fee: 'Legitimation PHP 500.00; AUSF PHP 250.00; admission of paternity PHP 200.00; court orders PHP 500.00; annulment PHP 2,000.00; courier to the PSA PHP 150.00'
+        time: '60 minutes'
+      - name: 'Marriage license'
+        who: 'Couples who will marry, at least one of whom lives in Santo Niño'
+        requirements:
+          - 'Birth certificates of both applicants'
+          - 'Valid ID'
+          - 'CENOMAR of both applicants'
+          - 'Parental advice from both parents, if 21 to 25 years old'
+          - 'Parental consent from the father or mother, if 18 to 20 years old'
+          - 'Death certificate of the previous spouse, if widowed'
+          - 'Certificate of pre-marriage orientation and counseling (from the Municipal Health Office or DSWD)'
+          - 'Foreign nationals: certificate of legal capacity to contract marriage from their embassy or consulate'
+        steps:
+          - 'Present the requirements. The Civil Registrar prepares the application and gives you an Order of Payment.'
+          - 'Pay at the Treasury and attend the pre-marriage orientation and counseling.'
+          - 'Receive the license after the 10-day posting period.'
+          - "Schedule a civil wedding at the Mayor's Office, or a church wedding at your church."
+        fee: 'Application PHP 200.00; license PHP 100.00 (PHP 2.00 and PHP 98.00); civil wedding PHP 200.00'
+        time: '60 minutes at the office; the license is released after the 10-day posting'
+
+  - office: 'Municipal Social Welfare and Development Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/9-Municipal-Social-Welfare-and-Development-Office.pdf'
+    link: '/services/social-welfare'
+    services:
+      - name: 'Case management for children in conflict with the law (CICL)'
+        classification: 'Complex'
+        who: 'Children below 18 years old'
+        requirements:
+          - 'Birth certificate'
+          - 'Complaint or referral letter'
+          - 'Police blotter'
+        steps:
+          - 'Sign in at the MSWDO and present the problem.'
+          - 'Go through the interview and counseling. The social worker visits the home and coordinates with the barangay.'
+          - 'Take part in the case conference.'
+          - 'Join the diversion or intervention program, which is monitored weekly.'
+          - 'For children aged 15 to 17, the social worker assesses discernment and sends a case study report to law enforcement. The court may order diversion or a referral to a DSWD facility.'
+        fee: 'Free'
+        time: 'About 20 hours 20 minutes, spread over the case'
+      - name: 'Case management for women and children who are victims of violence (VAWC)'
+        classification: 'Complex'
+        who: 'Women victims of violence (ages 18 to 59) and their children'
+        requirements:
+          - 'Birth certificate'
+          - 'Complaint or referral letter'
+          - 'Police blotter'
+          - 'Medical certificate (from the Rural Health Unit or a government hospital)'
+        steps:
+          - 'Sign in at the MSWDO, present the problem, and receive counseling.'
+          - 'The social worker coordinates with the PNP Women and Children Protection Desk and the barangay.'
+          - 'Take part in the case conference.'
+          - 'If you file a case, you are referred to the PNP and a case study report is prepared.'
+          - 'If needed, get help with a livelihood project proposal or a referral to a service institution.'
+        fee: 'Free'
+        time: 'About 10 hours 13 minutes'
+      - name: 'Assistance to Individuals in Crisis Situation (AICS)'
+        classification: 'Simple'
+        who: 'Individuals or families with a member who has a lingering illness or has died, or who are returning to their place of origin'
+        requirements:
+          - 'Transportation help: valid ID (a barangay certificate of residency may be accepted instead)'
+          - "Medical help: valid ID; barangay certificate of indigency; medical certificate or abstract issued within the last 3 months and signed with the doctor's license number; plus the hospital bill or statement of account, prescription (for medicines or assistive devices), or laboratory request (for procedures)"
+          - 'Educational help: certificate of indigency; certificate of enrollment or registration form for the current school year; and proof of eligibility (PWD ID, Solo Parent ID, HRMO certification for LGU job order workers, or appointment for child development workers)'
+          - 'Food subsidy: valid ID; certificate of indigency; barangay certification that you need help or were affected by a calamity; and, for malnourished children 5 and under, certification of nutritional status from the Municipal Nutrition Action Officer, Barangay Health Worker, or Barangay Nutrition Scholar'
+          - 'Burial help: valid ID, certificate of indigency, and death certificate'
+          - 'After-care and other support: valid ID; certificate of indigency; and, depending on the case, a police, fire (BFP), or barangay report for fire victims; passport, travel documents, or an OWWA or barangay certification for repatriated OFWs; a certification from the barangay captain or a social worker; or a police blotter or social worker certificate for online sexual exploitation of children'
+        steps:
+          - 'Sign in at the MSWDO.'
+          - 'Submit the complete requirements. Staff check them, assess your needs and eligibility, and prepare the General Intake Sheet and Certificate of Eligibility.'
+          - "Receive the signed documents and bring them to the Mayor's Office or to other government agencies that give social services."
+        fee: 'Free'
+        time: '38 minutes'
+      - name: 'PWD ID card and purchase booklet'
+        classification: 'Simple'
+        who: 'Persons with disability aged 0 to 59'
+        requirements:
+          - 'Valid ID (1 original)'
+          - 'Two 2x2 photos and two 1x1 photos'
+          - 'PWD Registration Form (from the MSWDO)'
+        steps:
+          - 'Sign in at the MSWDO and get the PWD Registration Form from the PWD focal person.'
+          - "Have the disability certified by the Municipal Health Office or a doctor of your choice, then submit the form to the MSWDO. It is entered in the Philippine Registry for Persons with Disability and sent to the Mayor's Office for signature."
+          - 'Receive the PWD ID card and purchase booklet.'
+        fee: 'Free'
+        time: '36 minutes'
+      - name: 'Senior citizen ID card and purchase booklet'
+        who: 'Filipino citizens 60 years old and above'
+        requirements:
+          - 'Two 2x2 photos and one 1x1 photo'
+          - 'Photocopy of birth certificate'
+          - 'Senior Citizen Application Form (from the MSWDO)'
+        steps:
+          - 'Sign in at the MSWDO and get the application form from the senior citizen focal person.'
+          - "Fill out and sign the form, and submit it with the requirements. It is sent to the Mayor's Office for signature."
+          - 'Receive the ID and purchase booklets. They give the 20% senior citizen discount on medicines, medical and dental services, laboratory fees, restaurants, public transport fares, funeral services, and some basic goods.'
+        fee: 'Free'
+        time: '30 minutes'
+      - name: 'Case management for children in need of special protection (RA 7610, rape, sexual harassment)'
+        classification: 'Complex'
+        who: 'Children below 18 with special needs'
+        requirements:
+          - 'Birth certificate'
+          - 'Marriage certificate'
+          - 'Complaint or referral letter'
+          - 'Medical certificate (if physically or sexually abused)'
+          - 'Police blotter'
+        steps:
+          - 'Go to the MSWDO for an interview and counseling.'
+          - 'Take part in a case conference with law enforcement and the barangay.'
+          - 'If needed, the child is placed in temporary custody at a DSWD facility.'
+          - 'Get help filing a case with the PNP Women and Children Protection Desk and attending hearings.'
+          - 'Get a referral for financial assistance, if needed.'
+        fee: 'Free'
+        time: 'About 6 hours 30 minutes'
+      - name: 'Solo Parent ID card'
+        who: 'Single or solo parents with children aged 22 and below'
+        # TODO: The published requirements repeat the child-protection list
+        # (birth certificate, marriage certificate, complaint or referral
+        # letter, medical certificate, police blotter). Confirm the actual
+        # solo parent requirements with the MSWDO.
+        requirements:
+          - 'Solo Parent Application Form (from the MSWDO)'
+        steps:
+          - 'Sign in at the MSWDO and get the Solo Parent Application Form from the focal person.'
+          - "Fill it out and submit it with the requirements. It is sent to the Mayor's Office for signature."
+          - 'Receive the Solo Parent ID.'
+        fee: 'Free'
+        time: '30 minutes (may vary)'
+
+  - office: 'Municipal Health Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/10-Municipal-Health-Office.pdf'
+    link: '/services/health-services'
+    services:
+      - name: 'Immunization and micronutrient supplementation'
+        who: 'Children 0 to 59 months old'
+        requirements:
+          - 'Mother and Child Booklet or immunization card'
+          - 'Individual Treatment Record (given by the midwife, nurse, or RHU records section)'
+        steps:
+          - 'Go to the triage area, then register. New clients get a booklet or card.'
+          - 'The child is interviewed and examined.'
+          - 'The child receives the vaccine or micronutrients.'
+          - 'The booklet is updated with the next schedule. Fill out the feedback form.'
+        fee: 'Free'
+        time: '35 minutes'
+      # The PDF swaps the bodies of this service and the next: this one is
+      # published under the heading "Family Planning".
+      - name: 'Prenatal check-up'
+        who: 'Pregnant women'
+        requirements:
+          - 'Mother and Child Booklet'
+          - 'Individual Treatment Record'
+        steps:
+          - 'Go to the triage area, then register.'
+          - 'Go through the interview, physical exam, and health teaching.'
+          - 'Have laboratory tests (complete blood count, 35 minutes; urinalysis, 15 minutes).'
+          - 'See the doctor if the results are abnormal, and get prescribed medicines from the dispensing area.'
+          - 'Get a tetanus toxoid shot if scheduled, and micronutrient supplements.'
+          - 'The booklet is updated with your next check-up.'
+        fee: 'Free'
+        time: '100 to 120 minutes'
+      # Published under the heading "Pre-natal Services".
+      - name: 'Family planning'
+        who: 'Women of reproductive age'
+        requirements:
+          - 'Family Planning Client Card'
+          - 'Individual Treatment Record'
+        steps:
+          - 'Go to the triage area, then register. You get a client card if you have none.'
+          - 'Receive counseling from a trained family planning counselor (30 to 60 minutes).'
+          - 'New clients choose a method as a couple and sign the family planning form. Returning clients get a resupply.'
+          - 'Your card is updated.'
+        fee: 'Free'
+        time: '65 to 95 minutes'
+      - name: 'Pre-marriage orientation and counseling (PMOC)'
+        who: 'Couples applying for a marriage license'
+        requirements:
+          - 'Application for Marriage License form (from the Civil Registrar)'
+          - 'Marriage Expectations Inventory Form (from the Municipal Health Office)'
+        steps:
+          - 'Go to the triage area, then sign the PMOC logbook at the Municipal Health Office conference hall.'
+          - 'Go through the interview and fill out the forms.'
+          - 'Attend the counseling session (3 to 4 hours) and receive the PMOC Certificate of Compliance.'
+          - 'If both of you are 26 or older, bring the application and certificate to the Civil Registrar. If either of you is 18 to 25, also attend pre-marriage counseling with the accredited counselor at the MSWDO.'
+        fee: 'Free'
+        time: '4 to 6 hours'
+      - name: 'Safe delivery at the Birthing Center'
+        who: 'Pregnant women'
+        requirements:
+          - 'Mother and Child Booklet or prenatal record'
+          - 'Result of the latest ultrasound'
+          - 'PhilHealth Member Data Record (MDR)'
+          - "Mother's and baby's necessities"
+        steps:
+          - 'Go to the triage area for admission and history taking.'
+          - 'Go through the assessment and internal exam, then labor watch.'
+          - 'Give birth. The baby receives early newborn care, and you rest under observation.'
+          - 'The baby has the newborn screening blood test 24 to 72 hours after delivery.'
+          - 'Go home after 24 hours if there are no complications, and return for a postpartum check-up in 5 to 7 days.'
+        fee: 'Free'
+        time: '24 to 72 hours'
+      - name: 'Postpartum care at the Birthing Center'
+        who: 'Mothers who have recently given birth, and their newborns'
+        requirements:
+          - 'Mother and Child Booklet or prenatal record'
+        steps:
+          - 'Go to the triage area, then register.'
+          - 'Mother and baby are interviewed and checked for bleeding, infection, and danger signs.'
+          - "The booklet is updated with the baby's immunization schedule."
+        fee: 'Free'
+        time: '30 minutes to 1 hour'
+      - name: 'Medical consultation and treatment'
+        who: 'Everyone'
+        requirements:
+          - 'Individual Treatment Record (from the RHU records section)'
+        steps:
+          - 'Go to the triage area for admission, history taking, and vital signs.'
+          - 'See the doctor.'
+          - 'If tests are needed, pay the laboratory fee at the Treasury and present the receipt.'
+          - 'The doctor reviews the results and prescribes treatment.'
+          - 'Get available medicines at the dispensing area, or a referral if needed.'
+        fee: 'Free consultation; laboratory fees apply if tests are needed'
+        time: '53 to 108 minutes'
+      - name: 'Dental services'
+        who: 'Everyone'
+        requirements:
+          - 'Individual Treatment Record'
+        steps:
+          - 'Go to the triage area, then wait in the dental room queue.'
+          - 'Have a dental exam and tooth extraction with the Municipal Dentist (15 minutes to 2 hours).'
+          - 'Get prescribed medicines, if available, at the dispensing area.'
+        fee: 'Free'
+        time: '45 to 150 minutes'
+      - name: 'Sanitary permit and health certificate'
+        who: 'Anyone'
+        requirements:
+          - 'Sanitary permit (business establishments): police clearance (from the Santo Niño Police Station) and barangay clearance'
+          - 'Health certificate (food establishments): fecalysis (laboratory) and chest X-ray (from a diagnostic clinic of your choice in Tuguegarao City)'
+        steps:
+          - 'Ask the Sanitation Inspector for the requirements.'
+          - 'Schedule the inspection of your establishment.'
+          - 'Complete the requirements.'
+          - 'Receive the sanitary permit or health certificate, then go to the Business Permit and Licensing Office.'
+        fee: 'Free under this Charter (the BPLO Charter lists a PHP 150.00 sanitary inspection fee and a PHP 50.00 sanitary permit fee, paid at the Treasury)'
+        time: '1 day and 20 minutes'
+
+  - office: 'Office of the Municipal Agriculturist'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/7-Municipal-Agriculturist-Office.pdf'
+    link: '/services/agriculture-fisheries'
+    services:
+      - name: "Farmer's certification"
+        who: 'Farmers of Santo Niño'
+        requirements:
+          - 'Proof of identification'
+        steps:
+          - "Present proof of identification at the Municipal Agriculturist's Office."
+          - 'Pay the certification fee at the Treasury.'
+          - 'Receive the certification.'
+        fee: 'Certification fee, paid at the Treasury (amount not stated in the Charter)'
+        time: '11 minutes'
+      - name: 'Livestock and poultry inspection certificate'
+        who: 'Livestock and poultry traders and raisers'
+        requirements:
+          - 'Barangay certification (1 original)'
+        steps:
+          - "Present the barangay certification to the livestock staff of the Municipal Agriculturist's Office."
+          - 'Pay the inspection certificate fee at the Treasury.'
+          - 'Receive the inspection certificate.'
+        fee: 'Inspection certificate fee, paid at the Treasury (amount not stated in the Charter)'
+        time: '54 minutes'
+      - name: 'Castration of livestock'
+        who: 'Livestock and poultry raisers'
+        requirements:
+          - 'Barangay certification'
+        steps:
+          - "Request or confirm a schedule with the Municipal Agriculturist's Office."
+          - 'Prepare the animals.'
+          - 'The livestock team does the castration.'
+        fee: 'Free'
+        time: '55 minutes per head'
+      - name: 'Consultation and treatment of livestock and poultry'
+        who: 'Livestock and poultry raisers'
+        requirements:
+          - 'Barangay certification'
+        steps:
+          - "Request or confirm a schedule with the Municipal Agriculturist's Office."
+          - 'Prepare the animals.'
+          - 'The livestock team examines and treats them.'
+        fee: 'Free'
+        time: '55 minutes per head'
+      - name: 'Deworming of livestock and poultry'
+        who: 'Livestock and poultry raisers'
+        requirements:
+          - 'Survey of livestock to be dewormed (from the barangay council)'
+        steps:
+          - "Have your animals included in the barangay council's survey."
+          - "Confirm your barangay's schedule with the Municipal Agriculturist's Office."
+          - 'Prepare the animals.'
+          - 'The livestock team deworms them.'
+        fee: 'Free'
+        time: '1 day and 15 minutes'
+      - name: 'Livestock and poultry vaccination, and anti-rabies vaccination of dogs'
+        who: 'Livestock and poultry raisers and pet owners'
+        requirements:
+          - 'Survey of animals or dogs to be vaccinated (from the barangay council)'
+        steps:
+          - "Have your animals included in the barangay council's survey."
+          - "Confirm your barangay's schedule with the Municipal Agriculturist's Office."
+          - 'Prepare the animals.'
+          - 'The livestock team vaccinates them.'
+        fee: 'Free'
+        time: '1 day per barangay per vaccine'
+      - name: "Farmers' class or training"
+        who: 'Farmers, fisherfolk, livestock and poultry raisers, homemakers, out-of-school youth, and seed growers'
+        requirements:
+          - 'No documents needed. Organize a group of 15 or more.'
+        steps:
+          - 'Organize a group of 15 or more.'
+          - 'The Agricultural Technologist prepares a module and confirms the schedule.'
+          - 'Attend the class.'
+        fee: 'Free'
+        time: '3 days and 10 minutes'
+      - name: "Farmers' meeting or dialogue"
+        who: 'Farmers, fisherfolk, livestock and poultry raisers, homemakers, out-of-school youth, and seed growers'
+        requirements:
+          - 'No documents needed. Set the date with your barangay captain.'
+        steps:
+          - 'Set the date with your barangay captain.'
+          - 'Attend the meeting with the Agricultural Technologist or Extension Worker assigned to your barangay.'
+        fee: 'Free'
+        time: '4 hours 30 minutes'
+      - name: 'Farm and home visit'
+        who: 'Farmers, fisherfolk, livestock and poultry raisers, homemakers, out-of-school youth, and seed growers'
+        requirements:
+          - 'No documents needed'
+        steps:
+          - 'Ask the Agricultural Technologist or Extension Worker assigned to your barangay for a visit.'
+          - 'Receive advice during the visit.'
+        fee: 'Free'
+        time: '30 minutes'
+      - name: 'Walk-in consultation on pests, diseases, and other farm problems'
+        who: 'Farmers, fisherfolk, livestock and poultry raisers, homemakers, out-of-school youth, and seed growers'
+        requirements:
+          - 'No documents needed'
+        steps:
+          - "Visit the Municipal Agriculturist's Office and describe the problem."
+          - 'Staff check the problem in the field if needed.'
+          - 'Receive advice or recommendations.'
+        fee: 'Free'
+        time: '1 hour 15 minutes (with field validation)'
+      - name: 'PCIC crop insurance (rice, corn, and high-value crops) and livestock insurance'
+        who: 'Farmers registered in the RSBSA (Registry System for Basic Sectors in Agriculture)'
+        requirements:
+          - 'One original government-issued ID'
+        steps:
+          - 'Get an application form and confirm that you are registered in the RSBSA.'
+          - 'Fill out the form and submit it.'
+          - "The Municipal Agriculturist's Office submits it to the Philippine Crop Insurance Corporation (PCIC)."
+        fee: 'Free'
+        time: '1 hour 8 minutes'
+      - name: 'PCIC insurance indemnity claims'
+        who: 'Farmers and raisers registered in the RSBSA'
+        requirements:
+          - 'Government-issued ID'
+          - 'Notice of Loss form and supporting documents'
+        steps:
+          - 'Report the loss and get a Notice of Loss form.'
+          - 'Submit it with supporting documents for assessment.'
+          - 'The claim is forwarded to the PCIC.'
+        fee: 'Free'
+        time: '10 hours'
+      - name: 'Rice, corn, and vegetable seeds'
+        who: 'Farmers in the RSBSA masterlist'
+        requirements:
+          - 'RSBSA stub'
+        steps:
+          - 'Present your RSBSA stub to the Agricultural Technologist or Extension Worker. Your name is checked against the masterlist.'
+          - 'Fill out the forms and get a withdrawal slip.'
+          - 'Present the slip at the warehouse and receive the seeds.'
+        fee: 'Free'
+        time: '45 minutes'
+
+  - office: 'Business Permit and Licensing Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/12-Business-Permit-and-Licensing-Office.pdf'
+    link: '/services/business'
+    services:
+      - name: "Business permit (Mayor's permit), new and renewal"
+        classification: 'Simple'
+        who: 'Business owners and operators'
+        requirements:
+          - 'DTI registration certificate (from the DTI)'
+          - 'Barangay business clearance (from the barangay hall)'
+          - 'Community Tax Certificate (from the Treasury)'
+          - 'Sanitary clearance (from the Municipal Health Office)'
+          - 'Health certificate for food handlers (from the Municipal Health Office)'
+          - 'Contract of lease, if you lease the place'
+          - 'Zoning clearance (from the Zoning Officer)'
+          - "Tricycles: application for franchise and Motorized Tricycle Operator's Permit (from the Municipal Franchising Board)"
+          - 'Jeepneys: official receipt and certificate of registration (from the LTO)'
+          - 'Mechanical harvesters or reapers: documents showing the chassis and engine numbers'
+          - 'Market vendors: environmental clearance (from MENRO)'
+          - 'Renewal: only the barangay business clearance, Community Tax Certificate, sanitary clearance, and health certificate for food handlers'
+        steps:
+          - 'File the application with the requirements at the BPLO. It is checked and assessed based on your annual gross sales.'
+          - 'Pay at the Treasury using the tax order of payment, and keep the original official receipt.'
+          - 'Return to the BPLO for the release of your permit.'
+        fee: "Mayor's permit fee: micro PHP 300.00, cottage PHP 400.00, small PHP 500.00, medium PHP 600.00, large PHP 700.00; sanitary inspection PHP 150.00; sanitary permit PHP 50.00; application PHP 50.00; business tax computed by the Treasury"
+        time: 'New: 45 minutes; renewal: 35 minutes'
+
+  - office: 'Municipal Treasury Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/4-Municipal-Treasurers-Office.pdf'
+    link: '/services/business'
+    services:
+      - name: 'Community Tax Certificate (cedula)'
+        who: 'Individuals'
+        requirements:
+          - 'Filled-out information sheet'
+          - 'ID card'
+        steps:
+          - 'Sign the logbook, fill out the information sheet, and present your ID.'
           - 'Pay the computed tax.'
-          - 'Receive the CTC.'
-        fee: 'PHP 5.00 basic plus PHP 1.00 per PHP 1,000 income (Local Government Code)'
-        time: '[minutes]'
+          - 'Receive the Community Tax Certificate.'
+        fee: 'PHP 5.00 basic tax plus PHP 1.00 for every PHP 1,000.00 of gross receipts, salary, professional income, or real property income (additional tax up to PHP 5,000.00)'
+        time: '6 minutes'
+      - name: 'Real property tax payment'
+        who: 'Real property owners'
+        requirements:
+          - 'Previous real property tax receipt, title, or tax declaration'
+        steps:
+          - 'Sign the logbook and present your previous receipt, title, or tax declaration.'
+          - 'Pay the computed tax.'
+          - 'Receive the official receipt.'
+        fee: 'Basic tax plus Special Education Fund (SEF) tax, each computed on the assessed value'
+        time: '11 minutes'
+      - name: 'Tax clearance'
+        who: 'Real property or business owners'
+        requirements:
+          - 'Current or latest real property tax receipt'
+        steps:
+          - 'Sign the logbook and present your latest real property tax receipt.'
+          - 'Pay the fee.'
+          - 'Receive the tax clearance.'
+        fee: 'PHP 50.00'
+        time: '12 minutes'
+      - name: 'Business tax payment'
+        who: 'Business owners'
+        requirements:
+          - 'Previous business tax official receipt'
+          - 'Unified business permit application form, filled out and assessed'
+        steps:
+          - 'Sign the logbook and present the assessed application and your previous receipt.'
+          - 'Pay the business tax.'
+          - 'Receive the official receipt.'
+        fee: 'Retailers: 2.20% of gross sales of PHP 400,000.00 or less, and 1.10% above PHP 400,000.00; other rates per the Revenue Code'
+        time: '21 minutes'
+      - name: 'Tricycle operation permit fee'
+        who: 'Tricycle operators'
+        requirements:
+          - 'Unified application form'
+        steps:
+          - 'Sign the logbook and present the application form.'
+          - 'Pay the fee.'
+          - 'Receive the official receipt.'
+        fee: 'PHP 625.00'
+        time: '6 minutes'
+      - name: 'Registration of large cattle (with branding)'
+        who: 'Large cattle owners'
+        requirements:
+          - 'Certification signed by the Punong Barangay or a barangay kagawad where the owner lives'
+        steps:
+          - 'Sign the logbook and present the barangay certification.'
+          - 'Pay the registration fee.'
+          - 'Receive the official receipt and the certificate of ownership.'
+        fee: 'PHP 107.00'
+        time: '31 minutes'
+      - name: 'Transfer of ownership of large cattle'
+        who: 'The buyer'
+        requirements:
+          - 'Barangay certification'
+          - 'Certificate of ownership of large cattle'
+        steps:
+          - 'Sign the logbook and present the requirements.'
+          - 'Pay the transfer fee.'
+          - 'Receive the official receipt and the transferred certificate.'
+        fee: 'PHP 160.00'
+        time: '17 minutes'
+      - name: 'Sealing of weights and measures'
+        who: 'Owners of weights and measures'
+        requirements:
+          - 'Application'
+          - 'The instrument to be sealed'
+        steps:
+          - 'Sign the logbook and submit the application and the instrument.'
+          - 'Pay the sealing fee.'
+          - 'Receive the sealed instrument and the official receipt.'
+        fee: 'PHP 50.00 to PHP 200.00 depending on the instrument (for example, scales up to 30 kg PHP 50.00; 30 to 300 kg PHP 100.00; 300 to 3,000 kg PHP 150.00; over 3,000 kg PHP 200.00)'
+        time: '11 minutes'
+      - name: 'Annual tax on public utility vehicles'
+        who: 'Public utility vehicle owners'
+        requirements:
+          - 'Unified application form'
+        steps:
+          - 'Sign the logbook and present the application form.'
+          - 'Pay the tax.'
+          - 'Receive the official receipt.'
+        fee: 'Per unit per year: air-conditioned bus PHP 1,500.00; non-air-conditioned bus or minibus PHP 1,000.00; jeepney, van, or tricycle PHP 500.00'
+        time: '11 minutes'
+      # The PDF lists these fees and their particulars in separate columns; the
+      # pairings follow their order (see treasury.md).
+      - name: 'Payment of civil registration fees'
+        who: 'Anyone with an Order of Payment from the Civil Registrar'
+        requirements:
+          - 'Order of Payment from the Civil Registrar'
+        steps:
+          - 'Sign the logbook and present the Order of Payment.'
+          - 'Pay the fee.'
+          - 'Receive the official receipt and bring it back to the Civil Registrar.'
+        fee: 'Marriage license application PHP 200.00; marriage license PHP 100.00; solemnization PHP 200.00; legitimation PHP 500.00; adoption, divorce or legal separation, annulment, or naturalization and dual citizenship PHP 2,000.00 each; change of first name, change of sex, or correction of birth date PHP 3,000.00; correction of clerical error PHP 1,000.00 (migrant petitioners: change of first name PHP 1,000.00, clerical error PHP 500.00); AUSF PHP 250.00; other legal documents PHP 300.00 each; certified copy PHP 50.00; certified transcription PHP 100.00; burial permit, transfer, exhumation, or removal of a cadaver PHP 100.00 each; BREQS service fee PHP 75.00'
+        time: '6 minutes'
+      - name: 'Registration of agricultural equipment (such as reapers)'
+        who: 'Equipment owners'
+        requirements:
+          - 'Information sheet'
+          - 'ID'
+          - 'Sales invoice'
+        steps:
+          - 'Sign the logbook and present the requirements.'
+          - 'Pay the registration fee.'
+          - 'Receive the official receipt.'
+        fee: 'PHP 12,000.00 per unit within the municipality; PHP 30,000.00 per unit outside the municipality'
+        time: '5 minutes'
+      - name: 'Payment of building permit fee'
+        who: 'Building permit applicants'
+        requirements:
+          - 'Assessment or Order of Payment from the Building Official'
+        steps:
+          - 'Sign the logbook and present the Order of Payment.'
+          - 'Pay the fee.'
+          - 'Receive the official receipt and bring it back to the Building Official.'
+        fee: 'As assessed by the Building Official'
+        time: '5 minutes'
+      - name: 'Payment of zoning fee'
+        who: 'Zoning clearance applicants'
+        requirements:
+          - 'Assessment or Order of Payment from the Zoning Officer'
+        steps:
+          - 'Sign the logbook and present the Order of Payment.'
+          - 'Pay the fee.'
+          - 'Receive the official receipt and bring it back to the Zoning Officer.'
+        fee: 'As assessed by the Zoning Officer'
+        time: '5 minutes'
+
+  - office: 'Municipal Planning and Development Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/2-Municipal-Planning-and-Development-Office.pdf'
+    link: '/services/housing-land-use'
+    services:
+      - name: 'Zoning (locational) clearance for building construction'
+        classification: 'Complex'
+        who: 'Anyone with a lot in Santo Niño who will apply for a building permit (the zoning clearance is required for it)'
+        requirements:
+          - 'Blueprint of the building plan with the perspective or site development plan and a vicinity map, signed and sealed by an architect or civil engineer'
+          - 'Bill of materials'
+          - 'Proof of right over the land: a photocopy of the title in your name'
+          - 'If the land is untitled: a certified true copy of the latest tax declaration and an affidavit of ownership stating why the land is untitled, that it is free from liens, and whether it is tenanted (for agricultural land)'
+          - "If the land is not in your name: the title or tax declaration, the affidavit, and one of these: notarized lease contract, deed of sale or donation, memorandum of agreement, or the lot owner's consent"
+          - 'Photocopy of the Community Tax Certificate (cedula)'
+          - 'Current real property tax receipt'
+          - 'Environmental Compliance Certificate (ECC), if applicable (from the DENR-EMB)'
+        steps:
+          - 'Get the application form and list of requirements.'
+          - 'Submit them. They are checked against the Comprehensive Land Use Plan and Zoning Ordinance, with a site inspection if needed (scheduled for far-flung barangays). You get a notice if there is a violation.'
+          - 'Receive the Order of Payment.'
+          - 'Pay the zoning (locational) clearance fee at the Treasury.'
+          - 'Present the official receipt. The locational clearance is prepared and approved by the Mayor.'
+        fee: 'Zoning (locational) clearance fee under the 2014 Revenue Code, paid at the Treasury'
+        time: '5 hours 37 minutes'
+
+  - office: 'Municipal Engineering Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/5-Municipal-Engineering-Office.pdf'
+    link: '/services/housing-land-use'
+    services:
+      - name: 'Building permit'
+        classification: 'Simple'
+        who: 'Anyone who will build or put up a building or structure'
+        requirements:
+          - 'Complete plans and specifications, signed and sealed by a registered architect or engineer (1 original, 4 photocopies)'
+          - 'Bill of materials (1 original, 4 photocopies)'
+          - 'Title of the lot or tax declaration (1 original, 4 photocopies)'
+          - 'Zoning clearance from the Municipal Planning and Development Office (1 original, 2 photocopies)'
+          - 'Official receipt for the building permit fee, from the Treasury (1 original, 4 photocopies)'
+          - 'Filled-out building permit form, signed and sealed by a registered architect or engineer (1 original, 4 photocopies)'
+        steps:
+          - 'Submit the requirements for review. Your application is given a number.'
+          - 'Fees are assessed and you get an Order of Payment. Pay at the Treasury and submit the official receipt.'
+          - 'Get the Fire Safety Evaluation Clearance (FSEC) from the Bureau of Fire Protection and submit it.'
+          - 'Wait for the site inspection (30 minutes to 4 hours).'
+          - 'The application is approved or disapproved. If approved, receive the building permit.'
+        fee: 'Building permit fee, as assessed'
+        time: '4 hours 30 minutes'
+      - name: 'Certificate of occupancy'
+        who: 'Anyone with an approved building permit'
+        requirements:
+          - 'Copy of the approved building permit'
+          - 'Electrical layout plan signed and sealed by a professional electrical engineer (3 originals)'
+          - 'Electrical permit signed and sealed by the professional electrical engineer and the person in charge of the installation (3 originals)'
+          - 'Certificate of final electrical inspection or completion (3 originals)'
+          - 'Certificate of indigency, if applicable'
+        steps:
+          - 'Submit the approved building permit and the requirements.'
+          - 'Wait for the site inspection.'
+          - 'Fees are assessed (certificate of occupancy and electrical inspection). Pay at the Treasury and submit the official receipt.'
+          - 'The certificate is numbered, approved, and released.'
+        fee: 'Certificate of occupancy and electrical inspection fees, as assessed'
+        time: '4 hours 25 minutes'
+
+  - office: 'Municipal Environment and Natural Resources Office'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2026/07/3-Municipal-Environment-and-Natural-Resources-Office.pdf'
+    link: '/services/garbage-waste-disposal'
+    services:
+      - name: 'Solid waste management clearance'
+        classification: 'Simple'
+        who: 'Anyone applying for a business permit (the clearance is required for it)'
+        requirements:
+          - 'Barangay clearance (1 copy)'
+          - 'Official receipt (1 scanned copy)'
+          - 'Printed photos of waste segregation in your store or shop: three labeled bins for biodegradable (nabubulok), non-biodegradable (di-nabubulok), and recyclable (nareresiklo) waste'
+        steps:
+          - 'File the application and submit the photos of your bins.'
+          - 'Pay the clearance fee at the Treasury.'
+          - 'Return to MENRO for the signed clearance.'
+        fee: 'PHP 50.00'
+        time: '30 minutes'

@@ -30,7 +30,7 @@ export interface Bid {
 
 export interface Measure {
   number: string;
-  type: 'Ordinance' | 'Resolution';
+  type: 'Ordinance' | 'Resolution' | 'Executive Order';
   title: string;
   date: string;
   author?: string;
@@ -40,7 +40,8 @@ export interface Measure {
 
 export interface CharterService {
   name: string;
-  classification: string;
+  /** Simple | Complex | Highly Technical, when the Charter states it. */
+  classification?: string;
   who?: string;
   requirements: string[];
   steps: string[];
@@ -50,6 +51,10 @@ export interface CharterService {
 
 export interface CharterOffice {
   office: string;
+  /** URL of the office's Citizen's Charter PDF. */
+  file?: string;
+  /** Internal link to the matching Services (or Government) page. */
+  link?: string;
   services: CharterService[];
 }
 
@@ -79,11 +84,12 @@ export const measures: Measure[] = (
   .map(measure => ({ ...measure, date: toDate(measure.date) }))
   .sort((a, b) => b.date.localeCompare(a.date));
 
-const charter = load<{ charterFile?: string; offices?: CharterOffice[] }>(
-  charterYaml
-);
-export const charterOffices: CharterOffice[] = charter.offices ?? [];
-export const charterFile = charter.charterFile;
+export const charterOffices: CharterOffice[] =
+  load<{ offices?: CharterOffice[] }>(charterYaml).offices ?? [];
+
+/** File type label from a URL, e.g. "PDF" or "XLSX". */
+export const fileType = (url: string) =>
+  (url.split('?')[0].match(/\.([a-z0-9]+)$/i)?.[1] ?? 'file').toUpperCase();
 
 export const formatPeso = (amount: number) =>
   new Intl.NumberFormat('en-PH', {

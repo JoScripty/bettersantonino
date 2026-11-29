@@ -1,12 +1,16 @@
-# Officials & Offices
+# Officials & Offices pages.
+# `name` must match the page's `# Title`.
 layout: grid
 pages:
   - name: 'Office of the Mayor'
     slug: 'executive'
-    description: 'The Mayor and Vice Mayor of Santo Niño, the executive programs, and how to reach the Office of the Mayor.'
+    description: 'The Municipal Mayor, what the Mayor’s Office does, and the free services you can get there.'
   - name: 'Sangguniang Bayan'
     slug: 'legislative'
-    description: 'The municipal council, presided over by the Vice Mayor, that enacts ordinances and resolutions.'
+    description: 'The Vice Mayor and the members of the municipal council who pass ordinances and the budget.'
   - name: 'Municipal Offices'
     slug: 'municipal-offices'
-    description: 'Directory of municipal departments, what they do, and how to contact them.'
+    description: 'Every municipal office, its head, and how to reach it, with photos of the department heads.'
+  - name: 'Past Municipal Mayors'
+    slug: 'past-mayors'
+    description: 'The town’s chief executives from founder Manuel Faire to the present.'

@@ -1,39 +1,56 @@
 # Access Maternal Care and Child Immunization
 
-Pregnant women, new mothers, and children can get free prenatal check-ups, facility-based delivery referral, postnatal care, and routine immunization at the RHU and Barangay Health Stations.
+The Rural Health Unit and its Birthing Center provide free prenatal check-ups, safe delivery, postpartum care, and routine immunization for children.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
-
-|                     |                                             |
-| ------------------- | ------------------------------------------- |
-| **Office**          | Municipal Health Office / Rural Health Unit |
-| **Fee**             | Free                                        |
-| **Processing time** | Same day                                    |
+|                     |                                                                                                                                 |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Office**          | Office of the Municipal Health Officer (Rural Health Unit and Birthing Center)                                                  |
+| **Fee**             | Free                                                                                                                            |
+| **Processing time** | Immunization: 35 minutes. Prenatal check-up: 100–120 minutes. Delivery: 24–72 hours. Postpartum check-up: 30 minutes to 1 hour. |
 
 ## Who can apply
 
-- Pregnant and postpartum women
-- Infants and children 0–59 months
-- School-age children during school immunization drives
+- Pregnant women, for prenatal check-ups and safe delivery
+- Postpartum mothers and newborn babies
+- Children 0–59 months old, for immunization and micronutrient supplements
 
-## Requirements
+## Child immunization and micronutrients
 
-- Mother and Child Book (given at the first prenatal visit)
-- PhilHealth details, if a member
-- Child's immunization card, for vaccinations
+**Bring:** the Mother and Child Booklet or Immunization Card. New patients get one at registration.
 
-## How to apply
+1. Go to the triage area, then the admission section. New patients are registered.
+2. Answer the health worker's questions while your child is checked.
+3. Go to the vaccination area for the scheduled vaccine and/or micronutrients.
+4. Get the booklet back, with the date of the next vaccination.
 
-1. Visit the RHU or Barangay Health Station as early as possible in your pregnancy (at least 4 prenatal visits are recommended).
-2. Get your prenatal check-up, tetanus-diphtheria vaccine, iron and folic acid supplements.
-3. Plan a facility-based delivery with your midwife.
-4. Bring your baby for newborn screening and the vaccines in the Philippine routine immunization schedule.
-5. Keep the immunization card and bring it to every visit.
+## Prenatal check-up
 
-## Routine childhood vaccines
+**Bring:** your Mother and Child Booklet. You get one on your first visit.
 
-BCG, Hepatitis B, Pentavalent, Oral and Inactivated Polio, PCV, Measles-Mumps-Rubella. Ask your midwife for the schedule.
+1. Register at triage and admission, then answer the health worker's questions.
+2. Go to the laboratory for blood (CBC) and urine tests.
+3. If the results are normal, you go to the treatment room. If not, you are seen by the doctor.
+4. Get your available prescribed medicines, a tetanus toxoid shot if scheduled, and micronutrient supplements.
+5. Get your booklet back with the date of your next check-up.
 
-## Need help?
+## Safe delivery at the Birthing Center
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+**Bring:** the Mother and Child Booklet or prenatal record; the result of your latest ultrasound; your PhilHealth Member Data Record (MDR); and the mother's and baby's necessities.
+
+1. Go to triage and admission. The midwife takes your history and vital signs.
+2. You are assessed in the labor room and your labor is monitored.
+3. You deliver in the delivery room. The baby is placed on your chest right away for early newborn care.
+4. Mother and baby are observed. The baby's newborn screening blood sample is taken 24–72 hours after delivery.
+5. If there are no complications, you go home 24 hours after delivery with medicines and advice. Come back for a postpartum check-up after **5–7 days**.
+
+## Postpartum check-up
+
+**Bring:** the Mother and Child Booklet or prenatal record. Mother and baby are checked for bleeding, infection, and danger signs, and the baby's immunization schedule is updated.
+
+## Where to get help
+
+- **Office:** Office of the Municipal Health Officer / Rural Health Unit, Dr. Ethel P. Simeon, Municipal Health Officer
+- **RHU hotline:** 0953-194-8128
+- **Facebook:** [RHU Sto. Niño](https://www.facebook.com/rhu.stonino)
+
+Source: [Citizen's Charter of the Municipal Health Office](https://santonino.gov.ph/wp-content/uploads/2026/07/10-Municipal-Health-Office.pdf) (services 1, 3, 5 and 6), published on the Municipality of Santo Niño website.

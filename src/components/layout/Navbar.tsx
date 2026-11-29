@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Menu, ChevronDown, Landmark, Phone } from 'lucide-react';
+import { X, Menu, ChevronDown, Phone, Search } from 'lucide-react';
 import { Link, NavLink, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { mainNavigation, navKey } from '../../data/navigation';
@@ -25,6 +25,14 @@ const Navbar: React.FC = () => {
 
   const label = (text: string) => t(navKey(text), text);
 
+  const rightLinkClass = ({ isActive }: { isActive: boolean }) =>
+    cn(
+      'px-3 py-2 rounded-md text-base font-medium transition-colors',
+      isActive
+        ? 'text-primary-700 bg-primary-50'
+        : 'text-gray-700 hover:text-primary-600'
+    );
+
   const languageSelect = AVAILABLE_LANGUAGES.length > 1 && (
     <select
       aria-label="Language"
@@ -45,14 +53,16 @@ const Navbar: React.FC = () => {
       {/* Top bar */}
       <div className="bg-slate-50 border-b border-slate-200 text-slate-600">
         <div className="container mx-auto px-4 flex justify-end items-center gap-4 h-8 text-[10px]">
-          <div className="flex items-center gap-4 shrink-0">
+          <div className="flex min-w-0 items-center gap-3 sm:gap-4">
             <TopBarStatus />
             <Link
               to="/hotlines"
+              aria-label="Emergency: 911"
+              title="Emergency hotlines"
               className="inline-flex items-center gap-1 font-semibold text-red-600 hover:underline"
             >
               <Phone className="h-3 w-3" aria-hidden="true" />
-              {t('topbar.emergency', 'Emergency: 911')}
+              911
             </Link>
             <div className="hidden md:block">{languageSelect}</div>
           </div>
@@ -66,11 +76,14 @@ const Navbar: React.FC = () => {
             to="/"
             className="flex items-center gap-3 min-w-0 w-fit max-w-full"
           >
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary-600 text-white">
-              {/* TODO: replace with the BetterSantoNiño.org logo. Do not use the
-                  official municipal seal: this is not a government website. */}
-              <Landmark className="h-6 w-6" aria-hidden="true" />
-            </span>
+            {/* BetterSantoNiño.org logo (not the official municipal seal). */}
+            <img
+              src="/images/logo.webp"
+              alt=""
+              width={256}
+              height={285}
+              className="h-12 w-auto shrink-0"
+            />
             <span className="min-w-0">
               <span className="block text-gray-900 font-bold leading-tight truncate">
                 {site.name}
@@ -89,7 +102,7 @@ const Navbar: React.FC = () => {
                   to={item.href}
                   className={({ isActive }) =>
                     cn(
-                      'flex items-center px-3 py-2 rounded-md text-sm font-medium transition-colors',
+                      'flex items-center px-3 py-2 rounded-md text-base font-medium transition-colors',
                       isActive
                         ? 'text-primary-700 bg-primary-50'
                         : 'text-gray-700 hover:text-primary-600'
@@ -129,29 +142,25 @@ const Navbar: React.FC = () => {
 
           {/* Desktop navigation (right) */}
           <div className="hidden lg:flex items-center justify-end gap-2">
-            <NavLink
-              to="/about"
-              className={({ isActive }) =>
-                cn(
-                  'px-3 py-2 rounded-md text-sm font-medium transition-colors',
-                  isActive
-                    ? 'text-primary-700 bg-primary-50'
-                    : 'text-gray-700 hover:text-primary-600'
-                )
-              }
-            >
+            <NavLink to="/about" className={rightLinkClass}>
               {label('About Us')}
             </NavLink>
+            <NavLink to="/hotlines" className={rightLinkClass}>
+              {label('Hotlines')}
+            </NavLink>
             <NavLink
-              to="/hotlines"
+              to="/search"
+              aria-label={label('Search')}
               className={({ isActive }) =>
                 cn(
-                  'px-4 py-2 rounded-md text-sm font-semibold text-white transition-colors hover:bg-error-700',
-                  isActive ? 'bg-error-700' : 'bg-error-600'
+                  'p-2 rounded-full transition-colors',
+                  isActive
+                    ? 'text-primary-700 bg-primary-50'
+                    : 'text-gray-700 hover:bg-gray-100 hover:text-primary-600'
                 )
               }
             >
-              {label('Hotlines')}
+              <Search className="h-5 w-5" aria-hidden="true" />
             </NavLink>
           </div>
 
@@ -231,20 +240,19 @@ const Navbar: React.FC = () => {
             )
           )}
 
-          <Link
-            to="/about"
-            className="block px-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
-          >
-            {label('About Us')}
-          </Link>
-          <div className="px-2 pt-2">
+          {[
+            { text: 'About Us', href: '/about' },
+            { text: 'Hotlines', href: '/hotlines' },
+            { text: 'Search', href: '/search' },
+          ].map(({ text, href }) => (
             <Link
-              to="/hotlines"
-              className="block rounded-md bg-error-600 px-4 py-2 text-center text-base font-semibold text-white hover:bg-error-700"
+              key={href}
+              to={href}
+              className="block px-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
             >
-              {label('Hotlines')}
+              {label(text)}
             </Link>
-          </div>
+          ))}
           {languageSelect && (
             <div className="px-4 py-3 border-t border-gray-200">
               {languageSelect}

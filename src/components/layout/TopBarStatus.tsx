@@ -28,6 +28,15 @@ const dateTimeFormat = new Intl.DateTimeFormat('en-PH', {
   minute: '2-digit',
 });
 
+// Shorter form for phones, e.g. "Nov 29, 8:41 PM".
+const shortDateTimeFormat = new Intl.DateTimeFormat('en-PH', {
+  timeZone: TIME_ZONE,
+  month: 'short',
+  day: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+});
+
 interface Weather {
   temperature: number;
   code: number;
@@ -90,18 +99,23 @@ const TopBarStatus: React.FC = () => {
   const conditions = weather ? describeWeather(weather.code) : null;
 
   return (
-    <div className="hidden sm:flex items-center gap-3">
+    <div className="flex min-w-0 items-center gap-2 whitespace-nowrap sm:gap-3">
       <span className="inline-flex items-center gap-1">
-        <Clock className="h-3 w-3" aria-hidden="true" />
-        <time dateTime={now.toISOString()}>{dateTimeFormat.format(now)}</time>
+        <Clock className="h-3 w-3 shrink-0" aria-hidden="true" />
+        <time dateTime={now.toISOString()}>
+          <span className="sm:hidden">{shortDateTimeFormat.format(now)}</span>
+          <span className="hidden sm:inline">{dateTimeFormat.format(now)}</span>
+        </time>
       </span>
       {weather && conditions && (
         <span
           className="inline-flex items-center gap-1"
           title={`Current weather in Santo Niño: ${conditions.label}`}
         >
-          <conditions.Icon className="h-3 w-3" aria-hidden="true" />
-          {Math.round(weather.temperature)}°C · {conditions.label}
+          <conditions.Icon className="h-3 w-3 shrink-0" aria-hidden="true" />
+          {Math.round(weather.temperature)}°C
+          <span className="hidden sm:inline">· {conditions.label}</span>
+          <span className="sr-only sm:hidden">{conditions.label}</span>
         </span>
       )}
     </div>

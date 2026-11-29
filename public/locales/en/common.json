@@ -2,16 +2,17 @@
   "site_name": "BetterSantoNiño.org",
   "site_description": "An independent community portal for Santo Niño, Cagayan",
   "topbar": {
-    "notice": "Independent community portal · Not an official government website",
-    "emergency": "Emergency: 911"
+    "notice": "Independent community portal · Not an official government website"
   },
   "hero": {
     "welcome": "Welcome to",
     "subtitle": "A community-run guide to the services and public records of the Municipality of Santo Niño, Cagayan.",
     "cardTitle": "Find a service",
-    "searchPlaceholder": "What do you need? e.g. business permit, birth certificate",
+    "searchPlaceholder": "What do you need? e.g. business permit, PWD ID",
     "searchButton": "Search",
-    "popular": "Popular:"
+    "popular": "Popular services",
+    "factsSource": "Source: Municipality of Santo Niño website (santonino.gov.ph).",
+    "factsLink": "About Santo Niño"
   },
   "services": {
     "title": "Services & Information",
@@ -31,7 +32,7 @@
   },
   "hotlines": {
     "title": "Emergency Hotlines",
-    "description": "Save these numbers. Tap a number to call.",
+    "description": "Tap a number to call. Save the emergency numbers on your phone.",
     "viewAll": "All hotlines"
   },
   "notFound": {
@@ -39,7 +40,8 @@
     "description": "The page you are looking for does not exist or may have been moved."
   },
   "footer": {
-    "rights": "All content is in the public domain unless otherwise stated."
+    "rights": "All content is in the public domain unless otherwise stated.",
+    "cost": "Cost to the people of {{place}}:"
   },
   "navbar": {
     "services": "Services",

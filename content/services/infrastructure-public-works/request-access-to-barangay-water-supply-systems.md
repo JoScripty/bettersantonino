@@ -1,33 +1,38 @@
 # Request a Water Connection
 
-Households can apply for a connection to the municipal or barangay water system (Level II or III).
+Households in the Poblacion and other served areas can apply for a connection to the Santo Niño Water System (SNWS). Some barangays have their own water associations.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Water connections are not in the Citizen's Charter. Call the water system office for the current connection fee and requirements.
 
-|                     |                                                                                  |
-| ------------------- | -------------------------------------------------------------------------------- |
-| **Office**          | Municipal Waterworks / Barangay Water and Sanitation Association (TODO: confirm) |
-| **Fee**             | Connection fee and monthly water bill per the approved rates                     |
-| **Processing time** | Depends on the operator                                                          |
+|                     |                                                               |
+| ------------------- | ------------------------------------------------------------- |
+| **Office**          | Santo Niño Water System (SNWS) · Barangay water associations  |
+| **Fee**             | Connection fee and monthly water bill, per the approved rates |
+| **Processing time** | Depends on the operator                                       |
 
 ## Who can apply
 
-- Households in barangays served by a water system
+- Households in areas served by a water system
 
 ## Requirements
 
 - Application form
 - Valid ID
-- Proof of ownership or permission of the lot owner
+- Proof of ownership of the lot, or the lot owner's permission
 - Barangay clearance
 
 ## How to apply
 
-1. Apply with the water system operator (Municipal Waterworks or the barangay water association).
+1. Apply with the water system: SNWS for the Poblacion, or your barangay's water association.
 2. Have the site inspected.
-3. Pay the connection fee and buy materials if required.
-4. Wait for the installation of your connection and meter.
+3. Pay the connection fee, and buy materials if required.
+4. Wait for your connection and meter to be installed.
 
-## Need help?
+<!-- TODO: Confirm SNWS connection fees, water rates, and coverage area. -->
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+## Where to get help
+
+- **Water System Management (Poblacion):** 0905-816-5208
+- **Facebook:** [Santo Niño Water System](https://www.facebook.com/profile.php?id=100080947840395)
+
+The hotline and Facebook page are from the Municipality of Santo Niño website.

@@ -1,37 +1,33 @@
 # Check Garbage Collection Schedules
 
-The municipality collects segregated waste from barangays on a regular schedule. Biodegradable waste should be composted at home whenever possible.
+MENRO collects segregated waste from barangays on a regular schedule. Compost biodegradable waste at home whenever you can.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** The collection schedule per barangay is not published on the municipality's website yet. Ask your barangay or MENRO for your collection day.
 
-|                     |                                                                     |
-| ------------------- | ------------------------------------------------------------------- |
-| **Office**          | Municipal Environment and Natural Resources Office (MENRO)          |
-| **Fee**             | Free for households (TODO: confirm garbage fees for establishments) |
-| **Processing time** | Per schedule                                                        |
+|                     |                                                            |
+| ------------------- | ---------------------------------------------------------- |
+| **Office**          | Municipal Environment and Natural Resources Office (MENRO) |
+| **Fee**             | Free for households                                        |
+| **Processing time** | Per collection schedule                                    |
 
-## Who can apply
+## Who can use this
 
 - All households and establishments
 
-## Requirements
+## What to do
 
-- Segregated waste, tied and placed at the pickup point
+1. Ask your barangay or MENRO for your collection day.
+2. Segregate your waste. See [Learn Proper Waste Segregation](/services/garbage-waste-disposal/learn-proper-waste-segregation-and-disposal-methods).
+3. Put out your tied, segregated waste at the pickup point on the collection day only.
+4. For bulky waste or missed collections, contact MENRO.
 
-## How to apply
+**Businesses:** a solid waste management clearance from MENRO (₱50) is required for your business permit. See [Apply for a Barangay Clearance and Mayor's Business Permit](/services/business/apply-for-barangay-clearance-and-mayors-business-permits).
 
-1. Check the schedule for your barangay below.
-2. Put out your segregated waste on the collection day only.
-3. For bulky waste or missed collections, call MENRO.
+<!-- TODO: Add the garbage collection schedule per barangay and confirm fees for establishments. -->
 
-## Collection schedule
+## Where to get help
 
-> **TODO:** Fill in the schedule per barangay.
+- **Office:** MENRO, Engr. Dennis I. Piñera, EnP., MENRO-Designate
+- **Facebook:** [MENRO Sto. Niño](https://www.facebook.com/profile.php?id=100080447322744)
 
-| Barangay   | Biodegradable | Residual / Recyclable |
-| ---------- | ------------- | --------------------- |
-| [Barangay] | [Day]         | [Day]                 |
-
-## Need help?
-
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+Garbage collection is listed among MENRO's services on the Environment and Waste Management page of the Municipality of Santo Niño website.

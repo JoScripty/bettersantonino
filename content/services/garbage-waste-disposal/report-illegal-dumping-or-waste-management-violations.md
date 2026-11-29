@@ -2,29 +2,30 @@
 
 Help keep Santo Niño clean. Report illegal dumping, open burning, and littering, especially near rivers and creeks.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Reporting violations is not in the Citizen's Charter, so there is no published response time. Report it to your barangay or MENRO and keep a note of when you reported.
 
-|                     |                                                  |
-| ------------------- | ------------------------------------------------ |
-| **Office**          | MENRO · Barangay                                 |
-| **Fee**             | Free                                             |
-| **Processing time** | Inspection within 3 working days (TODO: confirm) |
+|                     |                                    |
+| ------------------- | ---------------------------------- |
+| **Office**          | MENRO · Barangay                   |
+| **Fee**             | Free                               |
+| **Processing time** | Depends on the inspection schedule |
 
-## Who can apply
+## Who can report
 
 - Any resident
 
-## Requirements
+## What to give
 
-- Location, date, and time
-- Photo or video, if safe to take
+- The location, date, and time
+- A photo or video, if it is safe to take one
 
-## How to apply
+## How to report
 
 1. Report to your barangay or to MENRO.
-2. Give the details and evidence.
-3. MENRO and the barangay will inspect and issue a citation to violators.
+2. Give the details and any evidence.
+3. MENRO and the barangay will inspect and cite violators.
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **Office:** MENRO, Engr. Dennis I. Piñera, EnP., MENRO-Designate
+- **Facebook:** [MENRO Sto. Niño](https://www.facebook.com/profile.php?id=100080447322744)

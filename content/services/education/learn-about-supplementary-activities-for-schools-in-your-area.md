@@ -2,29 +2,30 @@
 
 Learners can join activities outside regular classes, such as sports meets, reading programs, contests, and youth leadership trainings.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Activities change every school year. Ask your school or follow the Local Youth Development Office for announcements.
 
-|                     |                                                                                       |
-| ------------------- | ------------------------------------------------------------------------------------- |
-| **Office**          | DepEd Santo Niño District · Sangguniang Kabataan · Municipal Youth Development Office |
-| **Fee**             | Usually free                                                                          |
-| **Processing time** | Varies                                                                                |
+|                     |                                                                                          |
+| ------------------- | ---------------------------------------------------------------------------------------- |
+| **Office**          | DepEd Santo Niño District · Sangguniang Kabataan · Local Youth Development Office (LYDO) |
+| **Fee**             | Usually free                                                                             |
+| **Processing time** | Varies                                                                                   |
 
-## Who can apply
+## Who can join
 
-- Learners in Santo Niño public and private schools
+- Learners in Santo Niño's public and private schools
 - Out-of-school youth
 
 ## Requirements
 
-- Parental consent form, if required by the activity
+- Parental consent form, if the activity requires one
 
-## How to apply
+## How to join
 
-1. Ask the school's activity coordinator about upcoming events.
-2. Follow the Sangguniang Kabataan and the municipal Facebook page for youth programs.
+1. Ask your school's activity coordinator about upcoming events.
+2. Follow the Sangguniang Kabataan and the [Local Youth Development Office](https://www.facebook.com/serbisyongkabataan.stonino) for youth programs.
 3. Register with your school or SK before the deadline.
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **Local Youth Development Office:** Ramon M. Daquioag, Local Youth Development Officer · [LYDO on Facebook](https://www.facebook.com/serbisyongkabataan.stonino)
+- **SK Federation:** Hon. Jamaica A. Robles, SK Federation President

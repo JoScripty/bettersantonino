@@ -30,8 +30,10 @@ export const site = {
   /** Municipal Hall details, shown as government contact information */
   lguAddress:
     env.VITE_ADDRESS || 'Municipal Hall, Poblacion, Santo Niño, Cagayan',
-  // TODO: confirm the Municipal Hall trunkline
-  lguPhone: env.VITE_CONTACT_PHONE || '(078) 000-0000',
+  /** Municipal hotline for general inquiries (santonino.gov.ph Contact Us) */
+  lguPhone: env.VITE_CONTACT_PHONE || '(+63) 917-562-7773',
+  /** Municipal e-mail (santonino.gov.ph Contact Us) */
+  lguEmail: env.VITE_LGU_EMAIL || 'lgustonino1@gmail.com',
   officeHours: env.VITE_OFFICE_HOURS || 'Monday to Friday, 8:00 AM – 5:00 PM',
   websiteUrl: env.VITE_WEBSITE_URL || '',
   social: {

@@ -3,8 +3,9 @@
  */
 
 import { type TypographyTheme } from './typographyThemes';
-import { type ReactNode, type HTMLAttributes } from 'react';
+import { type ReactNode, type HTMLAttributes, isValidElement } from 'react';
 import { TableWithToggle } from './TableWithToggle';
+import OfficialsGrid from '../components/government/OfficialsGrid';
 
 // Extended theme type to include dynamic component keys
 type ExtendedTheme = TypographyTheme & {
@@ -223,11 +224,24 @@ export function createMarkdownComponents(theme: TypographyTheme) {
     pre: ({
       children,
       ...props
-    }: { children?: ReactNode } & HTMLAttributes<HTMLPreElement>) => (
-      <pre className={theme.components.pre} {...props}>
-        {children}
-      </pre>
-    ),
+    }: { children?: ReactNode } & HTMLAttributes<HTMLPreElement>) => {
+      // ```officials <group>``` renders a photo grid from officials.yaml
+      const child = Array.isArray(children) ? children[0] : children;
+      if (isValidElement(child)) {
+        const { className, children: text } = child.props as {
+          className?: string;
+          children?: ReactNode;
+        };
+        if (className === 'language-officials') {
+          return <OfficialsGrid group={String(text ?? '')} />;
+        }
+      }
+      return (
+        <pre className={theme.components.pre} {...props}>
+          {children}
+        </pre>
+      );
+    },
     a: ({
       children,
       href,

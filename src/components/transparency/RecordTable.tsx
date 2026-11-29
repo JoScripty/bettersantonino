@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { parseAsString, useQueryStates } from 'nuqs';
 import { Download, Search } from 'lucide-react';
+import { fileType } from '../../lib/transparencyLoader';
 
 export interface Column<T> {
   label: string;
@@ -32,21 +33,28 @@ interface RecordTableProps<T> {
 
 const textParser = parseAsString.withDefault('');
 
-export function DownloadLink({ href }: { href?: string }) {
+/** Link to a file, labeled with its type (PDF, XLSX, …). */
+export function DownloadLink({ href, name }: { href?: string; name?: string }) {
   if (!href)
     return <span className="text-sm text-gray-400">Not yet posted</span>;
+  const type = fileType(href);
+  const host = /^https?:\/\//.test(href) ? new URL(href).hostname : '';
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-1 rounded-md border border-primary-200 px-2.5 py-1 text-sm font-medium text-primary-700 hover:bg-primary-50"
+      aria-label={`Download ${name ?? 'file'} (${type})${host ? ` from ${host}` : ''}`}
+      className="inline-flex shrink-0 items-center gap-1 rounded-md border border-primary-200 px-2.5 py-1 text-sm font-medium text-primary-700 hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-300"
     >
       <Download className="h-4 w-4" aria-hidden="true" />
-      PDF
+      {type}
     </a>
   );
 }
+
+const nameOf = (node: ReactNode) =>
+  typeof node === 'string' ? node : undefined;
 
 /**
  * Searchable, filterable list of records. Filter values live in the URL so
@@ -155,7 +163,10 @@ export default function RecordTable<T>({
                     ))}
                     {file && (
                       <td className="px-4 py-3 text-right">
-                        <DownloadLink href={file(row)} />
+                        <DownloadLink
+                          href={file(row)}
+                          name={nameOf(title(row))}
+                        />
                       </td>
                     )}
                   </tr>
@@ -185,7 +196,7 @@ export default function RecordTable<T>({
                 </dl>
                 {file && (
                   <div className="mt-3">
-                    <DownloadLink href={file(row)} />
+                    <DownloadLink href={file(row)} name={nameOf(title(row))} />
                   </div>
                 )}
               </li>

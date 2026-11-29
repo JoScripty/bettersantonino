@@ -1,29 +1,32 @@
 # Dispose of Hazardous Waste and Electronics
 
-Batteries, busted bulbs, paint, chemicals, used oil, and broken electronics must not be mixed with regular garbage.
+Do not mix batteries, busted bulbs, paint, chemicals, used oil, and broken electronics with regular garbage.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Special waste collection is not in the Citizen's Charter. Contact MENRO for the current drop-off or collection arrangement.
 
-|                     |                                     |
-| ------------------- | ----------------------------------- |
-| **Office**          | MENRO                               |
-| **Fee**             | Free for households (TODO: confirm) |
-| **Processing time** | Per schedule                        |
+|                     |                         |
+| ------------------- | ----------------------- |
+| **Office**          | MENRO                   |
+| **Fee**             | Ask MENRO               |
+| **Processing time** | Per collection schedule |
 
-## Who can apply
+## Who can use this
 
 - All households and establishments
 
-## Requirements
+## What to prepare
 
-- Waste placed in a sealed, labeled container
+- Put the waste in a sealed, labeled container.
 
-## How to apply
+## What to do
 
 1. Keep hazardous waste separate, sealed, and away from children.
 2. Contact MENRO for the schedule of special waste collection or drop-off.
 3. Health care waste from clinics must be handled by an accredited treater.
 
-## Need help?
+<!-- TODO: Confirm the special waste collection or drop-off arrangement and any fees. -->
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+## Where to get help
+
+- **Office:** MENRO, Engr. Dennis I. Piñera, EnP., MENRO-Designate
+- **Facebook:** [MENRO Sto. Niño](https://www.facebook.com/profile.php?id=100080447322744)

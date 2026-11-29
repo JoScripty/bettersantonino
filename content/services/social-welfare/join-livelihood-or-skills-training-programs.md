@@ -1,19 +1,20 @@
 # Join Livelihood and Skills Training Programs
 
-The municipality, with TESDA, DOLE, DSWD, and DTI, offers skills training and livelihood starter kits.
+The municipality, through the Public Employment Service Office (PESO) and the MSWDO, works with TESDA, DOLE, DSWD, and DTI on skills training, livelihood help, and job openings.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Training schedules and slots change. Ask the PESO or MSWDO about upcoming batches before you go.
 
-|                     |                    |
-| ------------------- | ------------------ |
-| **Office**          | PESO · MSWDO       |
-| **Fee**             | Free               |
-| **Processing time** | Per training batch |
+|                     |                                                 |
+| ------------------- | ----------------------------------------------- |
+| **Office**          | Public Employment Service Office (PESO) · MSWDO |
+| **Fee**             | Free                                            |
+| **Processing time** | Per training batch                              |
 
 ## Who can apply
 
 - Unemployed and underemployed residents
 - Out-of-school youth
+- Women who need a livelihood program (the MSWDO can draft a project proposal for them)
 - 4Ps beneficiaries and other target sectors
 
 ## Requirements
@@ -24,11 +25,18 @@ The municipality, with TESDA, DOLE, DSWD, and DTI, offers skills training and li
 
 ## How to apply
 
-1. Ask the PESO or MSWDO about upcoming trainings.
+1. Ask the PESO or MSWDO about upcoming trainings and job openings.
 2. Fill out the application or registration form.
 3. Attend the training and complete the requirements.
-4. For livelihood kits, prepare a simple business plan if required.
+4. For livelihood kits, prepare a simple business plan if asked.
 
-## Need help?
+Farmers and fisherfolk can also join free farmers' classes from the Municipal Agriculture Office. See [Attend Farming or Fishing Training](/services/agriculture-fisheries/attend-farming-or-fishing-training).
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+<!-- TODO: Confirm current PESO programs (e.g. SPES, TUPAD) and how to register. -->
+
+## Where to get help
+
+- **PESO:** Nelia B. Dannug, Public Employment Service Officer · [PESO on Facebook](https://www.facebook.com/profile.php?id=61558469562946)
+- **MSWDO:** Romel M. Tejada, Municipal Social Welfare and Development Officer · [MSWDO on Facebook](https://www.facebook.com/profile.php?id=100080780292178)
+
+Office heads and Facebook pages are from the Municipality of Santo Niño website.

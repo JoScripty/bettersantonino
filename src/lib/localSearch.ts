@@ -26,7 +26,13 @@ const entries: LocalSearchResult[] = [
   ...charterOffices.flatMap(office =>
     office.services.map(service => ({
       title: service.name,
-      description: `${office.office} · ${service.classification} · Fee: ${service.fee}`,
+      description: [
+        office.office,
+        service.classification,
+        `Fee: ${service.fee}`,
+      ]
+        .filter(Boolean)
+        .join(' · '),
       href: `/transparency/citizens-charter`,
       section: "Citizen's Charter",
     }))
@@ -35,7 +41,7 @@ const entries: LocalSearchResult[] = [
     title: m.title,
     description: `${m.number} · ${m.type}`,
     href: `/transparency/ordinances?q=${encodeURIComponent(m.number)}`,
-    section: 'Ordinances & Resolutions',
+    section: 'Ordinances & Executive Orders',
   })),
   {
     title: 'Emergency Hotlines',
@@ -55,7 +61,7 @@ const entries: LocalSearchResult[] = [
 
 // Strip accents so "nino" matches "Niño".
 const DIACRITICS = /[\u0300-\u036f]/g;
-const normalize = (text: string) =>
+export const normalize = (text: string) =>
   text.toLowerCase().normalize('NFD').replace(DIACRITICS, '');
 
 const indexed = entries.map(entry => ({

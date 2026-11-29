@@ -1,14 +1,14 @@
 # Join Trade Fairs, Business Expos, and Tourism Promotions
 
-Local entrepreneurs, MSMEs, and farmers can showcase their products during the town fiesta, agri-trade fairs, and provincial and regional expos.
+Local entrepreneurs, MSMEs, and farmers can show their products during the town fiesta, agri-trade fairs, and provincial and regional expos. Santo Niño's own products include _dubla_, _twik_, squash noodles and _atchara_, and _acuelas_.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Calls for exhibitors are posted per event. Follow the Municipal Tourism Office and DTI Cagayan for announcements.
 
-|                     |                                                                                                 |
-| ------------------- | ----------------------------------------------------------------------------------------------- |
-| **Office**          | Municipal Tourism / Business Development Office (TODO: confirm) · DTI Cagayan Provincial Office |
-| **Fee**             | Usually free for local MSMEs; some provincial fairs charge booth fees                           |
-| **Processing time** | Per event                                                                                       |
+|                     |                                                                        |
+| ------------------- | ---------------------------------------------------------------------- |
+| **Office**          | Municipal Tourism Office · DTI Cagayan Provincial Office               |
+| **Fee**             | Usually free for local MSMEs. Some provincial fairs charge booth fees. |
+| **Processing time** | Per event                                                              |
 
 ## Who can apply
 
@@ -20,15 +20,18 @@ Local entrepreneurs, MSMEs, and farmers can showcase their products during the t
 
 - Mayor's permit or DTI registration
 - Product samples and price list
-- Application form for the specific event
+- Application form for the event
 
 ## How to apply
 
-1. Watch for calls for exhibitors on the municipal Facebook page.
-2. Coordinate with the municipal tourism or business development office and DTI Cagayan.
+1. Watch for calls for exhibitors on the [Municipal Tourism Office Facebook page](https://www.facebook.com/stoninotourismoffice).
+2. Coordinate with the Municipal Tourism Office and DTI Cagayan.
 3. Submit your application before the deadline.
 4. Attend the exhibitors' orientation.
 
-## Need help?
+## Where to get help
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+- **Municipal Tourism Office:** [Facebook page](https://www.facebook.com/stoninotourismoffice)
+- **DTI Cagayan Provincial Office**
+
+Local products are listed on the Products & Delicacies page of the Municipality of Santo Niño website.

@@ -1,15 +1,37 @@
-# Housing & Land Use Category Pages
-# This file contains all the pages/services available under the Housing & Land Use category
+# Housing & Land Use pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Planning and Development Office (MPDO)'
+  head: 'Engr. Dennis I. Piñera, EnP.'
+  headTitle: 'Municipal Planning and Development Coordinator'
+  facebook: 'https://www.facebook.com/profile.php?id=61566331283225'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/2-Municipal-Planning-and-Development-Office.pdf'
+
+forms:
+  - name: 'Unified Application Form for Building Permit'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Unified-Application-Form-for-Building-Permit-Editable.pdf'
+  - name: 'Application for Electrical Permit'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Application-for-Electrical-permit.pdf'
+  - name: 'Zoning Certification'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Zoning-Certification.pdf'
+  - name: 'Zoning Compliance'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Zoning-Compliance.pdf'
+  - name: 'Affidavit (zoning)'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/Affidavit.pdf'
+  - name: 'Non-conformance application form'
+    url: 'https://santonino.gov.ph/wp-content/uploads/2023/12/non-conformance-application-form.pdf'
 
 pages:
-  - name: 'Apply for socialized housing or relocation projects'
-    slug: 'apply-for-socialized-housing-or-relocation-projects'
-    description: 'Information about applying for socialized housing and relocation projects from your local government.'
-
-  - name: 'Request zoning, land use, or building permits'
+  - name: 'Get a Building Permit and Zoning Clearance'
     slug: 'request-zoning-land-use-or-building-permits'
-    description: 'How to request zoning, land use, and building permits from your local government.'
+    description: 'Zoning clearance from the MPDO, building permit from the Engineering Office, and the certificate of occupancy.'
 
-  - name: 'Ask about available relocation sites in case of demolition'
+  - name: 'Apply for Socialized Housing'
+    slug: 'apply-for-socialized-housing-or-relocation-projects'
+    description: 'Who can apply for socialized housing projects and what to prepare.'
+
+  - name: 'Ask About Relocation Sites'
     slug: 'ask-about-available-relocation-sites-in-case-of-demolition'
-    description: 'Information about available relocation sites in case of demolition or displacement.'
+    description: 'Relocation help for families affected by government projects or living in danger zones.'

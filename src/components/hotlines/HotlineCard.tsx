@@ -1,76 +1,83 @@
-import { Phone } from 'lucide-react';
+import { Facebook, Mail, Phone } from 'lucide-react';
+import { Card, CardContent } from '@bettergov/kapwa/card';
 import { isPlaceholder, telHref, type Hotline } from '../../data/hotlines';
 import { cn } from '../../lib/utils';
 
-export default function HotlineCard({
-  hotline,
-  tone = 'light',
-}: {
-  hotline: Hotline;
-  tone?: 'light' | 'dark';
-}) {
+const linkClass =
+  'inline-flex items-center gap-1.5 text-sm font-medium text-primary-700 hover:underline focus:outline-none focus:ring-2 focus:ring-primary-300 rounded-sm';
+
+/** A hotline card: emergency entries use red accents, others primary. */
+export default function HotlineCard({ hotline }: { hotline: Hotline }) {
   const Icon = hotline.icon;
-  const dark = tone === 'dark';
+  const urgent = hotline.emergency;
+  const numbers = hotline.numbers.filter(n => !isPlaceholder(n));
+
   return (
-    <div
+    <Card
       className={cn(
-        'flex h-full items-start gap-3 rounded-xl p-4',
-        dark
-          ? 'bg-white/10 text-white ring-1 ring-white/15'
-          : 'border border-gray-200 bg-white'
+        'h-full border-t-4',
+        urgent ? 'border-error-500' : 'border-primary-500'
       )}
     >
-      <span
-        className={cn(
-          'flex h-10 w-10 shrink-0 items-center justify-center rounded-lg',
-          dark ? 'bg-white/15' : 'bg-error-50 text-error-600'
-        )}
-      >
-        <Icon className="h-5 w-5" aria-hidden="true" />
-      </span>
-      <div className="min-w-0">
-        <p
-          className={cn('font-semibold', dark ? 'text-white' : 'text-gray-900')}
+      <CardContent className="flex h-full items-start gap-4 p-5">
+        <div
+          className={cn(
+            'shrink-0 rounded-md p-3',
+            urgent
+              ? 'bg-error-50 text-error-600'
+              : 'bg-primary-100 text-primary-600'
+          )}
         >
-          {hotline.name}
-        </p>
-        {hotline.description && (
-          <p
-            className={cn('text-sm', dark ? 'text-white/80' : 'text-gray-600')}
-          >
-            {hotline.description}
-          </p>
-        )}
-        <div className="mt-2 flex flex-wrap gap-2">
-          {hotline.numbers.map(number =>
-            isPlaceholder(number) ? (
-              <span
-                key={number}
-                className={cn(
-                  'text-sm italic',
-                  dark ? 'text-white/70' : 'text-gray-500'
-                )}
-              >
-                Number to follow
-              </span>
-            ) : (
-              <a
-                key={number}
-                href={telHref(number)}
-                className={cn(
-                  'inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-bold',
-                  dark
-                    ? 'bg-white text-primary-800 hover:bg-primary-50'
-                    : 'bg-error-600 text-white hover:bg-error-700'
-                )}
-              >
-                <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-                {number}
-              </a>
-            )
+          <Icon className="h-6 w-6" aria-hidden="true" />
+        </div>
+        <div className="min-w-0">
+          <h3 className="font-semibold text-gray-900">{hotline.name}</h3>
+          {hotline.description && (
+            <p className="text-sm text-gray-600">{hotline.description}</p>
+          )}
+          {numbers.length > 0 && (
+            <div className="mt-3 flex flex-wrap gap-2">
+              {numbers.map(number => (
+                <a
+                  key={number}
+                  href={telHref(number)}
+                  aria-label={`Call ${hotline.name} at ${number}`}
+                  className={cn(
+                    'inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-offset-1',
+                    urgent
+                      ? 'bg-error-600 hover:bg-error-700 focus:ring-error-300'
+                      : 'bg-primary-600 hover:bg-primary-700 focus:ring-primary-300'
+                  )}
+                >
+                  <Phone className="h-3.5 w-3.5" aria-hidden="true" />
+                  {number}
+                </a>
+              ))}
+            </div>
+          )}
+          {(hotline.facebook || hotline.email) && (
+            <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+              {hotline.facebook && (
+                <a
+                  href={hotline.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  <Facebook className="h-4 w-4" aria-hidden="true" />
+                  Facebook page
+                </a>
+              )}
+              {hotline.email && (
+                <a href={`mailto:${hotline.email}`} className={linkClass}>
+                  <Mail className="h-4 w-4" aria-hidden="true" />
+                  {hotline.email}
+                </a>
+              )}
+            </div>
           )}
         </div>
-      </div>
-    </div>
+      </CardContent>
+    </Card>
   );
 }

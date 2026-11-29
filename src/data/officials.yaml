@@ -1,0 +1,101 @@
+# Elected officials and department heads of the Municipality of Santo Niño.
+# Names and positions are copied as published on santonino.gov.ph
+# (Executive Department page updated July 2026, Legislative Department page
+# updated August 2026); see docs/official-site/government/.
+#
+# Show a group on any Markdown page with a fenced block:
+#   ```officials
+#   sangguniang-bayan
+#   ```
+# Photos live in public/images/officials/ (downloaded from santonino.gov.ph).
+
+groups:
+  mayor:
+    - name: 'Hon. Andrew Vincent R. Pagurayan'
+      position: 'Municipal Mayor'
+      photo: '/images/officials/andrew-vincent-r-pagurayan.jpg'
+
+  vice-mayor:
+    - name: 'Atty. Vicente G. Pagurayan'
+      position: 'Municipal Vice Mayor and Presiding Officer of the Sangguniang Bayan'
+      photo: '/images/officials/vicente-g-pagurayan.jpg'
+
+  sangguniang-bayan:
+    - name: 'Hon. Marites E. Cuntapay'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/marites-e-cuntapay.jpg'
+    - name: 'Hon. Andres M. Daquioag Jr.'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/andres-m-daquioag-jr.jpg'
+    - name: 'Hon. Elmer M. Tejada'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/elmer-m-tejada.jpg'
+    - name: 'Hon. Avelino A. Dela Cruz'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/avelino-a-dela-cruz.jpg'
+    - name: 'Hon. Romeo A. Uy'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/romeo-a-uy.jpg'
+    - name: 'Hon. Juicy C. Alfonso'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/juicy-c-alfonso.jpg'
+    - name: 'Hon. Ayona C. Mendoza'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/ayona-c-mendoza.jpg'
+    - name: 'Hon. Erwin R. Oli'
+      position: 'Sangguniang Bayan Member'
+      photo: '/images/officials/erwin-r-oli.jpg'
+    - name: 'Hon. Benjie Vincent R. Pagurayan'
+      position: 'SB Member and President, Liga ng mga Barangay'
+      photo: '/images/officials/benjie-vincent-r-pagurayan.jpg'
+    - name: 'Hon. Jamaica A. Robles'
+      position: 'Ex-Officio SB Member and SK Federation President'
+      photo: '/images/officials/jamaica-a-robles.jpg'
+
+  sanggunian-secretary:
+    - name: 'Jaylord S. Carodan'
+      position: 'Secretary to the Sanggunian'
+      photo: '/images/officials/jaylord-s-carodan.jpg'
+
+  department-heads:
+    - name: 'Dr. Ethel P. Simeon'
+      position: 'Municipal Health Officer'
+      photo: '/images/officials/ethel-p-simeon.jpg'
+    - name: 'Engr. Dennis I. Piñera, EnP.'
+      position: 'Municipal Planning and Development Coordinator / MENRO-Designate'
+      photo: '/images/officials/dennis-i-pinera.jpg'
+    - name: 'Engr. Haydee P. Catalos'
+      position: 'Municipal Civil Registrar'
+      photo: '/images/officials/haydee-p-catalos.jpg'
+    - name: 'Engr. Zoilo P. Piñera'
+      position: 'Municipal Engineer'
+      photo: '/images/officials/zoilo-p-pinera.jpg'
+    - name: 'Rosalie S. Tomaneng'
+      position: 'Municipal Agriculturist'
+      photo: '/images/officials/rosalie-s-tomaneng.jpg'
+    - name: 'EnP. Robert D. Simeon'
+      position: 'General Services Officer'
+      photo: '/images/officials/robert-d-simeon.jpg'
+    - name: 'Herminigildo C. Luis'
+      position: 'Municipal Treasurer / Municipal Assessor (concurrent)'
+      photo: '/images/officials/herminigildo-c-luis.jpg'
+    - name: 'Joyal S. Burbon, MBA, MPA'
+      position: 'Municipal Accountant (OIC)'
+      photo: '/images/officials/joyal-s-burbon.jpg'
+    - name: 'Loyda B. Piñera'
+      position: 'Municipal Budget Officer'
+      photo: '/images/officials/loyda-b-pinera.jpg'
+    - name: 'Romel M. Tejada'
+      position: 'Municipal Social Welfare and Development Officer'
+      photo: '/images/officials/romel-m-tejada.jpg'
+
+  section-chiefs:
+    - name: 'Engr. Lailanie M. Eclipse'
+      position: 'Agricultural and Biosystems Engineer'
+      photo: '/images/officials/lailanie-m-eclipse.jpg'
+    - name: 'Nelia B. Dannug'
+      position: 'Public Employment Service Officer'
+      photo: '/images/officials/nelia-b-dannug.jpg'
+    - name: 'Ramon M. Daquioag'
+      position: 'Local Youth Development Officer'
+      photo: '/images/officials/ramon-m-daquioag.jpg'

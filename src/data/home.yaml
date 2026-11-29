@@ -1,0 +1,38 @@
+# Home page content.
+# Facts come from the Municipality of Santo Niño website (santonino.gov.ph),
+# gathered 2026-11-29. See docs/official-site/ for the full source text.
+# `icon` must be a valid Lucide React icon name.
+
+facts:
+  - label: 'Population'
+    value: '28,537'
+    note: '2020 Census of Population and Housing'
+  - label: 'Barangays'
+    value: '31'
+    note: 'Centro Norte and Centro Sur are the urban barangays'
+  - label: 'Land area'
+    value: '51,290 ha'
+    note: '5th largest municipality in Cagayan'
+  - label: 'Established'
+    value: '1897'
+    note: 'Officially established on November 27, 1897'
+
+popular:
+  - label: 'Business permit'
+    to: '/services/business/apply-for-barangay-clearance-and-mayors-business-permits'
+    icon: 'Store'
+  - label: 'Senior / PWD ID'
+    to: '/services/social-welfare/apply-for-senior-citizen-solo-parent-or-pwd-assistance'
+    icon: 'Accessibility'
+  - label: 'Farm support'
+    to: '/services/agriculture-fisheries/ask-for-free-seeds-seedlings-fertilizers-or-fingerlings'
+    icon: 'Sprout'
+  - label: 'Building permit'
+    to: '/services/housing-land-use/request-zoning-land-use-or-building-permits'
+    icon: 'HardHat'
+  - label: 'Free check-up'
+    to: '/services/health-services/get-free-check-ups-basic-medicines-and-vaccines'
+    icon: 'Stethoscope'
+  - label: "Citizen's Charter"
+    to: '/transparency/citizens-charter'
+    icon: 'ScrollText'

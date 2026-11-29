@@ -1,37 +1,42 @@
 # Borrow Farm Machinery or Equipment
 
-Farmer associations can use municipal or DA-provided farm machinery such as tractors, harvesters, and dryers.
+Farmer associations may be able to use municipal or DA-provided farm machinery, such as tractors, harvesters, and dryers.
 
-> **TODO:** Confirm the requirements, fees, and processing time with the office, following the municipal Citizen's Charter.
+> **Before you go:** Borrowing equipment is not in the Citizen's Charter, so the steps and fees below are general guidance. Ask the MAO about the current rules first.
 
-|                     |                                                       |
-| ------------------- | ----------------------------------------------------- |
-| **Office**          | Municipal Agriculture Office (MAO)                    |
-| **Fee**             | User fee per the municipal guidelines (TODO: confirm) |
-| **Processing time** | Subject to equipment availability                     |
+|                     |                                                    |
+| ------------------- | -------------------------------------------------- |
+| **Office**          | Office of the Municipal Agriculturist (MAO)        |
+| **Fee**             | User fee (fuel and operator), if any. Ask the MAO. |
+| **Processing time** | Depends on equipment availability                  |
 
 ## Who can apply
 
 - Accredited farmer associations and cooperatives
-- Individual RSBSA-registered farmers (subject to guidelines)
+- Individual RSBSA-registered farmers (subject to the office's guidelines)
 
 ## Requirements
 
 - Letter of request
 - RSBSA registration
-- Schedule and location of farm work
+- Schedule and location of the farm work
 
 ## How to apply
 
 1. Submit a letter of request to the MAO.
-2. Wait for the schedule of the equipment.
-3. Pay the user fee (for fuel and operator), if any.
+2. Wait for the equipment schedule.
+3. Pay the user fee, if any.
 4. Sign the equipment use agreement.
 
-## Crop insurance
+## Owning a harvester or reaper?
 
-Protect your crops against typhoons and floods. Enroll with the **Philippine Crop Insurance Corporation (PCIC)** through the MAO. Premiums are free for RSBSA-registered subsistence farmers.
+Agricultural equipment such as reapers must be registered at the **Municipal Treasury Office**. Bring a filled-out information sheet, an ID, and the sales invoice. Mechanical harvesters used for business also need a business permit. See [Apply for a Barangay Clearance and Mayor's Business Permit](/services/business/apply-for-barangay-clearance-and-mayors-business-permits).
 
-## Need help?
+<!-- TODO: Confirm the equipment lending rules and user fees with the MAO. -->
 
-Visit the office at the Municipal Hall, Poblacion, Santo Niño, Monday to Friday, 8:00 AM – 5:00 PM, or see [Municipal Offices](/government/departments/municipal-offices) for contact numbers.
+## Where to get help
+
+- **Office:** Office of the Municipal Agriculturist, Rosalie S. Tomaneng, Municipal Agriculturist
+- **Facebook:** [MAO Sto. Niño](https://www.facebook.com/profile.php?id=100087824375671)
+
+The equipment registration details come from the [Citizen's Charter of the Municipal Treasury Office](https://santonino.gov.ph/wp-content/uploads/2026/07/4-Municipal-Treasurers-Office.pdf) (service 12).

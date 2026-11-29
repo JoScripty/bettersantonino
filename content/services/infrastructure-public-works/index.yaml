@@ -1,19 +1,26 @@
-# Infrastructure & Public Works Category Pages
-# This file contains all the pages/services available under the Infrastructure & Public Works category
+# Infrastructure & Public Works pages.
+# `name` must match the page's `# Title`. `office` and `forms` feed the
+# "Office in charge" panel; details come from santonino.gov.ph.
+
+office:
+  name: 'Municipal Engineering Office (MEO)'
+  head: 'Engr. Zoilo P. Piñera'
+  headTitle: 'Municipal Engineer'
+  charter: 'https://santonino.gov.ph/wp-content/uploads/2026/07/5-Municipal-Engineering-Office.pdf'
 
 pages:
-  - name: 'Report damaged roads, bridges, or drainage'
+  - name: 'Report Damaged Roads, Bridges, or Drainage'
     slug: 'report-damaged-roads-bridges-or-drainage'
-    description: 'How to report damaged infrastructure like roads, bridges, and drainage systems to your local government.'
+    description: 'Report potholes, damaged bridges, and clogged canals to the Municipal Engineering Office.'
 
-  - name: 'Request access to barangay water supply systems'
+  - name: 'Request a Water Connection'
     slug: 'request-access-to-barangay-water-supply-systems'
-    description: 'Information about requesting access to barangay water supply systems and water connections.'
+    description: 'Apply for a connection to the Santo Niño Water System or your barangay water association.'
 
-  - name: 'Use public facilities like gyms, barangay halls, or multipurpose centers'
+  - name: 'Reserve Public Facilities'
     slug: 'use-public-facilities-like-gyms-barangay-halls-or-multipurpose-centers'
-    description: 'How to access and use public facilities like gyms, barangay halls, and multipurpose centers.'
+    description: 'Ask to use the municipal gym, covered courts, or multipurpose halls for your event.'
 
-  - name: 'Rent stalls in public markets or use LGU-managed cemeteries'
+  - name: 'Use the Municipal Cemetery'
     slug: 'rent-stalls-in-public-markets-or-use-lgu-managed-cemeteries'
-    description: 'Information about renting stalls in public markets and using LGU-managed cemetery services.'
+    description: 'Register a death, get a burial permit, and buy a family estate lot.'

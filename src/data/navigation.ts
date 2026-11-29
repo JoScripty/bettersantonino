@@ -11,27 +11,28 @@ export const transparencySections = [
     slug: 'full-disclosure',
     label: 'Full Disclosure Policy',
     description:
-      'Budgets, financial statements and other reports posted under the DILG Full Disclosure Policy.',
+      'Budget, financial, fund utilization, and procurement reports posted under the DILG Full Disclosure Policy.',
     icon: 'FileSpreadsheet',
   },
   {
     slug: 'bids',
     label: 'Bids & Procurement',
     description:
-      'Invitations to bid, notices of award, and the annual procurement plan.',
+      'Invitations to bid and the projects put up for public bidding by the municipality.',
     icon: 'Gavel',
   },
   {
     slug: 'ordinances',
-    label: 'Ordinances & Resolutions',
-    description: 'Legislation enacted by the Sangguniang Bayan of Santo Niño.',
+    label: 'Ordinances & Executive Orders',
+    description:
+      'Ordinances of the Sangguniang Bayan and executive orders of the Municipal Mayor.',
     icon: 'ScrollText',
   },
   {
     slug: 'citizens-charter',
     label: "Citizen's Charter",
     description:
-      'Requirements, steps, fees and processing time for every frontline service.',
+      'Requirements, steps, fees, and processing time for each frontline service, by office.',
     icon: 'ClipboardList',
   },
 ] as const;
@@ -85,8 +86,15 @@ export const footerNavigation = {
     {
       title: 'Government',
       links: [
-        { label: 'Executive', href: '/government/departments/executive' },
-        { label: 'Sangguniang Bayan', href: '/government/departments' },
+        {
+          label: 'Office of the Mayor',
+          href: '/government/departments/executive',
+        },
+        {
+          label: 'Sangguniang Bayan',
+          href: '/government/departments/legislative',
+        },
+        { label: 'Barangays', href: '/government/barangays' },
         { label: 'About', href: '/about' },
         { label: 'Transparency', href: '/transparency' },
         { label: 'Emergency Hotlines', href: '/hotlines' },

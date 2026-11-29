@@ -1,77 +1,299 @@
-# Full Disclosure Policy (FDP) documents
-# Post each report here as soon as it is uploaded to the DILG FDP Portal.
-# Put the PDF in public/documents/transparency/ and set `file` to its path.
-# TODO: every entry below points to a sample PDF. Replace with the real files.
+# Full Disclosure Policy (FDP) reports of the Municipality of Santo Niño.
+# Records and files are from the municipality's website (santonino.gov.ph);
+# `file` links to the file there. Generated from
+# docs/official-site/transparency/full-disclosure-policy.md (gathered 2026-11-29).
+# The official site does not say which quarter its 8 FY 2024 quarterly reports
+# cover, so they are listed with period 'Quarterly'.
 #
-# Fields: title, category, year, period (Annual | Q1 | Q2 | Q3 | Q4), file
+# Fields: title, category, year, period (Annual | Q1 | Q2 | Q3 | Q4 | Quarterly), file
 documents:
-  - title: 'Annual Budget'
+  - title: 'Annual Budget Report'
     category: 'Budget'
-    year: 2026
+    year: 2024
     period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Annual Investment Program (AIP)'
-    category: 'Budget'
-    year: 2026
-    period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Statement of Receipts and Expenditures'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Annual-Budget-Report.xlsx'
+  - title: 'Statement of Indebtedness, Payments and Balances'
     category: 'Financial Report'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Quarterly Statement of Cash Flow'
-    category: 'Financial Report'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Statement of Debt Service'
-    category: 'Financial Report'
-    year: 2026
+    year: 2024
     period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Report of SEF Utilization'
-    category: 'Fund Utilization'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Report on 20% Component of the NTA Utilization'
-    category: 'Fund Utilization'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Local Disaster Risk Reduction and Management Fund Utilization'
-    category: 'Fund Utilization'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Gender and Development (GAD) Accomplishment Report'
-    category: 'Fund Utilization'
-    year: 2025
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Statement-of-Indebtedness-Payments-and-Balances.xlsx'
+  - title: 'Annual GAD Accomplishment Report'
+    category: 'Gender and Development'
+    year: 2024
     period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Trust Fund (PDAF) Utilization'
-    category: 'Fund Utilization'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/2023-GAD-Accomplishment-Report.xlsx'
   - title: 'Annual Procurement Plan'
     category: 'Procurement'
-    year: 2026
+    year: 2024
     period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Bid Results on Civil Works, Goods and Services, and Consulting Services'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Annual-Procurement-Plan-2024.xlsx'
+  - title: 'Supplemental Procurement Plan'
     category: 'Procurement'
-    year: 2026
-    period: 'Q3'
-    file: '/documents/transparency/sample.pdf'
-  - title: 'Annual Budget'
-    category: 'Budget'
-    year: 2025
+    year: 2024
     period: 'Annual'
-    file: '/documents/transparency/sample.pdf'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Supplemental-Procurement-Plan.xlsx'
+  - title: 'Quarterly Statement of Cash Flows'
+    category: 'Financial Report'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Quarterly-Statement-of-Cash-Flows.xlsx'
   - title: 'Statement of Receipts and Expenditures'
     category: 'Financial Report'
-    year: 2025
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Statement-of-Receipts-and-Expenditures.xlsx'
+  - title: 'Unliquidated Cash Advances'
+    category: 'Financial Report'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Unliqidated-Cash-Advances.xlsx'
+  - title: 'LDRRMF Utilization'
+    category: 'Fund Utilization'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/LDRRMF-Utilization.xlsx'
+  - title: 'Report on the 20% Component of the NTA Utilization'
+    category: 'Fund Utilization'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/20_-NTAU.xlsx'
+  - title: 'Special Education Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Special-Education-Fund-Utilization.xlsx'
+  - title: 'Trust Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Trust-Fund-Utilization.xlsx'
+  - title: 'Human Resource Complement'
+    category: 'Human Resources'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/Human-Resource-Complement.xlsx'
+  - title: 'Bid Results on Civil Works, Goods and Services'
+    category: 'Procurement'
+    year: 2024
+    period: 'Quarterly'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/06/BRCWGS.xlsx'
+  - title: 'Annual Budget Report'
+    category: 'Budget'
+    year: 2023
+    period: 'Annual'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/ANNUAL-BUDGET-Report.xls'
+  - title: 'Statement of Receipts and Expenditures'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Annual'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/STATEMENT-OF-RECEIPT-AND-EXPENDITURES-SRE-6.xlsx'
+  - title: 'Annual GAD Accomplishment Report'
+    category: 'Gender and Development'
+    year: 2023
+    period: 'Annual'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/AGDAR.xlsx'
+  - title: 'Annual Procurement Plan'
+    category: 'Procurement'
+    year: 2023
+    period: 'Annual'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Annual-Procurement-Plan-2023.xlsx'
+  - title: 'Supplemental Procurement Plan'
+    category: 'Procurement'
+    year: 2023
+    period: 'Annual'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/SUPPLEMENTAL-PROCUREMENT-PLAN-SPP-4.xlsx'
+  - title: 'Quarterly Statement of Cash Flows'
+    category: 'Financial Report'
+    year: 2023
     period: 'Q4'
-    file: '/documents/transparency/sample.pdf'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Quarterly-Statement-of-Cash-Flows-3.xlsx'
+  - title: 'Unliquidated Cash Advances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Unliqidated-Cash-Advances-3.xlsx'
+  - title: 'LDRRMF Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/LDRRMF-Utilization-3.xlsx'
+  - title: 'Report on the 20% Component of the NTA Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/20_-NTAU-3.xlsx'
+  - title: 'Special Education Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Special-Education-Fund-Utilization-3.xlsx'
+  - title: 'Trust Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Trust-Fund-Utilization-3.xlsx'
+  - title: 'Human Resource Complement'
+    category: 'Human Resources'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Human-Resource-Complement-2.xlsx'
+  - title: 'Bid Results on Civil Works, Goods and Services'
+    category: 'Procurement'
+    year: 2023
+    period: 'Q4'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/BRCWGS-4th-Qtr-2023.xlsx'
+  - title: 'Quarterly Statement of Cash Flows'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Quarterly-Statement-of-Cash-Flows-2.xlsx'
+  - title: 'Statement of Indebtedness, Payments and Balances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Statement-of-Indebtedness-Payments-and-Balances-1.xlsx'
+  - title: 'Statement of Receipts and Expenditures'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Statement-of-Receipts-and-Expenditures-2.xlsx'
+  - title: 'Statement of Receipts and Expenditures (SRE form)'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/SRE_Santo-Nino_Q3_2023-3.xls'
+  - title: 'Unliquidated Cash Advances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Unliqidated-Cash-Advances-2.xlsx'
+  - title: 'LDRRMF Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/LDRRMF-Utilization-2.xlsx'
+  - title: 'Report on the 20% Component of the NTA Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/20_-NTAU-2.xlsx'
+  - title: 'Special Education Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Special-Education-Fund-Utilization-2.xlsx'
+  - title: 'Trust Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Trust-Fund-Utilization-2.xlsx'
+  - title: 'Human Resource Complement'
+    category: 'Human Resources'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Human-Resource-Complement-3rd-Quarter-2023.xlsx'
+  - title: 'Bid Results on Civil Works, Goods and Services'
+    category: 'Procurement'
+    year: 2023
+    period: 'Q3'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/BRCWGS-3rd-Qtr-2023.xlsx'
+  - title: 'Quarterly Statement of Cash Flows'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Quarterly-Statement-of-Cash-Flows-1.xlsx'
+  - title: 'Statement of Indebtedness, Payments and Balances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Statement-of-Indebtedness-Payments-and-Balances.xlsx'
+  - title: 'Statement of Receipts and Expenditures'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Statement-of-Receipts-and-Expenditures-1.xlsx'
+  - title: 'Statement of Receipts and Expenditures (SRE form)'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/SRE_Santo-Nino_Q2_2023.xls'
+  - title: 'Unliquidated Cash Advances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Unliqidated-Cash-Advances-1.xlsx'
+  - title: 'LDRRMF Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/LDRRMF-Utilization-1.xlsx'
+  - title: 'Report on the 20% Component of the NTA Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/20_-NTAU-1.xlsx'
+  - title: 'Special Education Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Special-Education-Fund-Utilization-1.xlsx'
+  - title: 'Trust Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Trust-Fund-Utilization-1.xlsx'
+  - title: 'Human Resource Complement'
+    category: 'Human Resources'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Human-Resource-Complement-1.xlsx'
+  - title: 'Bid Results on Civil Works, Goods and Services'
+    category: 'Procurement'
+    year: 2023
+    period: 'Q2'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/BRCWGS.xlsx'
+  - title: 'Quarterly Statement of Cash Flows'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Quarterly-Statement-of-Cash-Flows.xlsx'
+  - title: 'Statement of Receipts and Expenditures'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Statement-of-Receipts-and-Expenditures.xlsx'
+  - title: 'Unliquidated Cash Advances'
+    category: 'Financial Report'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Unliqidated-Cash-Advances.xlsx'
+  - title: 'LDRRMF Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/LDRRMF-Utilization.xlsx'
+  - title: 'Report on the 20% Component of the NTA Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/20_-NTAU.xlsx'
+  - title: 'Special Education Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Special-Education-Fund-Utilization.xlsx'
+  - title: 'Trust Fund Utilization'
+    category: 'Fund Utilization'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Trust-Fund-Utilization.xlsx'
+  - title: 'Human Resource Complement'
+    category: 'Human Resources'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/Human-Resource-Complement.xlsx'
+  - title: 'Bid Results on Civil Works, Goods and Services'
+    category: 'Procurement'
+    year: 2023
+    period: 'Q1'
+    file: 'https://santonino.gov.ph/wp-content/uploads/2024/03/BRCWGS-1.xlsx'
