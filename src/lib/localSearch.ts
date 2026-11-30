@@ -57,6 +57,13 @@ const entries: LocalSearchResult[] = [
     href: '/about',
     section: 'About',
   },
+  {
+    title: 'Help improve this site',
+    description:
+      'Contribute or volunteer: report an error, suggest missing information, send photos, or help translate.',
+    href: '/contribute',
+    section: 'About',
+  },
 ];
 
 // Strip accents so "nino" matches "Niño".

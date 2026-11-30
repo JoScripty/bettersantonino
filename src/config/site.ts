@@ -25,8 +25,8 @@ export const site = {
     'A community-run guide to the services and public records of Santo Niño, Cagayan.',
   disclaimer:
     'BetterSantoNiño.org is an independent community project. It is not the official website of the Municipality of Santo Niño and is not affiliated with the municipal government.',
-  /** E-mail of this website's team (optional; hidden when empty) */
-  email: env.VITE_CONTACT_EMAIL || '',
+  /** E-mail of this website's team, where people send corrections and tips */
+  email: env.VITE_CONTACT_EMAIL || 'bettersantonino@gmail.com',
   /** Municipal Hall details, shown as government contact information */
   lguAddress:
     env.VITE_ADDRESS ||
@@ -54,3 +54,8 @@ export const site = {
 
 /** "Municipality of Santo Niño, Cagayan" */
 export const lguFullName = `${site.lguName}, ${site.province}`;
+
+/** A mailto: link to this website's team with a subject and optional body. */
+export const contributeMailto = (subject: string, body?: string) =>
+  `mailto:${site.email}?subject=${encodeURIComponent(subject)}` +
+  (body ? `&body=${encodeURIComponent(body)}` : '');

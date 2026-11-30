@@ -98,6 +98,7 @@ export const footerNavigation = {
         { label: 'About', href: '/about' },
         { label: 'Transparency', href: '/transparency' },
         { label: 'Emergency Hotlines', href: '/hotlines' },
+        { label: 'Help improve this site', href: '/contribute' },
       ],
     },
     {

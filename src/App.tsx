@@ -12,6 +12,7 @@ import NotFound from './pages/NotFound';
 import About from './pages/About';
 import Transparency from './pages/Transparency';
 import Hotlines from './pages/Hotlines';
+import Contribute from './pages/Contribute';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
 function App() {
@@ -51,6 +52,7 @@ function App() {
                   element={<Transparency />}
                 />
                 <Route path="/hotlines" element={<Hotlines />} />
+                <Route path="/contribute" element={<Contribute />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>

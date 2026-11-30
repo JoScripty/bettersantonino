@@ -14,6 +14,7 @@ import { Card, CardHeader } from '@bettergov/kapwa/card';
 import { getTypographyTheme } from '../lib/typographyThemes';
 import { serviceCategories, governmentCategories } from '../data/yamlLoader';
 import SEO from '../components/SEO';
+import SuggestEdit from '../components/ui/SuggestEdit';
 import NotFound from './NotFound';
 
 interface DocumentProps {
@@ -117,6 +118,10 @@ export default function Document({
               </ReactMarkdown>
             </CardHeader>
           </Card>
+          <SuggestEdit
+            title={markdownContent.title || documentSlug}
+            className="mt-6"
+          />
         </div>
       </Section>
     </>

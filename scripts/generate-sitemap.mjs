@@ -30,6 +30,7 @@ const paths = [
   '/transparency',
   '/hotlines',
   '/about',
+  '/contribute',
   // Keep in sync with transparencySections in src/data/navigation.ts.
   '/transparency/full-disclosure',
   '/transparency/bids',

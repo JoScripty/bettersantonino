@@ -146,6 +146,10 @@ export default function About() {
               <a href={`mailto:${site.email}`} className={linkClass}>
                 {site.email}
               </a>
+              , or see{' '}
+              <Link to="/contribute" className={linkClass}>
+                other ways to help improve this site
+              </Link>
               .
             </Text>
           ) : (

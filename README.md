@@ -74,6 +74,20 @@ Ground rules:
   and keep the detail in a hidden `<!-- TODO: … -->` comment.
 - Never describe the site as official or use the municipal seal.
 
+## Contributing
+
+You don't need to be a developer to help.
+
+- **Everyone:** e-mail corrections, missing information, photos, or offers to
+  translate to bettersantonino@gmail.com. The site's
+  [Help improve this site](https://bettersantonino.org/contribute) page has
+  pre-filled e-mails for each, and every service, government, and
+  transparency page has a "Suggest an edit" link.
+- **Comfortable with GitHub:** edit pages in the browser by following
+  [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md), or open an issue.
+- **Developers:** fork the repository, make your change on a branch, run
+  `npm run lint` and `npm run build`, and open a pull request.
+
 ## Deploy to Vercel
 
 The repository is ready for Vercel: [`vercel.json`](vercel.json) sets the

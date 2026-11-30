@@ -7,6 +7,7 @@ import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import SEO from '../components/SEO';
+import SuggestEdit from '../components/ui/SuggestEdit';
 import CategoryGrid from '../components/home/CategoryGrid';
 import RecordTable, {
   DownloadLink,
@@ -71,10 +72,13 @@ function StatusPill({
 
 function SourceNote() {
   return (
-    <p className="mt-8 text-xs text-gray-500">
-      Records and files from the {site.lguName} website (santonino.gov.ph).
-      Download links open the files on that site.
-    </p>
+    <>
+      <p className="mt-8 text-xs text-gray-500">
+        Records and files from the {site.lguName} website (santonino.gov.ph).
+        Download links open the files on that site.
+      </p>
+      <SuggestEdit title="Transparency records" className="mt-4" />
+    </>
   );
 }
 

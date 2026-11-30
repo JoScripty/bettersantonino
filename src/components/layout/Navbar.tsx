@@ -27,7 +27,7 @@ const Navbar: React.FC = () => {
 
   const rightLinkClass = ({ isActive }: { isActive: boolean }) =>
     cn(
-      'px-3 py-2 rounded-md text-base font-medium transition-colors',
+      'whitespace-nowrap px-2 py-2 rounded-md text-sm font-medium transition-colors xl:px-3 xl:text-base',
       isActive
         ? 'text-primary-700 bg-primary-50'
         : 'text-gray-700 hover:text-primary-600'
@@ -170,12 +170,15 @@ const Navbar: React.FC = () => {
           </div>
 
           {/* Desktop navigation (right) */}
-          <div className="hidden lg:flex items-center justify-end gap-2">
+          <div className="hidden lg:flex items-center justify-end gap-1 xl:gap-2">
             <NavLink to="/about" className={rightLinkClass}>
               {label('About Us')}
             </NavLink>
             <NavLink to="/hotlines" className={rightLinkClass}>
               {label('Hotlines')}
+            </NavLink>
+            <NavLink to="/contribute" className={rightLinkClass}>
+              {label('Contribute')}
             </NavLink>
             <NavLink
               to="/search"
@@ -275,6 +278,7 @@ const Navbar: React.FC = () => {
           {[
             { text: 'About Us', href: '/about' },
             { text: 'Hotlines', href: '/hotlines' },
+            { text: 'Contribute', href: '/contribute' },
             { text: 'Search', href: '/search' },
           ].map(({ text, href }) => (
             <Link

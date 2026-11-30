@@ -27,7 +27,7 @@ This is a React 19 + TypeScript + Vite app: **BetterSantoNiño.org**, an indepen
 
 ### Site configuration
 
-`src/config/site.ts` holds the site name (`site.name`, "BetterSantoNiño.org"), the government it covers (`site.lguName`, `lguFullName`), the not-affiliated disclaimer, the organization's e-mail and social links, and the Municipal Hall address, phone, e-mail (`lguEmail`), and office hours (phone and e-mail default to the official Contact Us details). Each value reads a `VITE_*` env var (see `env.example`) and falls back to a default, so the site works without an .env file. Use `site` from there instead of reading `import.meta.env` directly. Use `site.name` for the website and `site.lguName` only when referring to the municipal government.
+`src/config/site.ts` holds the site name (`site.name`, "BetterSantoNiño.org"), the government it covers (`site.lguName`, `lguFullName`), the not-affiliated disclaimer, the organization's e-mail (`site.email`, default bettersantonino@gmail.com) and social links, and the Municipal Hall address, phone, e-mail (`lguEmail`), and office hours (phone and e-mail default to the official Contact Us details). Each value reads a `VITE_*` env var (see `env.example`) and falls back to a default, so the site works without an .env file. Use `site` from there instead of reading `import.meta.env` directly. Use `site.name` for the website and `site.lguName` only when referring to the municipal government.
 
 ### Routing (`src/App.tsx`)
 
@@ -37,10 +37,11 @@ This is a React 19 + TypeScript + Vite app: **BetterSantoNiño.org**, an indepen
 - `/transparency`, `/transparency/:section` — Transparency hub (`full-disclosure`, `bids`, `ordinances`, `citizens-charter`)
 - `/hotlines` — Emergency and office hotlines
 - `/about` — About this website and about the municipality (`src/pages/About.tsx`)
+- `/contribute` — "Help improve this site": ways for non-developers to help, as pre-filled e-mails to `site.email` (`src/pages/Contribute.tsx`). Content and transparency pages end with `src/components/ui/SuggestEdit.tsx`; build e-mail links with `contributeMailto()` from `src/config/site.ts`.
 - `/search` — Meilisearch when `VITE_MEILISEARCH_HOST` is set, otherwise client-side search (`src/lib/localSearch.ts`)
 - `*` — 404 (`src/pages/NotFound.tsx`); `Document` also renders it when a page is missing
 
-Menus are built in `src/data/navigation.ts`, which also defines `transparencySections`. The navbar centers the `mainNavigation` dropdowns (Services, Government, Transparency) and puts About, Hotlines, and a search icon (links to `/search`) on the right (`src/components/layout/Navbar.tsx`). The site does not publish news.
+Menus are built in `src/data/navigation.ts`, which also defines `transparencySections`. The navbar centers the `mainNavigation` dropdowns (Services, Government, Transparency) and puts About, Hotlines, Contribute, and a search icon (links to `/search`) on the right (`src/components/layout/Navbar.tsx`). The site does not publish news.
 
 ### Content System
 
