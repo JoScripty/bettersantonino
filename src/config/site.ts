@@ -42,6 +42,8 @@ export const site = {
   ).replace(/\/+$/, ''),
   /** The municipal government's own (official) website */
   officialUrl: 'https://santonino.gov.ph',
+  /** Source code of this website */
+  repoUrl: env.VITE_REPO_URL || 'https://github.com/JoScripty/bettersantonino',
   social: {
     facebook: env.VITE_FACEBOOK_URL || '',
     youtube: env.VITE_YOUTUBE_URL || '',

@@ -10,6 +10,7 @@ import {
   Clock,
   Globe,
   HandCoins,
+  Github,
 } from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
@@ -157,30 +158,33 @@ const Footer: React.FC = () => {
       </div>
 
       <div className="border-t border-white/15">
-        <div className="container mx-auto flex flex-col gap-3 px-4 py-5 text-xs text-white/70 md:flex-row md:items-center md:justify-between">
+        <div className="container mx-auto flex flex-col items-center gap-3 px-4 text-center py-5 text-xs text-white/70 md:flex-row md:justify-between md:text-left">
           <p>
-            © {year} {site.name}.{' '}
-            {t(
-              'footer.rights',
-              'Compiled from public records of the Municipality of Santo Niño. Always confirm with the office concerned.'
-            )}
+            © {year} {site.name}. {t('footer.rights', 'All rights reserved.')}
           </p>
-          {footerNavigation.socialLinks.length > 0 && (
-            <div className="flex gap-4">
-              {footerNavigation.socialLinks.map(link => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  aria-label={link.label}
-                  className="text-white/70 transition-colors hover:text-white"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {socialIcons[link.label]}
-                </a>
-              ))}
-            </div>
-          )}
+          <div className="flex items-center gap-4">
+            <a
+              href={site.repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
+            >
+              <Github className="h-4 w-4" aria-hidden />
+              View on GitHub
+            </a>
+            {footerNavigation.socialLinks.map(link => (
+              <a
+                key={link.label}
+                href={link.href}
+                aria-label={link.label}
+                className="text-white/70 transition-colors hover:text-white"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {socialIcons[link.label]}
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </footer>
