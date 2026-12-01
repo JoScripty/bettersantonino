@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Menu, ChevronDown, Phone, Search } from 'lucide-react';
+import { X, Menu, ChevronDown, Search } from 'lucide-react';
 import { Link, NavLink, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { mainNavigation, navKey } from '../../data/navigation';
@@ -7,7 +7,7 @@ import type { LanguageType } from '../../types/index';
 import { AVAILABLE_LANGUAGES, LANGUAGES } from '../../i18n/languages';
 import { site } from '../../config/site';
 import { cn } from '../../lib/utils';
-import TopBarStatus from './TopBarStatus';
+import HotlineTicker from './HotlineTicker';
 
 const Navbar: React.FC = () => {
   const { t, i18n } = useTranslation('common');
@@ -51,20 +51,11 @@ const Navbar: React.FC = () => {
   return (
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       {/* Top bar */}
-      <div className="bg-slate-50 border-b border-slate-200 text-slate-600">
-        <div className="container mx-auto px-4 flex justify-end items-center gap-4 h-8 text-xs">
-          <div className="flex min-w-0 items-center gap-3 sm:gap-4">
-            <TopBarStatus />
-            <Link
-              to="/hotlines"
-              aria-label="Emergency: 911"
-              title="Emergency hotlines"
-              className="inline-flex items-center gap-1 font-semibold text-red-600 hover:underline"
-            >
-              <Phone className="h-3 w-3" aria-hidden="true" />
-              911
-            </Link>
-            <div className="hidden md:block">{languageSelect}</div>
+      <div className="bg-red-700 text-white">
+        <div className="container mx-auto px-4 flex items-center gap-4 h-8 text-xs">
+          <HotlineTicker />
+          <div className="hidden shrink-0 items-center gap-3 sm:gap-4 md:flex">
+            {languageSelect}
           </div>
         </div>
       </div>

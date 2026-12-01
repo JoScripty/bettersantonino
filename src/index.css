@@ -97,6 +97,17 @@
     }
   }
 
+  /* Hotline ticker: the list is rendered twice, so moving it by half its
+     width loops seamlessly. */
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
   @keyframes slideIn {
     0% {
       transform: translateY(10px);
