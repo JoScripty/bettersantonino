@@ -37,7 +37,7 @@ export default function Hero() {
   return (
     <div className="relative bg-gradient-to-br from-primary-700 via-primary-600 to-primary-800 text-white">
       <div className="container relative mx-auto px-4 py-16 md:py-28">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
           <div className="min-w-0 animate-fade-in">
             <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-white/80">
               {t('hero.welcome')}
@@ -108,12 +108,6 @@ export default function Hero() {
                   aria-expanded={Boolean(showSuggestions)}
                   className="min-w-0 flex-1 bg-transparent px-3 py-2 text-gray-900 placeholder:text-gray-500 focus:outline-none"
                 />
-                <button
-                  type="submit"
-                  className="rounded-md bg-primary-600 px-5 py-2 font-semibold text-white hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-300"
-                >
-                  {t('hero.searchButton')}
-                </button>
               </div>
               {showSuggestions && (
                 <ul
@@ -142,7 +136,7 @@ export default function Hero() {
             <p className="mt-6 mb-3 text-sm text-white/80">
               {t('hero.popular')}
             </p>
-            <div className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3">
+            <div className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
               {popularLinks.map(({ label, to, icon: Icon }) => (
                 <Link
                   key={to}
