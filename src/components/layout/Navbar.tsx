@@ -49,7 +49,7 @@ const Navbar: React.FC = () => {
   );
 
   return (
-    <nav className="bg-white shadow-sm sticky top-0 z-50">
+    <nav className="bg-white shadow-sm sticky -top-8 z-50">
       {/* Top bar */}
       <div className="bg-red-700 text-white">
         <div className="container mx-auto px-4 flex items-center gap-4 h-8 text-xs">

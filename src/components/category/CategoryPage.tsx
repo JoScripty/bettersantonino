@@ -155,7 +155,7 @@ export default function CategoryPage({
                 </Text>
               )}
             </div>
-            <aside className="lg:sticky lg:top-28 lg:max-h-[calc(100dvh-8rem)] lg:self-start lg:overflow-y-auto">
+            <aside className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:self-start lg:overflow-y-auto">
               <OfficePanel
                 office={categoryIndex.office}
                 forms={categoryIndex.forms}
